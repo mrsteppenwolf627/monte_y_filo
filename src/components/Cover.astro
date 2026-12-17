@@ -7,7 +7,7 @@ const { title, folio, shade = 0, cover, size = "medium" } = Astro.props;
 ---
 
 {cover ? (
-  <img class:list={["cover", "photo"]} src={cover.src} alt={cover.alt} loading={size === "large" ? "eager" : "lazy"} />
+  <img class:list={["cover", "photo"]} src={cover.src} alt={cover.alt} width="1344" height="756" loading={size === "large" ? "eager" : "lazy"} />
 ) : (
   <div class:list={["cover", "type", size, `shade-${shade % 4}`]} aria-hidden="true">
     <span class="folio">{folio}</span>

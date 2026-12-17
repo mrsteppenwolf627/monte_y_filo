@@ -1,4 +1,6 @@
 ---
+import Cover from "../components/Cover.astro";
+import { imageFor } from "../../content/images";
 // Página de clúster o de subclúster: baja a sus artículos, a sus directorios y a sus hermanos.
 import Base from "../layouts/Base.astro";
 import Cards from "../components/Cards.astro";
@@ -37,6 +39,7 @@ const es = locale === "es";
     <h1 class="display">{text.title}</h1>
     <p>{text.intro}</p>
   </section>
+  <div class="grid"><div class="banner"><Cover title="" folio="" cover={imageFor(`hub:${clusterId}`)} size="large" /></div></div>
   <nav class="grid subs" aria-label={es ? "Subtemas" : "Subtopics"}>
     {cluster.subs.map((s) => <p class="tick"><a class="category" href={s.path} aria-current={s.id === subId ? "page" : undefined}>{s.text.name}</a></p>)}
   </nav>

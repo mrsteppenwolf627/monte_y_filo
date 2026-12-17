@@ -1,0 +1,49 @@
+/** Imágenes de ambiente generadas con Gemini (Nano Banana). No representan productos reales. */
+export interface Img { src: string; alt: string }
+const i = (name: string, alt: string): Img => ({ src: `/img/${name}.webp`, alt });
+
+export const IMG = {
+  campamento: i("campamento", "Campamento con tarp y una pequeña hoguera en un pinar al amanecer"),
+  afilado: i("afilado", "Cuchillo de hoja fija junto a una piedra de afilar mojada sobre un banco de madera"),
+  bosque: i("bosque", "Sendero entre pinos en un bosque mediterráneo con luz de tarde"),
+  tienda: i("tienda", "Vista de un valle desde una tienda de campaña con un saco extendido"),
+  fuego: i("fuego", "Manos encendiendo yesca con una barra de ferrocerio"),
+  mochila: i("mochila", "Mochila de montaña con cuerda y cantimplora apoyada en una roca"),
+  cocina: i("cocina", "Verduras cortadas y un cuchillo de cocina sobre una tabla de madera"),
+  hamaca: i("hamaca", "Hamaca colgada entre pinos bajo un tarp al atardecer"),
+  hornillo: i("hornillo", "Hornillo de gas con un cazo sobre una roca en la montaña"),
+  agua: i("agua", "Botella metálica llenándose en un arroyo de montaña"),
+  seguridad: i("seguridad", "Mapa, brújula, frontal y botiquín sobre una mesa de madera"),
+  navaja: i("navaja", "Navaja plegable junto a pan, queso y una cuerda sobre una roca"),
+  hachas: i("hachas", "Sierra plegable y hacha de mano sobre un tocón en el bosque"),
+  nudos: i("nudos", "Nudo de cuerda atado alrededor de una tabla al aire libre"),
+  talla: i("talla", "Manos tallando una vara de madera con un cuchillo de hoja fija"),
+  batoning: i("batoning", "Cuchillo robusto partiendo un leño sobre un tocón"),
+  monte: i("monte", "Cuchillo de monte con funda de cuero sobre musgo y corteza"),
+  santoku: i("santoku", "Cuchillo santoku sobre una tabla oscura con verduras finamente cortadas"),
+  jamon: i("jamon", "Cuchillo jamonero cortando lonchas de jamón curado"),
+  damasco: i("damasco", "Detalle de las vetas de una hoja de acero damasco sobre lino oscuro"),
+  forja: i("forja", "Barras de acero sobre el banco de una herrería con un yunque al fondo"),
+  piedras: i("piedras", "Tres piedras de afilar y un asentador de cuero sobre una mesa"),
+} satisfies Record<string, Img>;
+type Name = keyof typeof IMG;
+
+/** Qué imagen lleva cada cosa. Las guías van por `key` (la misma en español y en inglés). */
+const MAP: Record<string, Name> = {
+  "guide:damascus": "damasco", "guide:steels": "forja", "guide:water": "agua", "guide:first-aid": "seguridad",
+  "guide:beginners": "talla", "guide:sharpening": "afilado", "guide:fire": "fuego", "guide:tarp": "hamaca",
+  "guide:knife-guide": "talla", "guide:hunting-knife": "monte", "guide:survival-knife": "batoning", "guide:ham-knife": "jamon",
+  "guide:japanese-knife": "santoku", "guide:kitchen-knives": "cocina", "guide:law": "monte", "guide:fire-no-lighter": "fuego",
+  "guide:bushcraft-axe": "hachas", "guide:hammock": "hamaca", "guide:stoves": "hornillo", "guide:survival-kit": "seguridad",
+  "guide:pack-list": "mochila", "guide:hiking-knife": "navaja", "guide:knots": "nudos", "guide:ferro": "fuego",
+  "guide:stones": "piedras", "guide:what-is-bushcraft": "campamento", "guide:sleeping-bags": "tienda", "guide:tents": "bosque",
+  "guide:bivouac": "tienda",
+  "hub:cuchillos": "monte", "hub:equipamiento-bushcraft": "mochila", "hub:equipamiento-acampada": "tienda", "hub:consejos-bushcraft": "bosque",
+  "home": "campamento",
+  "ebook:manual-de-afilado": "piedras", "ebook:bushcraft-desde-cero": "campamento",
+  "dir:cuchillos-de-bushcraft": "talla", "dir:cuchillos-de-supervivencia": "batoning", "dir:navajas": "navaja", "dir:cuchillos-de-cocina": "cocina",
+  "dir:piedras-y-afiladores": "piedras", "dir:mochilas-de-montana": "mochila", "dir:hachas-y-sierras": "hachas", "dir:material-de-fuego": "fuego",
+  "dir:filtros-de-agua": "agua", "dir:tiendas-de-campana": "bosque", "dir:sacos-de-dormir": "tienda", "dir:hornillos-camping": "hornillo", "dir:hamacas-y-tarps": "hamaca",
+};
+
+export const imageFor = (key: string): Img | undefined => (MAP[key] ? IMG[MAP[key]!] : undefined);

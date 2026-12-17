@@ -1,0 +1,38 @@
+{
+  "victorinox-huntsman": {
+    "src": "/img/productos/victorinox-huntsman.webp",
+    "width": 1200,
+    "height": 900,
+    "author": "Biso",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:My_swiss_army_knife.JPG"
+  },
+  "opinel-n8-carbono": {
+    "src": "/img/productos/opinel-n8-carbono.webp",
+    "width": 1200,
+    "height": 800,
+    "author": "Ashley Pomeroy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Opinel_12_7857.jpg"
+  },
+  "fallkniven-f1": {
+    "src": "/img/productos/fallkniven-f1.webp",
+    "width": 1200,
+    "height": 960,
+    "author": "Great Pink Taco at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Fallkniven_F1-S.png"
+  },
+  "trangia-27": {
+    "src": "/img/productos/trangia-27.webp",
+    "width": 800,
+    "height": 1200,
+    "author": "Ashley Pomeroy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trangia_7641.jpg"
+  }
+}

@@ -1,16 +1,24 @@
 ---
+import PHOTOS from "../../content/product-photos.json";
 // Fichas de un directorio, explicadas una a una, con su enlace de afiliado.
 import { amazonUrl, affiliateActive, type AffiliateGroup } from "../lib/affiliate";
 import { dict } from "../i18n/dict";
 import type { Product } from "../../content/products";
 interface Props { items: Product[]; group: AffiliateGroup }
 const { items, group } = Astro.props;
+const photos: Record<string, { src: string; width: number; height: number; author: string; license: string; source: string }> = PHOTOS;
 ---
 
 <p class="small muted notice">{affiliateActive() ? dict("es").affiliate.on : dict("es").affiliate.off}</p>
 {items.map((p) => (
   <article class="product panel" id={p.id}>
     <h2 class="display">{p.name}</h2>
+    {photos[p.id] && (
+      <figure>
+        <img src={photos[p.id]!.src} alt={p.name} width={photos[p.id]!.width} height={photos[p.id]!.height} loading="lazy" />
+        <figcaption class="small muted">Foto: <a href={photos[p.id]!.source} target="_blank" rel="noopener">{photos[p.id]!.author}</a>, {photos[p.id]!.license}. Puede no ser la versión exacta que se vende.</figcaption>
+      </figure>
+    )}
     <p>{p.what}</p>
     <dl>
       <dt>Para quién</dt><dd>{p.forWho}</dd>
@@ -26,6 +34,8 @@ const { items, group } = Astro.props;
 ))}
 
 <style>
+  figure { margin: 0 0 16px; max-width: 420px; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
   .notice { margin: 0 0 24px; }
   .product { margin: 0 0 24px; scroll-margin-top: 24px; line-height: 1.6; }
   h2 { margin: 0 0 8px; font-size: 1.5rem; font-weight: 600; }

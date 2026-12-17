@@ -1,4 +1,6 @@
 ---
+import Cover from "../components/Cover.astro";
+import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
 import Crumbs from "../components/Crumbs.astro";
 import Strip from "../components/Strip.astro";
@@ -26,6 +28,7 @@ const list = { "@context": "https://schema.org", "@type": "ItemList", name: d.ti
     <h1 class="display">{d.title}</h1>
     <p>{d.intro}</p>
   </section>
+  <div class="grid"><div class="banner"><Cover title="" folio="" cover={imageFor(`dir:${d.id}`)} size="large" /></div></div>
   <div class="grid body">
     <aside class="side">
       <p class="tick tick-inset">Antes de elegir</p>

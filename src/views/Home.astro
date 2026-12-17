@@ -1,4 +1,6 @@
 ---
+import Cover from "../components/Cover.astro";
+import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
 import Cards from "../components/Cards.astro";
 import Strip from "../components/Strip.astro";
@@ -26,6 +28,7 @@ const clusters = await tree(locale);
     <p>{t.home.intro}</p>
   </section>
 
+  <div class="grid"><div class="banner"><Cover title="" folio="" cover={imageFor("home")} size="large" /></div></div>
   <nav class="grid topics" aria-label={t.home.topics}>
     {clusters.map((c) => <p class="tick"><a class="category" href={c.path}>{c.text.name}</a></p>)}
   </nav>

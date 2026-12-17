@@ -1,4 +1,5 @@
 ---
+import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
 import Cards from "../components/Cards.astro";
 import { path } from "../i18n/routes";
@@ -18,5 +19,5 @@ const t = dict(locale).gear;
     <h1 class="display">{t.title}</h1>
     <p>{t.intro}</p>
   </section>
-  <Cards items={DIRECTORIES.map((d) => ({ href: path(locale, "gear", d.id), title: d.title, text: d.intro, folio: CLUSTERS[d.cluster].es.name, coverTitle: (CLUSTERS[d.cluster].subs as Record<string, Sub>)[d.sub].es.name, shade: CLUSTER_IDS.indexOf(d.cluster) }))} />
+  <Cards items={DIRECTORIES.map((d) => ({ href: path(locale, "gear", d.id), title: d.title, text: d.intro, folio: CLUSTERS[d.cluster].es.name, coverTitle: (CLUSTERS[d.cluster].subs as Record<string, Sub>)[d.sub].es.name, shade: CLUSTER_IDS.indexOf(d.cluster), cover: imageFor(`dir:${d.id}`) }))} />
 </Base>
