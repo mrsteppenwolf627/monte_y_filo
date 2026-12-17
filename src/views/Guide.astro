@@ -27,7 +27,7 @@ const hub = (await tree(locale)).find((c) => c.id === guide.cluster)!;
 const sub = hub.subs.find((s) => s.id === guide.sub)!;
 const cluster = hub.text;
 const products = locale === "es" ? guide.products.map((pid) => findProduct(pid)!) : [];
-const directory = locale === "es" ? DIRECTORIES.find((d) => d.id === guide.directory) : undefined;
+const directory = locale === "es" ? DIRECTORIES.find((d) => (guide.directory ? d.id === guide.directory : d.cluster === guide.cluster && d.sub === guide.sub)) : undefined;
 // Relacionadas declaradas más el resto del clúster: así todo satélite enlaza a su pilar y viceversa.
 const related = [...new Set([...guide.related.map((k) => all.find((g) => g.key === k)), ...all.filter((g) => g.cluster === guide.cluster && g.sub === guide.sub), ...all.filter((g) => g.cluster === guide.cluster)])].filter((g) => g !== undefined && g.key !== guide.key).slice(0, 8);
 const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.name, path: hub.path }, { name: sub.text.name, path: sub.path }, { name: guide.title, path: page.path }];
