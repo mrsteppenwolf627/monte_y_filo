@@ -1,1 +1,0 @@
-import{t as e}from"./track.DClkoq2S.js";document.addEventListener(`click`,t=>{let n=t.target.closest(`[data-track]`);n&&e(n.dataset.track,n.dataset.group)});

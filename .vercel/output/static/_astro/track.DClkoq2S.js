@@ -1,1 +1,0 @@
-function e(e,t=``){let n=window.location.pathname;window.gtag?.(`event`,e,{group:t}),fetch(`/api/event`,{method:`POST`,headers:{"Content-Type":`application/json`},body:JSON.stringify({metric:e,group:t,page:n}),keepalive:!0}).catch(()=>{})}export{e as t};
