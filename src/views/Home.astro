@@ -1,0 +1,44 @@
+---
+import Base from "../layouts/Base.astro";
+import Cards from "../components/Cards.astro";
+import Strip from "../components/Strip.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+import { getGuides } from "../lib/content";
+import { absolute, clustersWithGuides, type PageRef } from "../lib/pages";
+import { CLUSTERS } from "../../content/clusters";
+import { TOOLS, TOOL_IDS } from "../../content/tools";
+import { DOWNLOADS } from "../../content/downloads";
+
+interface Props { page: PageRef }
+const { page } = Astro.props;
+const { locale } = page;
+const t = dict(locale);
+const pillars = (await getGuides(locale)).filter((g) => g.role === "pillar").slice(0, 6);
+const clusters = await clustersWithGuides(locale);
+---
+
+<Base page={page} locale={locale} jsonld={[{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: absolute(page.path), inLanguage: locale }]}>
+  <section class="grid intro">
+    <h1 class="display">{t.home.title}</h1>
+    <p>{t.home.intro}</p>
+  </section>
+
+  <nav class="grid topics" aria-label={t.home.topics}>
+    {clusters.map((c) => <p class="tick"><a class="category" href={path(locale, "topics", CLUSTERS[c][locale].slug)}>{CLUSTERS[c][locale].name}</a></p>)}
+  </nav>
+
+  <section aria-label={t.home.latest}>
+    <Cards items={pillars.map((g, i) => ({ href: path(locale, "guides", g.slug), title: g.title, text: g.description, folio: t.guide.topic, coverTitle: CLUSTERS[g.cluster][locale].name, shade: i, cover: g.cover }))} />
+  </section>
+
+  <Strip heading={t.home.tools} more={{ href: path(locale, "tools"), label: t.nav.tools }} items={TOOL_IDS.map((id) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), label: CLUSTERS[TOOLS[id].cluster][locale].name, title: TOOLS[id][locale].title, text: TOOLS[id][locale].description }))} />
+  <Strip heading={t.home.downloads} more={{ href: path(locale, "downloads"), label: t.nav.downloads }} items={DOWNLOADS.slice(0, 4).map((d) => ({ href: path(locale, "downloads"), label: "PDF", title: d.title, text: d.description }))} />
+</Base>
+
+<style>
+  .topics { row-gap: 14px; padding-bottom: 56px; }
+  .topics p { margin: 0; }
+  @media (max-width: 860px) { .topics { grid-template-columns: 1fr 1fr; } .topics > p { grid-column: auto !important; } }
+</style>

@@ -1,0 +1,33 @@
+---
+import Base from "../layouts/Base.astro";
+import Cards from "../components/Cards.astro";
+import Crumbs from "../components/Crumbs.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+import { getGuides } from "../lib/content";
+import { crumbsLd, type PageRef } from "../lib/pages";
+import { CLUSTERS, type ClusterId } from "../../content/clusters";
+import { TOOLS, TOOL_IDS } from "../../content/tools";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const { locale } = page;
+const t = dict(locale);
+const c = CLUSTERS[id as ClusterId][locale];
+const shade = Object.keys(CLUSTERS).indexOf(id);
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: c.name, path: page.path }];
+const items = [
+  ...(await getGuides(locale)).filter((g) => g.cluster === id).map((g) => ({ href: path(locale, "guides", g.slug), title: g.title, text: g.description, folio: c.name, coverTitle: g.title, shade, cover: g.cover })),
+  ...TOOL_IDS.filter((tool) => TOOLS[tool].cluster === id).map((tool) => ({ href: path(locale, "tools", TOOLS[tool][locale].slug), title: TOOLS[tool][locale].title, text: TOOLS[tool][locale].description, folio: t.tools.title, shade: shade + 1 })),
+];
+---
+
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+  <Crumbs items={crumbs} />
+  <section class="grid intro">
+    <h1 class="display">{c.name}</h1>
+    <p>{c.intro}</p>
+  </section>
+  <Cards items={items} />
+</Base>

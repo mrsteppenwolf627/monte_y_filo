@@ -1,7 +1,6 @@
-"use client";
 import { useState } from "react";
-import { classifyKnife, type KnifeKind, type Reason } from "@/lib/tools/knife-law";
-import { track } from "@/lib/track";
+import { classifyKnife, type KnifeKind, type Reason } from "../../lib/tools/knife-law";
+import { track } from "../../lib/track";
 
 const T = {
   es: {
@@ -41,17 +40,17 @@ export function KnifeChecker({ locale }: { locale: "es" | "en" }) {
     if (r) track("tool_use", "knife-checker");
   }
   return (
-    <form onSubmit={submit} onChange={() => setResult(null)} className="card space-y-4">
-      <label className="block">{t.kind}
-        <select name="kind" className="field mt-1" defaultValue="folding">
+    <form onSubmit={submit} onChange={() => setResult(null)} className="panel stack">
+      <label className="">{t.kind}
+        <select name="kind" className="field" defaultValue="folding">
           {(["fixed", "folding", "automatic"] as const).map((k) => <option key={k} value={k}>{t[k]}</option>)}
         </select>
       </label>
-      <label className="block">{t.length}<input name="length" inputMode="decimal" required pattern="[0-9]+([.,][0-9]+)?" className="field mt-1" /></label>
-      <label className="flex gap-2"><input type="checkbox" name="double" /> {t.double}</label>
-      <button className="btn">{t.button}</button>
-      <p role="status" className={result ? "rounded-card bg-warn-bg p-3 font-semibold text-warn" : ""}>{result ? t.reasons[result] : ""}</p>
-      <p className="text-sm text-muted">{t.note}</p>
+      <label className="">{t.length}<input name="length" inputMode="decimal" required pattern="[0-9]+([.,][0-9]+)?" className="field" /></label>
+      <label className="check"><input type="checkbox" name="double" /> {t.double}</label>
+      <button className="button">{t.button}</button>
+      <p role="status" className={result ? "alert" : ""}>{result ? t.reasons[result] : ""}</p>
+      <p className="small muted">{t.note}</p>
     </form>
   );
 }

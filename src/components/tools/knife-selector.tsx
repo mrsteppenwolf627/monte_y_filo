@@ -1,8 +1,6 @@
-"use client";
 import { useState } from "react";
-import Link from "next/link";
-import { recommend, type Answers } from "@/lib/tools/selector";
-import { track } from "@/lib/track";
+import { recommend, type Answers } from "../../lib/tools/selector";
+import { track } from "../../lib/track";
 
 const T = {
   es: { use: "¿Para qué lo quieres?", carve: "Tallar y campamento", hike: "Senderismo y comida", rough: "Trabajo duro con madera", wet: "Voy a zonas húmedas o no quiero mantenimiento", beginner: "Estoy aprendiendo a afilar", button: "Ver recomendación", look: "Busca", fixed: "hoja fija", folding: "navaja no automática", blade: "hoja de", thick: "grosor de", carbon: "acero al carbono", stainless: "acero inoxidable", matches: "Fichas que coinciden en tipo y acero", none: "Todavía no hay fichas que coincidan." },
@@ -20,19 +18,19 @@ export function KnifeSelector({ locale, options }: { locale: "es" | "en"; option
   }
   const matches = result ? options.filter((o) => o.type === result.type && o.steelKind === result.steelKind) : [];
   return (
-    <form onSubmit={submit} onChange={() => setResult(null)} className="card space-y-4">
-      <label className="block">{t.use}
-        <select name="use" className="field mt-1">{(["carve", "hike", "rough"] as const).map((u) => <option key={u} value={u}>{t[u]}</option>)}</select>
+    <form onSubmit={submit} onChange={() => setResult(null)} className="panel stack">
+      <label className="">{t.use}
+        <select name="use" className="field">{(["carve", "hike", "rough"] as const).map((u) => <option key={u} value={u}>{t[u]}</option>)}</select>
       </label>
-      <label className="flex gap-2"><input type="checkbox" name="wet" /> {t.wet}</label>
-      <label className="flex gap-2"><input type="checkbox" name="beginner" /> {t.beginner}</label>
-      <button className="btn">{t.button}</button>
+      <label className="check"><input type="checkbox" name="wet" /> {t.wet}</label>
+      <label className="check"><input type="checkbox" name="beginner" /> {t.beginner}</label>
+      <button className="button">{t.button}</button>
       <div role="status">
         {result && (
           <>
-            <p className="font-semibold">{t.look}: {t[result.type]}, {t.blade} {result.bladeMm[0]}-{result.bladeMm[1]} mm, {t[result.steelKind]}{result.thicknessMm ? `, ${t.thick} ${result.thicknessMm[0]}-${result.thicknessMm[1]} mm` : ""}.</p>
-            <p className="mt-3 text-sm text-muted">{matches.length ? t.matches : t.none}</p>
-            <ul>{matches.map((m) => <li key={m.href}><Link href={m.href} className="underline">{m.name}</Link></li>)}</ul>
+            <p className="big">{t.look}: {t[result.type]}, {t.blade} {result.bladeMm[0]}-{result.bladeMm[1]} mm, {t[result.steelKind]}{result.thicknessMm ? `, ${t.thick} ${result.thicknessMm[0]}-${result.thicknessMm[1]} mm` : ""}.</p>
+            <p className="small muted">{matches.length ? t.matches : t.none}</p>
+            <ul>{matches.map((m) => <li key={m.href}><a href={m.href} >{m.name}</a></li>)}</ul>
           </>
         )}
       </div>

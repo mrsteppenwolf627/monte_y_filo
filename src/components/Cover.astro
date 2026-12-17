@@ -1,0 +1,31 @@
+---
+// Portada tipográfica de la plantilla: un gris por tema y el título en grande. Con `cover`, muestra la foto.
+import { SITE } from "../config/site";
+
+interface Props { title: string; folio: string; shade?: number; cover?: { src: string; alt: string }; size?: "large" | "medium" }
+const { title, folio, shade = 0, cover, size = "medium" } = Astro.props;
+---
+
+{cover ? (
+  <img class:list={["cover", "photo"]} src={cover.src} alt={cover.alt} loading={size === "large" ? "eager" : "lazy"} />
+) : (
+  <div class:list={["cover", "type", size, `shade-${shade % 4}`]} aria-hidden="true">
+    <span class="folio">{folio}</span>
+    <span class="title display">{title}</span>
+    <span class="mark">{SITE.name}</span>
+  </div>
+)}
+
+<style>
+  .cover { display: block; width: 100%; aspect-ratio: 16 / 11; border-radius: 10px; overflow: hidden; }
+  .photo { object-fit: cover; background: var(--guide); }
+  .type { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; padding: 8% 9%; color: #fff; background-image: radial-gradient(120% 90% at 100% 0%, rgb(255 255 255 / 0.14), transparent 60%), radial-gradient(90% 80% at 0% 100%, rgb(0 0 0 / 0.22), transparent 70%); }
+  .shade-0 { background-color: #161616; }
+  .shade-1 { background-color: #3a3a3a; }
+  .shade-2 { background-color: #262626; }
+  .shade-3 { background-color: #4d4d4d; }
+  .folio { font-size: 0.85rem; font-variant-caps: all-small-caps; letter-spacing: 0.1em; font-weight: 600; opacity: 0.8; }
+  .title { font-size: clamp(1.45rem, 2.8vw, 2.3rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.015em; text-wrap: balance; }
+  .large .title { font-size: clamp(1.8rem, 4.5vw, 3.6rem); }
+  .mark { font-variant-caps: all-small-caps; letter-spacing: 0.08em; font-weight: 600; opacity: 0.85; }
+</style>

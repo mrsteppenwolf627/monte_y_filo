@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { classifyKnife } from "@/lib/tools/knife-law";
-import { spineHeightMm } from "@/lib/tools/sharpening";
-import { packSummary } from "@/lib/tools/pack";
-import { path, resolvePublicPath } from "@/i18n/routes";
-import { eventSchema, leadSchema } from "@/lib/validation";
+import { classifyKnife } from "../src/lib/tools/knife-law";
+import { spineHeightMm } from "../src/lib/tools/sharpening";
+import { packSummary } from "../src/lib/tools/pack";
+import { path } from "../src/i18n/routes";
+import { eventSchema, leadSchema } from "../src/lib/validation";
 
 describe("normativa de cuchillos", () => {
   const k = (kind: "fixed" | "folding" | "automatic", bladeCm: number, doubleEdgedPointed = false) => classifyKnife({ kind, bladeCm, doubleEdgedPointed });
@@ -37,13 +37,6 @@ describe("rutas", () => {
     expect(path("es", "guides", "x")).toBe("/guias/x");
     expect(path("en", "gear")).toBe("/en/gear");
     expect(path("es")).toBe("/");
-  });
-  it("traduce la URL pública a la carpeta interna", () => {
-    expect(resolvePublicPath("/guias/x").rewrite).toBe("/es/guias/x");
-    expect(resolvePublicPath("/en/guides/x").rewrite).toBe("/en/guias/x");
-    expect(resolvePublicPath("/es/guias").redirect).toBe("/guias");
-    expect(resolvePublicPath("/en/guias").redirect).toBe("/en/guides");
-    expect(resolvePublicPath("/").rewrite).toBe("/es");
   });
 });
 

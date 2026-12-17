@@ -7,7 +7,7 @@ Web sobre bushcraft, cuchillería y material de montaña. Fase actual: **solo lo
 
 ## Arrancar
 
-Requiere Node 24 (mínimo 22.18).
+Hecha con Astro sobre la plantilla [nohead-io/starter-portfolio-astro](https://github.com/nohead-io/starter-portfolio-astro) (MIT, aviso en `LICENSE-plantilla-nohead.txt`). Requiere Node 24 (mínimo 22.23.4). La versión anterior en Next.js está en la rama `version-next`.
 
 ```powershell
 npm install
@@ -29,18 +29,20 @@ npm run validate
 
 | Quiero cambiar | Archivo |
 |---|---|
-| Colores, tipografías, anchos, modo oscuro | `src/theme/tokens.css` |
-| Estilo de tarjetas, botones, campos y texto de guías | `src/app/globals.css` |
+| Colores, tipografías, anchos, modo oscuro | `src/styles/global.css` (variables del principio) |
+| Estilo de botones, campos y texto de guías | `src/styles/global.css` |
 | Nombre, lema y dominio | `src/config/site.ts` |
 | Textos de la interfaz | `src/i18n/dict.ts` |
-| Cabecera y pie | `src/app/[locale]/layout.tsx` |
-| Portada | `src/app/[locale]/page.tsx` |
+| Cabecera y pie | `src/layouts/Base.astro` |
+| Portada | `src/views/Home.astro` |
+| Cada tipo de página | `src/views/` |
+| Tarjetas, portadas y bandas | `src/components/` |
 | Guías | `content/guides/es` y `content/guides/en` (un `.mdx` por guía; el nombre del archivo es la URL) |
 | Temas | `content/clusters.ts` |
 | Fichas de material | `content/products.ts` |
 | PDF descargables | `content/downloads.ts` y después `npm run printables` |
 | Sobre, legales, privacidad | `content/pages.ts` |
-| Afiliación | `src/config/monetization.ts` o `NEXT_PUBLIC_AMAZON_TAG` |
+| Afiliación | `src/config/monetization.ts` o `PUBLIC_AMAZON_TAG` |
 
 El nombre de la web también está en `scripts/printables.mjs` (pie de los PDF).
 

@@ -1,10 +1,9 @@
-// Puerta de calidad sobre el HTML ya construido (tras `next build`): títulos, descripciones, canonical, hreflang,
+// Puerta de calidad sobre el HTML ya construido (tras `astro build`): títulos, descripciones, canonical, hreflang,
 // JSON-LD, enlaces internos, páginas huérfanas y sitemap. No levanta servidor.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";
-import { SECTIONS, resolvePublicPath } from "../src/i18n/routes.ts";
 
-const ROOT = ".next/server/app";
+const ROOT = "dist/client";
 const errors = [];
 const walk = (d, acc = []) => {
   for (const n of readdirSync(d)) {
@@ -15,22 +14,17 @@ const walk = (d, acc = []) => {
   return acc;
 };
 
-/** es/guias/x.html → /guias/x ; en/guias/x.html → /en/guides/x */
-function publicPath(file) {
-  const [locale, section, ...rest] = relative(ROOT, file).split(sep).join("/").replace(/\.html$/, "").split("/");
-  const known = Object.values(SECTIONS).find((s) => s.es === section);
-  return "/" + [locale === "es" ? "" : locale, known ? known[locale] : section, ...rest].filter(Boolean).join("/");
-}
+/** index.html → / ; en/guides/x.html → /en/guides/x */
+const publicPath = (file) => ("/" + relative(ROOT, file).split(sep).join("/").replace(/\.html$/, "")).replace(/\/index$/, "") || "/";
 
 const pages = new Map();
 for (const f of walk(ROOT)) {
-  if (!/^(es|en)([/\\.])/.test(relative(ROOT, f))) continue;
-  if (/_not-found|not-found/.test(f)) continue;
+  if (publicPath(f) === "/404") continue;
   pages.set(publicPath(f), readFileSync(f, "utf8"));
 }
-if (!pages.size) errors.push("No hay HTML construido: ejecuta `next build` antes.");
+if (!pages.size) errors.push("No hay HTML construido: ejecuta `astro build` antes.");
 
-const xml = readFileSync(join(ROOT, "sitemap.xml.body"), "utf8");
+const xml = readFileSync(join(ROOT, "sitemap.xml"), "utf8");
 const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname.replace(/(.)\/$/, "$1"));
 const site = new URL(xml.match(/<loc>([^<]+)<\/loc>/)[1]).origin;
 for (const p of locs) if (!pages.has(p)) errors.push(`sitemap sin página: ${p}`);
@@ -46,7 +40,7 @@ for (const [url, html] of pages) {
   if (!/<meta name="description" content="[^"]{20,}"/.test(html)) errors.push(`${url}: sin descripción`);
   const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   if (canonical !== site + (url === "/" ? "" : url)) errors.push(`${url}: canonical incorrecto (${canonical})`);
-  for (const m of html.matchAll(/<link rel="alternate" hrefLang="[^"]+" href="([^"]+)"/g)) {
+  for (const m of html.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"/g)) {
     const to = new URL(m[1]).pathname.replace(/(.)\/$/, "$1");
     if (!pages.has(to)) errors.push(`${url}: hreflang roto ${to}`);
   }
@@ -60,13 +54,13 @@ for (const [url, html] of pages) {
       errors.push(`${url}: JSON-LD no válido`);
     }
   }
-  for (const m of html.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) {
+  for (const m of html.matchAll(/<a\s[^>]*?href="(\/[^"#?]*)/g)) {
     const to = m[1].replace(/(.)\/$/, "$1");
     if (to.includes(".")) {
-      if (!existsSync(join("public", to))) errors.push(`${url}: archivo inexistente ${to}`);
+      if (!existsSync(join(ROOT, to))) errors.push(`${url}: archivo inexistente ${to}`);
       continue;
     }
-    if (!pages.has(to) || resolvePublicPath(to).redirect) errors.push(`${url}: enlace interno roto ${to}`);
+    if (!pages.has(to)) errors.push(`${url}: enlace interno roto ${to}`);
     else if (to !== url) linked.add(to);
   }
 }

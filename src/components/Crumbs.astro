@@ -1,0 +1,16 @@
+---
+interface Props { items: { name: string; path: string }[] }
+const { items } = Astro.props;
+---
+
+<nav aria-label="breadcrumb" class="grid crumbs">
+  <p class="tick">
+    {items.slice(0, -1).map((it, i) => (<>{i > 0 && " / "}<a href={it.path}>{it.name}</a></>))}
+  </p>
+</nav>
+
+<style>
+  .crumbs { padding-top: 48px; }
+  p { grid-column: 1 / -1; margin: 0; }
+  .crumbs + :global(.intro) { padding-top: 24px; }
+</style>

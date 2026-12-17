@@ -1,4 +1,4 @@
-import { MONETIZATION } from "@/config/monetization";
+import { MONETIZATION } from "../config/monetization";
 
 export type AffiliateGroup = "guias" | "equipo" | "herramientas";
 

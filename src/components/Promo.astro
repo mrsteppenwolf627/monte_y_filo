@@ -1,0 +1,38 @@
+---
+// La banda de la plantilla antes del pie: aquí, el aviso de novedades y cómo se hace la web.
+import { path, type Locale } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+import Newsletter from "./Newsletter.astro";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale);
+const es = locale === "es";
+---
+
+<section class="grid promo">
+  <div class="lead">
+    <h2 class="display">{t.newsletter.title}</h2>
+    <Newsletter locale={locale} />
+  </div>
+  <div>
+    <h3 class="tick tick-inset">{es ? "Cómo trabajamos" : "How we work"}</h3>
+    <p>{es ? "Datos de fabricante con fecha de consulta y normativa citada. No publicamos pruebas ni reseñas que no hayamos hecho." : "Dated manufacturer data and cited regulations. No tests or reviews we have not done."}</p>
+    <a href={path(locale, "about")}>{t.footer.about} →</a>
+  </div>
+  <div>
+    <h3 class="tick tick-inset">{es ? "Enlaces a tiendas" : "Store links"}</h3>
+    <p>{es ? "Cuando un enlace sea de afiliado se indicará en la propia página." : "Affiliate links are flagged on the page where they appear."}</p>
+    <a href={path(locale, "affiliates")}>{t.footer.affiliates} →</a>
+  </div>
+</section>
+
+<style>
+  .promo { position: relative; margin-top: 128px; padding: 96px 0; align-items: start; }
+  .promo::before { content: ""; position: absolute; inset: 0 calc(50% - 50vw); z-index: -2; background: var(--band); }
+  .lead { grid-column: 1 / 3; max-width: 30rem; }
+  h2 { margin: 0 0 24px; font-size: clamp(1.6rem, 2.5vw, 2rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; }
+  h3 { margin: 0; font-size: 1.1rem; color: var(--ink); }
+  p { margin: 10px 0 14px; line-height: 1.6; color: var(--muted); }
+  a { font-weight: 600; text-decoration: none; }
+  @media (max-width: 860px) { .promo { margin-top: 80px; padding: 64px 0; row-gap: 40px; } }
+</style>

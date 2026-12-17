@@ -1,0 +1,26 @@
+---
+// Una sola ruta: cada página sale del registro de src/lib/pages.ts y se pinta con su vista.
+import { allPages, type PageRef } from "../lib/pages";
+import Home from "../views/Home.astro";
+import Guides from "../views/Guides.astro";
+import Guide from "../views/Guide.astro";
+import Topic from "../views/Topic.astro";
+import Tools from "../views/Tools.astro";
+import Tool from "../views/Tool.astro";
+import Downloads from "../views/Downloads.astro";
+import Gear from "../views/Gear.astro";
+import Product from "../views/Product.astro";
+import Shop from "../views/Shop.astro";
+import Info from "../views/Info.astro";
+
+export async function getStaticPaths() {
+  return (await allPages()).map((page) => ({ params: { path: page.path === "/" ? undefined : page.path.slice(1) }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: PageRef };
+const [kind, id] = page.key.split(":");
+const views = { home: Home, guides: Guides, guide: Guide, topic: Topic, tools: Tools, tool: Tool, downloads: Downloads, gear: Gear, product: Product, shop: Shop, info: Info };
+const View = views[kind as keyof typeof views];
+---
+
+<View page={page} id={id} />

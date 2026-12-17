@@ -1,0 +1,102 @@
+---
+import { render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Cover from "../components/Cover.astro";
+import Strip from "../components/Strip.astro";
+import ShopLinks from "../components/ShopLinks.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+import { getGuides } from "../lib/content";
+import { absolute, crumbsLd, type PageRef } from "../lib/pages";
+import { CLUSTERS } from "../../content/clusters";
+import { TOOLS } from "../../content/tools";
+import { DOWNLOADS } from "../../content/downloads";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const { locale } = page;
+const t = dict(locale);
+const all = await getGuides(locale);
+const guide = all.find((g) => g.key === id)!;
+const { Content, headings } = await render(guide.entry);
+const cluster = CLUSTERS[guide.cluster][locale];
+// Relacionadas declaradas más el resto del clúster: así todo satélite enlaza a su pilar y viceversa.
+const related = [...new Set([...guide.related.map((k) => all.find((g) => g.key === k)), ...all.filter((g) => g.cluster === guide.cluster)])].filter((g) => g !== undefined && g.key !== guide.key);
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.name, path: path(locale, "topics", cluster.slug) }, { name: guide.title, path: page.path }];
+const tool = guide.tool ? TOOLS[guide.tool][locale] : null;
+const download = locale === "es" ? DOWNLOADS.find((d) => d.id === guide.download) : undefined;
+const jsonld = [
+  { "@context": "https://schema.org", "@type": "Article", headline: guide.title, description: guide.description, dateModified: guide.updated, inLanguage: locale, mainEntityOfPage: absolute(page.path), author: { "@type": "Organization", name: SITE.author }, publisher: { "@type": "Organization", name: SITE.name } },
+  crumbsLd(crumbs),
+  ...(guide.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: guide.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
+];
+const toc = headings.filter((h) => h.depth === 2);
+---
+
+<Base page={page} locale={locale} jsonld={jsonld}>
+  <article>
+    <header class="grid head">
+      <p class="tick cat"><a class="category" href={path(locale, "topics", cluster.slug)}>{cluster.name}</a></p>
+      <h1 class="display">{guide.title}</h1>
+      <p class="tick date">{t.guide.updated}: <time datetime={guide.updated}>{guide.updated}</time></p>
+    </header>
+    <div class="grid body">
+      <aside class="side">
+        {toc.length > 1 && (
+          <nav aria-label={t.guide.toc}>
+            <p class="tick tick-inset">{t.guide.toc}</p>
+            <ul class="plain">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+          </nav>
+        )}
+      </aside>
+      <div class="content">
+        <div class="prose">
+          <p class="lede">{guide.description}</p>
+          {guide.cover && <div class="hero"><Cover title={guide.title} folio={cluster.name} cover={guide.cover} size="large" /></div>}
+          <Content />
+        </div>
+        {(tool || download) && (
+          <div class="panel row tools">
+            {tool && <a class="button" href={path(locale, "tools", tool.slug)}>{tool.title}</a>}
+            {download && <a class="button ghost" href={`/descargas/${download.id}.pdf`} download data-track="download" data-group="guias">{t.downloads.get}: {download.title}</a>}
+          </div>
+        )}
+        <ShopLinks links={guide.shop} group="guias" locale={locale} />
+        <div class="prose">
+          {guide.faq.length > 0 && (
+            <section>
+              <h2>{t.guide.faq}</h2>
+              {guide.faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+            </section>
+          )}
+          {guide.sources.length > 0 && (
+            <section>
+              <h2>{t.guide.sources}</h2>
+              <ul>{guide.sources.map((s) => <li><a href={s.url} rel="noopener" target="_blank">{s.label}</a></li>)}</ul>
+            </section>
+          )}
+        </div>
+      </div>
+    </div>
+  </article>
+  {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: path(locale, "guides", g!.slug), label: CLUSTERS[g!.cluster][locale].name, title: g!.title }))} />}
+</Base>
+
+<style>
+  .head { padding: 72px 0 0; }
+  .head > * { grid-column: 2 / 5; }
+  .cat { margin: 0 0 14px; }
+  h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.9rem); font-weight: 600; line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance; }
+  .date { margin: 32px 0 0; }
+  .body { padding-top: 48px; align-items: start; }
+  .side { grid-column: 1; font-size: 0.98rem; }
+  .side p { margin: 0 0 12px; }
+  .side li { margin: 0 0 8px; line-height: 1.35; }
+  .side a { text-decoration: none; color: var(--muted); }
+  .side a:hover { color: var(--ink); }
+  .content { grid-column: 2 / 5; }
+  .hero { margin: 40px calc(-1 * var(--gutter)); }
+  .tools { margin: 40px 0; }
+  @media (max-width: 860px) { .side { margin-bottom: 32px; } .head { padding-top: 40px; } }
+</style>

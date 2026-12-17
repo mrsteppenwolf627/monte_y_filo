@@ -1,8 +1,8 @@
 // Avisa a los buscadores de URL nuevas. Solo para la web ya publicada; sin --send no envía nada.
-const site = process.env.NEXT_PUBLIC_SITE_URL;
+const site = process.env.PUBLIC_SITE_URL;
 const key = process.env.INDEXNOW_KEY;
 if (!site || site.includes("localhost") || !key) {
-  console.log("IndexNow desactivado: define NEXT_PUBLIC_SITE_URL (dominio público) e INDEXNOW_KEY.");
+  console.log("IndexNow desactivado: define PUBLIC_SITE_URL (dominio público) e INDEXNOW_KEY.");
   process.exit(0);
 }
 const xml = await (await fetch(`${site}/sitemap.xml`)).text();

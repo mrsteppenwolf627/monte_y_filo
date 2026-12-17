@@ -1,0 +1,28 @@
+---
+import type { Locale } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = dict(locale).newsletter;
+---
+
+<form class="stack newsletter" data-locale={locale}>
+  <label>{t.email}<input name="email" type="email" required class="field" /></label>
+  <label class="check small"><input name="consent" type="checkbox" required /> {t.consent}</label>
+  <div><button class="button">{t.send}</button></div>
+  <p class="ok" role="status" hidden>{t.ok}</p>
+  <p class="error alert" role="alert" hidden>{t.error}</p>
+</form>
+
+<script>
+  for (const form of document.querySelectorAll<HTMLFormElement>("form.newsletter")) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const res = await fetch("/api/subscribe", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: data.get("email"), consent: data.get("consent") === "on", locale: form.dataset.locale, source: location.pathname }) }).catch(() => null);
+      form.querySelector<HTMLElement>(".ok")!.hidden = !res?.ok;
+      form.querySelector<HTMLElement>(".error")!.hidden = Boolean(res?.ok);
+      if (res?.ok) form.reset();
+    });
+  }
+</script>

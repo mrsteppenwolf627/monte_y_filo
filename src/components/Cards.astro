@@ -1,0 +1,31 @@
+---
+// Tarjetas a dos por fila (las de "proyectos" de la plantilla).
+import Cover from "./Cover.astro";
+
+export interface CardItem { href: string; title: string; text: string; folio: string; shade?: number; cover?: { src: string; alt: string }; coverTitle?: string }
+interface Props { items: CardItem[] }
+const { items } = Astro.props;
+---
+
+<div class="grid cards">
+  {items.map((it) => (
+    <a class="card" href={it.href}>
+      <Cover title={it.coverTitle ?? it.title} folio={it.folio} shade={it.shade} cover={it.cover} />
+      <span class="text">
+        <span class="name display">{it.title}</span>
+        <span class="summary">{it.text}</span>
+      </span>
+    </a>
+  ))}
+</div>
+
+<style>
+  .cards { row-gap: 72px; }
+  .card { grid-column: span 2; text-decoration: none; display: block; }
+  .card :global(.cover) { transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) { .card:hover :global(.cover) { transform: translateY(-4px); } }
+  .text { display: grid; gap: 8px; padding-top: 22px; }
+  .name { font-size: clamp(1.4rem, 2.2vw, 1.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em; }
+  .summary { max-width: 32em; color: var(--muted); font-size: 1.05rem; line-height: 1.6; }
+  @media (max-width: 860px) { .cards { row-gap: 48px; } }
+</style>

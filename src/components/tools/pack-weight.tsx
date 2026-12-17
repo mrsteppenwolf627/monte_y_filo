@@ -1,7 +1,6 @@
-"use client";
 import { useEffect, useState } from "react";
-import { packSummary, type PackItem } from "@/lib/tools/pack";
-import { track } from "@/lib/track";
+import { packSummary, type PackItem } from "../../lib/tools/pack";
+import { track } from "../../lib/track";
 
 const T = {
   es: { body: "Tu peso (kg)", item: "Objeto", grams: "Gramos", add: "Añadir", remove: "Quitar", total: "Total", ofBody: "de tu peso", pending: "sin meter", print: "Imprimir", reset: "Restablecer", hint: "Pesa cada cosa en una báscula de cocina. Tu lista se guarda solo en este navegador.", newItem: "Nuevo objeto", extra: "Otros",
@@ -42,30 +41,30 @@ export function PackWeight({ locale }: { locale: "es" | "en" }) {
   }
 
   return (
-    <div className="card space-y-4">
-      <p className="text-sm text-muted">{t.hint}</p>
-      <label className="block">{t.body}<input type="number" min={20} max={200} value={body} onChange={(e) => setBody(e.target.value)} className="field mt-1" /></label>
-      <ul className="space-y-2">
+    <div className="panel stack">
+      <p className="small muted">{t.hint}</p>
+      <label className="">{t.body}<input type="number" min={20} max={200} value={body} onChange={(e) => setBody(e.target.value)} className="field" /></label>
+      <ul className="plain stack">
         {items.map((i) => (
-          <li key={i.id} className="flex items-center gap-2">
+          <li key={i.id} className="row">
             <input type="checkbox" checked={i.packed} onChange={(e) => update(i.id, { packed: e.target.checked })} aria-label={i.name} />
-            <span className="flex-1">{i.name} <span className="text-sm text-muted">· {i.category}</span></span>
-            <input type="number" min={0} value={i.grams || ""} onChange={(e) => update(i.id, { grams: Number(e.target.value) })} aria-label={`${t.grams}: ${i.name}`} placeholder="g" className="field !w-24" />
-            <button type="button" onClick={() => setItems((l) => l.filter((x) => x.id !== i.id))} aria-label={`${t.remove}: ${i.name}`} className="px-2 text-muted">✕</button>
+            <span className="grow">{i.name} <span className="small muted">· {i.category}</span></span>
+            <input type="number" min={0} value={i.grams || ""} onChange={(e) => update(i.id, { grams: Number(e.target.value) })} aria-label={`${t.grams}: ${i.name}`} placeholder="g" className="field narrow" />
+            <button type="button" onClick={() => setItems((l) => l.filter((x) => x.id !== i.id))} aria-label={`${t.remove}: ${i.name}`} className="button ghost">✕</button>
           </li>
         ))}
       </ul>
-      <form onSubmit={add} className="flex gap-2">
+      <form onSubmit={add} className="row">
         <input value={name} onChange={(e) => setName(e.target.value)} placeholder={t.newItem} aria-label={t.item} className="field" />
-        <button className="btn">{t.add}</button>
+        <button className="button">{t.add}</button>
       </form>
-      <p role="status" className="text-xl font-semibold">
+      <p role="status" className="big">
         {t.total}: {(s.grams / 1000).toFixed(2)} kg{s.percent !== null && s.grams > 0 ? ` · ${s.percent.toFixed(0)} % ${t.ofBody}` : ""} · {s.pending} {t.pending}
       </p>
-      <ul className="text-sm text-muted">{s.byCategory.map(([c, g]) => <li key={c}>{c}: {(g / 1000).toFixed(2)} kg</li>)}</ul>
-      <div className="flex gap-3">
-        <button type="button" onClick={() => window.print()} className="btn-ghost">{t.print}</button>
-        <button type="button" onClick={() => { setItems(initial()); setBody(""); }} className="btn-ghost">{t.reset}</button>
+      <ul className="small muted">{s.byCategory.map(([c, g]) => <li key={c}>{c}: {(g / 1000).toFixed(2)} kg</li>)}</ul>
+      <div className="row">
+        <button type="button" onClick={() => window.print()} className="button ghost">{t.print}</button>
+        <button type="button" onClick={() => { setItems(initial()); setBody(""); }} className="button ghost">{t.reset}</button>
       </div>
     </div>
   );

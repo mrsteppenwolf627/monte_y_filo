@@ -1,0 +1,24 @@
+---
+import Base from "../layouts/Base.astro";
+import type { PageRef } from "../lib/pages";
+import { INFO, type InfoId } from "../../content/pages";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const info = INFO[id as InfoId][page.locale];
+---
+
+<Base page={page} locale={page.locale} promo={false}>
+  <div class="grid body">
+    <h1 class="display">{info.title}</h1>
+    <div class="content prose">{info.body.map((p) => <p>{p}</p>)}</div>
+  </div>
+</Base>
+
+<style>
+  .body { padding: 96px 0 64px; align-items: start; }
+  h1 { grid-column: 1 / 2; margin: 0; font-size: clamp(2.2rem, 3.6vw, 3rem); font-weight: 500; line-height: 1; letter-spacing: -0.03em; overflow-wrap: break-word; hyphens: auto; }
+  .content { grid-column: 2 / 5; }
+  .content p:first-child { margin-top: 0; }
+  @media (max-width: 860px) { .body { padding-top: 48px; } h1 { margin-bottom: 24px; } }
+</style>

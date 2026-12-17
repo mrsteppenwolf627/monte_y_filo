@@ -3,7 +3,7 @@ export const MONETIZATION = {
   amazon: {
     domain: "www.amazon.es",
     /** Sin tag no hay afiliación (los enlaces funcionan igual). */
-    tag: process.env.NEXT_PUBLIC_AMAZON_TAG?.trim() || "",
+    tag: import.meta.env?.PUBLIC_AMAZON_TAG?.trim() || "",
     /** IDs de seguimiento por grupo de páginas (créalos en Amazon y rellénalos). */
     groupTags: { guias: "", equipo: "", herramientas: "" } as Record<string, string>,
   },

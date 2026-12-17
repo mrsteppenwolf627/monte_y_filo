@@ -1,0 +1,22 @@
+---
+import { amazonUrl, affiliateActive, type AffiliateGroup } from "../lib/affiliate";
+import { dict } from "../i18n/dict";
+import type { Locale } from "../i18n/routes";
+interface Props { links: readonly { label: string; query: string }[]; group: AffiliateGroup; locale: Locale }
+const { links, group, locale } = Astro.props;
+const t = dict(locale);
+---
+
+{links.length > 0 && (
+  <aside class="panel shop">
+    <div class="row">
+      {links.map((l) => <a class="button ghost" href={amazonUrl(l.query, group)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group={group}>{l.label} · {t.gear.search}</a>)}
+    </div>
+    <p class="small muted">{affiliateActive() ? t.affiliate.on : t.affiliate.off}</p>
+  </aside>
+)}
+
+<style>
+  .shop { margin: 40px 0; font-family: var(--sans); font-size: 1rem; }
+  .shop p { margin-bottom: 0; }
+</style>
