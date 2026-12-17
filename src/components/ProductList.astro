@@ -1,0 +1,36 @@
+---
+// Fichas de un directorio, explicadas una a una, con su enlace de afiliado.
+import { amazonUrl, affiliateActive, type AffiliateGroup } from "../lib/affiliate";
+import { dict } from "../i18n/dict";
+import type { Product } from "../../content/products";
+interface Props { items: Product[]; group: AffiliateGroup }
+const { items, group } = Astro.props;
+---
+
+<p class="small muted notice">{affiliateActive() ? dict("es").affiliate.on : dict("es").affiliate.off}</p>
+{items.map((p) => (
+  <article class="product panel" id={p.id}>
+    <h2 class="display">{p.name}</h2>
+    <p>{p.what}</p>
+    <dl>
+      <dt>Para quién</dt><dd>{p.forWho}</dd>
+      <dt>Comprueba antes</dt><dd>{p.check}</dd>
+      {p.maker && p.maker.specs.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+    </dl>
+    {p.maker?.verification === "pending" && <p class="alert small">Dato provisional: pendiente de contrastar con la ficha oficial.</p>}
+    <div class="row">
+      <a class="button" href={amazonUrl(p.query, group, p.asin)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group={group}>Ver en Amazon</a>
+      {p.maker && <a class="small" href={p.maker.url} target="_blank" rel="noopener">Web del fabricante (consultada {p.maker.checked})</a>}
+    </div>
+  </article>
+))}
+
+<style>
+  .notice { margin: 0 0 24px; }
+  .product { margin: 0 0 24px; scroll-margin-top: 24px; line-height: 1.6; }
+  h2 { margin: 0 0 8px; font-size: 1.5rem; font-weight: 600; }
+  dl { display: grid; grid-template-columns: 10rem 1fr; gap: 6px 16px; margin: 16px 0; }
+  dt { color: var(--muted); font-variant-caps: all-small-caps; letter-spacing: 0.06em; font-weight: 700; }
+  dd { margin: 0; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 8px; } }
+</style>

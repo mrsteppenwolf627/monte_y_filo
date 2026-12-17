@@ -1,9 +1,10 @@
 import { LOCALES, path, type Locale } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "./content";
-import { CLUSTERS, type ClusterId } from "../../content/clusters";
+import { CLUSTERS, CLUSTER_IDS, type Cluster, type Sub } from "../../content/clusters";
 import { TOOLS, TOOL_IDS } from "../../content/tools";
-import { PRODUCTS } from "../../content/products";
+import { DIRECTORIES } from "../../content/products";
+import { EBOOKS } from "../../content/ebooks";
 import { INFO, type InfoId } from "../../content/pages";
 import { SITE } from "../config/site";
 
@@ -12,9 +13,20 @@ export interface PageRef { key: string; locale: Locale; path: string; title: str
 
 const BASE = "2026-12-17";
 
-export async function clustersWithGuides(locale: Locale) {
+/** Clústeres y subclústeres que tienen página en un idioma (con texto y con guías o directorio). */
+export async function tree(locale: Locale) {
   const guides = await getGuides(locale);
-  return (Object.keys(CLUSTERS) as ClusterId[]).filter((c) => guides.some((g) => g.cluster === c));
+  return CLUSTER_IDS.flatMap((id) => {
+    const cluster: Cluster = CLUSTERS[id];
+    const text = cluster[locale];
+    if (!text) return [];
+    const subs = Object.entries(cluster.subs as Record<string, Sub>).flatMap(([sub, s]) => {
+      const st = s[locale];
+      const has = guides.some((g) => g.cluster === id && g.sub === sub) || (locale === "es" && DIRECTORIES.some((d) => d.cluster === id && d.sub === sub));
+      return st && has ? [{ id: sub, text: st, path: path(locale, undefined, `${text.slug}/${st.slug}`) }] : [];
+    });
+    return subs.length ? [{ id, text, path: path(locale, undefined, text.slug), subs }] : [];
+  });
 }
 
 export async function allPages(): Promise<PageRef[]> {
@@ -26,12 +38,12 @@ export async function allPages(): Promise<PageRef[]> {
       ref("guides", path(locale, "guides"), t.nav.guides, t.home.intro),
       ref("tools", path(locale, "tools"), t.tools.title, t.tools.intro),
       ref("downloads", path(locale, "downloads"), t.downloads.title, t.downloads.intro),
-      ref("gear", path(locale, "gear"), t.gear.title, t.gear.intro),
-      ref("shop", path(locale, "shop"), t.shop.title, t.shop.intro),
+      ...(locale === "es" ? [ref("gear", path(locale, "gear"), t.gear.title, t.gear.intro), ref("ebooks", path(locale, "ebooks"), "Ebooks de cuchillos y bushcraft", "Manuales en PDF sobre afilado y bushcraft, con muestra gratuita para descargar antes de decidir.")] : []),
       ...(await getGuides(locale)).map((g) => ref(`guide:${g.key}`, path(locale, "guides", g.slug), g.title, g.description, g.updated)),
-      ...(await clustersWithGuides(locale)).map((c) => ref(`topic:${c}`, path(locale, "topics", CLUSTERS[c][locale].slug), CLUSTERS[c][locale].name, CLUSTERS[c][locale].intro)),
+      ...(await tree(locale)).flatMap((c) => [ref(`hub:${c.id}`, c.path, c.text.title, c.text.intro), ...c.subs.map((s) => ref(`sub:${c.id}/${s.id}`, s.path, s.text.title, `${s.text.intro} ${locale === "es" ? "Guías prácticas con criterios claros y sin reseñas inventadas." : "Practical guides with clear criteria and no made-up reviews."}`))]),
       ...TOOL_IDS.map((id) => ref(`tool:${id}`, path(locale, "tools", TOOLS[id][locale].slug), TOOLS[id][locale].title, TOOLS[id][locale].description)),
-      ...PRODUCTS.map((p) => ref(`product:${p.id}`, path(locale, "gear", p.id), `${p.brand} ${p.name}: ${locale === "es" ? "datos" : "specs"}`, p.goodFor[locale], p.checked)),
+      ...(locale === "es" ? DIRECTORIES.map((d) => ref(`dir:${d.id}`, path(locale, "gear", d.id), d.title, d.description)) : []),
+      ...(locale === "es" ? EBOOKS.map((b) => ref(`ebook:${b.id}`, path(locale, "ebooks", b.id), b.title, b.description)) : []),
       ...(Object.keys(INFO) as InfoId[]).map((id) => ref(`info:${id}`, path(locale, id), INFO[id][locale].title, INFO[id][locale].body[0])),
     ];
   }));

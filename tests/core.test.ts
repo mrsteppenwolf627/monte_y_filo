@@ -4,6 +4,8 @@ import { spineHeightMm } from "../src/lib/tools/sharpening";
 import { packSummary } from "../src/lib/tools/pack";
 import { path } from "../src/i18n/routes";
 import { eventSchema, leadSchema } from "../src/lib/validation";
+import { amazonUrl } from "../src/lib/affiliate";
+import { ALL_PRODUCTS } from "../content/products";
 
 describe("normativa de cuchillos", () => {
   const k = (kind: "fixed" | "folding" | "automatic", bladeCm: number, doubleEdgedPointed = false) => classifyKnife({ kind, bladeCm, doubleEdgedPointed });
@@ -35,7 +37,7 @@ describe("peso de mochila", () => {
 describe("rutas", () => {
   it("genera URL por idioma", () => {
     expect(path("es", "guides", "x")).toBe("/guias/x");
-    expect(path("en", "gear")).toBe("/en/gear");
+    expect(path("es", undefined, "cuchillos/navajas")).toBe("/cuchillos/navajas");
     expect(path("es")).toBe("/");
   });
 });
@@ -44,5 +46,12 @@ describe("entradas de la API", () => {
   it("no admite URL con parámetros ni correos sin consentimiento", () => {
     expect(eventSchema.safeParse({ metric: "download", group: "", page: "/x?email=a@b.c" }).success).toBe(false);
     expect(leadSchema.safeParse({ email: "a@b.es", consent: false, locale: "es", source: "/" }).success).toBe(false);
+  });
+});
+
+describe("afiliación", () => {
+  it("todo enlace lleva la etiqueta y los ids de producto no se repiten", () => {
+    for (const p of ALL_PRODUCTS) expect(amazonUrl(p.query, "equipo", p.asin)).toContain("tag=");
+    expect(new Set(ALL_PRODUCTS.map((p) => p.id)).size).toBe(ALL_PRODUCTS.length);
   });
 });

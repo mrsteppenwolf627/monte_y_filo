@@ -1,0 +1,49 @@
+---
+import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import Strip from "../components/Strip.astro";
+import ProductList from "../components/ProductList.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { getGuides } from "../lib/content";
+import { absolute, crumbsLd, tree, type PageRef } from "../lib/pages";
+import { DIRECTORIES } from "../../content/products";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const { locale } = page;
+const d = DIRECTORIES.find((x) => x.id === id)!;
+const cluster = (await tree(locale)).find((c) => c.id === d.cluster)!;
+const sub = cluster.subs.find((s) => s.id === d.sub)!;
+const guides = (await getGuides(locale)).filter((g) => g.directory === d.id || (g.cluster === d.cluster && g.sub === d.sub));
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.text.name, path: cluster.path }, { name: sub.text.name, path: sub.path }, { name: d.title, path: page.path }];
+const list = { "@context": "https://schema.org", "@type": "ItemList", name: d.title, itemListElement: d.items.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${absolute(page.path)}#${p.id}` })) };
+---
+
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list]}>
+  <Crumbs items={crumbs} />
+  <section class="grid intro">
+    <h1 class="display">{d.title}</h1>
+    <p>{d.intro}</p>
+  </section>
+  <div class="grid body">
+    <aside class="side">
+      <p class="tick tick-inset">Antes de elegir</p>
+      <ul class="plain">{d.howTo.map((h) => <li>{h}</li>)}</ul>
+      <p class="tick tick-inset">En esta lista</p>
+      <ul class="plain">{d.items.map((p) => <li><a href={`#${p.id}`}>{p.name}</a></li>)}</ul>
+    </aside>
+    <div class="content"><ProductList items={d.items} group="equipo" /></div>
+  </div>
+  {guides.length > 0 && <Strip heading="Guías relacionadas" items={guides.map((g) => ({ href: path(locale, "guides", g.slug), label: sub.text.name, title: g.title }))} />}
+</Base>
+
+<style>
+  .body { align-items: start; }
+  .side { grid-column: 1; font-size: 0.98rem; }
+  .side li { margin: 0 0 8px; line-height: 1.4; color: var(--muted); }
+  .side p { margin: 24px 0 12px; }
+  .side p:first-child { margin-top: 0; }
+  .content { grid-column: 2 / 5; }
+  @media (max-width: 860px) { .side { margin-bottom: 32px; } }
+</style>

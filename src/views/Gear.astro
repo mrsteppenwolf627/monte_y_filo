@@ -4,7 +4,8 @@ import Cards from "../components/Cards.astro";
 import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import type { PageRef } from "../lib/pages";
-import { PRODUCTS } from "../../content/products";
+import { DIRECTORIES } from "../../content/products";
+import { CLUSTERS, CLUSTER_IDS, type Sub } from "../../content/clusters";
 
 interface Props { page: PageRef }
 const { page } = Astro.props;
@@ -17,5 +18,5 @@ const t = dict(locale).gear;
     <h1 class="display">{t.title}</h1>
     <p>{t.intro}</p>
   </section>
-  <Cards items={PRODUCTS.map((p, i) => ({ href: path(locale, "gear", p.id), title: `${p.brand} ${p.name}`, text: p.goodFor[locale], folio: t.specs, shade: i }))} />
+  <Cards items={DIRECTORIES.map((d) => ({ href: path(locale, "gear", d.id), title: d.title, text: d.intro, folio: CLUSTERS[d.cluster].es.name, coverTitle: (CLUSTERS[d.cluster].subs as Record<string, Sub>)[d.sub].es.name, shade: CLUSTER_IDS.indexOf(d.cluster) }))} />
 </Base>

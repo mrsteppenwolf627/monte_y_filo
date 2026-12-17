@@ -6,9 +6,10 @@ import { SITE } from "../config/site";
 import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "../lib/content";
-import { absolute, clustersWithGuides, type PageRef } from "../lib/pages";
-import { CLUSTERS } from "../../content/clusters";
+import { absolute, tree, type PageRef } from "../lib/pages";
+import { CLUSTERS, clusterName } from "../../content/clusters";
 import { TOOLS, TOOL_IDS } from "../../content/tools";
+import { DIRECTORIES } from "../../content/products";
 import { DOWNLOADS } from "../../content/downloads";
 
 interface Props { page: PageRef }
@@ -16,7 +17,7 @@ const { page } = Astro.props;
 const { locale } = page;
 const t = dict(locale);
 const pillars = (await getGuides(locale)).filter((g) => g.role === "pillar").slice(0, 6);
-const clusters = await clustersWithGuides(locale);
+const clusters = await tree(locale);
 ---
 
 <Base page={page} locale={locale} jsonld={[{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: absolute(page.path), inLanguage: locale }]}>
@@ -26,14 +27,16 @@ const clusters = await clustersWithGuides(locale);
   </section>
 
   <nav class="grid topics" aria-label={t.home.topics}>
-    {clusters.map((c) => <p class="tick"><a class="category" href={path(locale, "topics", CLUSTERS[c][locale].slug)}>{CLUSTERS[c][locale].name}</a></p>)}
+    {clusters.map((c) => <p class="tick"><a class="category" href={c.path}>{c.text.name}</a></p>)}
   </nav>
 
   <section aria-label={t.home.latest}>
-    <Cards items={pillars.map((g, i) => ({ href: path(locale, "guides", g.slug), title: g.title, text: g.description, folio: t.guide.topic, coverTitle: CLUSTERS[g.cluster][locale].name, shade: i, cover: g.cover }))} />
+    <Cards items={pillars.map((g, i) => ({ href: path(locale, "guides", g.slug), title: g.title, text: g.description, folio: t.guide.topic, coverTitle: clusters.find((c) => c.id === g.cluster)!.text.name, shade: i, cover: g.cover }))} />
   </section>
 
-  <Strip heading={t.home.tools} more={{ href: path(locale, "tools"), label: t.nav.tools }} items={TOOL_IDS.map((id) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), label: CLUSTERS[TOOLS[id].cluster][locale].name, title: TOOLS[id][locale].title, text: TOOLS[id][locale].description }))} />
+  {clusters.map((c) => <Strip heading={c.text.name} more={{ href: c.path, label: locale === "es" ? "Ver todo" : "See all" }} items={c.subs.slice(0, 4).map((s) => ({ href: s.path, label: s.text.name, title: s.text.title, text: s.text.intro }))} />)}
+  {locale === "es" && <Strip heading="Directorios de material" more={{ href: path(locale, "gear"), label: "Ver todos" }} items={DIRECTORIES.slice(0, 4).map((d) => ({ href: path(locale, "gear", d.id), label: `${d.items.length} modelos`, title: d.title }))} />}
+  <Strip heading={t.home.tools} more={{ href: path(locale, "tools"), label: t.nav.tools }} items={TOOL_IDS.map((id) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), label: clusterName(TOOLS[id].cluster, locale), title: TOOLS[id][locale].title, text: TOOLS[id][locale].description }))} />
   <Strip heading={t.home.downloads} more={{ href: path(locale, "downloads"), label: t.nav.downloads }} items={DOWNLOADS.slice(0, 4).map((d) => ({ href: path(locale, "downloads"), label: "PDF", title: d.title, text: d.description }))} />
 </Base>
 

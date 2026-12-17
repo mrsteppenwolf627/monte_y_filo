@@ -1,0 +1,9 @@
+---
+// Mención de un producto dentro de una guía: <P id="..."/> enlaza a Amazon con la etiqueta de afiliado.
+import { amazonUrl } from "../lib/affiliate";
+import { findProduct } from "../../content/products";
+interface Props { id: string }
+const p = findProduct(Astro.props.id);
+if (!p) throw new Error(`Producto inexistente: ${Astro.props.id}`);
+---
+<a href={amazonUrl(p.query, "guias", p.asin)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group="guias"><slot>{p.name}</slot></a>

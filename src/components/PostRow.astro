@@ -9,12 +9,12 @@ import { CLUSTERS } from "../../content/clusters";
 interface Props { guide: Guide }
 const { guide } = Astro.props;
 const { locale } = guide;
-const cluster = CLUSTERS[guide.cluster][locale];
+const cluster = CLUSTERS[guide.cluster][locale as "es"];
 const href = path(locale, "guides", guide.slug);
 ---
 
 <article class="grid post">
-  <p class="tick cat"><a class="category" href={path(locale, "topics", cluster.slug)}>{cluster.name}</a></p>
+  <p class="tick cat"><a class="category" href={path(locale, undefined, cluster.slug)}>{cluster.name}</a></p>
   <p class="tick date">{dict(locale).guide.updated} <time datetime={guide.updated}>{guide.updated}</time></p>
   <h2 class="title display"><a href={href}>{guide.title}</a></h2>
   <p class="summary">{guide.description}</p>

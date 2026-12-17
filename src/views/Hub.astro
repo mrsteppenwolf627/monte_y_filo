@@ -1,0 +1,54 @@
+---
+// Página de clúster o de subclúster: baja a sus artículos, a sus directorios y a sus hermanos.
+import Base from "../layouts/Base.astro";
+import Cards from "../components/Cards.astro";
+import Crumbs from "../components/Crumbs.astro";
+import Strip from "../components/Strip.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+import { getGuides } from "../lib/content";
+import { crumbsLd, absolute, tree, type PageRef } from "../lib/pages";
+import { DIRECTORIES } from "../../content/products";
+import { TOOLS, TOOL_IDS } from "../../content/tools";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const { locale } = page;
+const t = dict(locale);
+const [clusterId, subId] = id.split("/");
+const all = await tree(locale);
+const cluster = all.find((c) => c.id === clusterId)!;
+const sub = cluster.subs.find((s) => s.id === subId);
+const text = sub?.text ?? cluster.text;
+const shade = all.indexOf(cluster);
+const guides = (await getGuides(locale)).filter((g) => g.cluster === clusterId && (!subId || g.sub === subId));
+const dirs = locale === "es" ? DIRECTORIES.filter((d) => d.cluster === clusterId && (!subId || d.sub === subId)) : [];
+const tools = !subId ? TOOL_IDS.filter((tool) => TOOLS[tool].cluster === clusterId) : [];
+const items = guides.map((g, i) => ({ href: path(locale, "guides", g.slug), title: g.title, text: g.description, folio: cluster.text.name, coverTitle: g.title, shade: shade + i, cover: g.cover }));
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.text.name, path: cluster.path }, ...(sub ? [{ name: sub.text.name, path: sub.path }] : [])];
+const list = { "@context": "https://schema.org", "@type": "CollectionPage", name: text.title, url: absolute(page.path), hasPart: guides.map((g) => ({ "@type": "Article", headline: g.title, url: absolute(path(locale, "guides", g.slug)) })) };
+const es = locale === "es";
+---
+
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list]}>
+  <Crumbs items={crumbs} />
+  <section class="grid intro">
+    <h1 class="display">{text.title}</h1>
+    <p>{text.intro}</p>
+  </section>
+  <nav class="grid subs" aria-label={es ? "Subtemas" : "Subtopics"}>
+    {cluster.subs.map((s) => <p class="tick"><a class="category" href={s.path} aria-current={s.id === subId ? "page" : undefined}>{s.text.name}</a></p>)}
+  </nav>
+  <Cards items={items} />
+  {dirs.length > 0 && <Strip heading={es ? "Directorios de material" : "Directories"} items={dirs.map((d) => ({ href: path(locale, "gear", d.id), label: `${d.items.length} modelos`, title: d.title, text: d.intro }))} />}
+  {tools.length > 0 && <Strip heading={t.home.tools} items={tools.map((tool) => ({ href: path(locale, "tools", TOOLS[tool][locale].slug), label: cluster.text.name, title: TOOLS[tool][locale].title }))} />}
+  <Strip heading={es ? "Otros temas" : "Other topics"} items={all.filter((c) => c.id !== clusterId).map((c) => ({ href: c.path, label: c.text.name, title: c.text.title }))} />
+</Base>
+
+<style>
+  .subs { row-gap: 14px; padding-bottom: 48px; }
+  .subs p { margin: 0; }
+  [aria-current="page"] { text-decoration: underline; }
+  @media (max-width: 860px) { .subs { grid-template-columns: 1fr 1fr; } .subs > p { grid-column: auto !important; } }
+</style>

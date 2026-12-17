@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "astro dev --port 3000",
-    "prebuild": "node scripts/printables.mjs",
+    "prebuild": "node scripts/printables.mjs && node scripts/ebooks.mjs",
     "build": "astro build",
     "start": "astro preview --port 3000",
     "type-check": "astro check",

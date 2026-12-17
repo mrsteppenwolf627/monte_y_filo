@@ -271,3 +271,4 @@ main a:focus-visible img {
 @media (max-width: 860px) { .prose { font-size: 1.15rem; } .prose table { display: block; overflow-x: auto; } }
 
 @media print { .site-header, .site-footer, .promo, .guides, .intro p { display: none !important; } }
+

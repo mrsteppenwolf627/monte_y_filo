@@ -2,10 +2,10 @@ import { MONETIZATION } from "../config/monetization";
 
 export type AffiliateGroup = "guias" | "equipo" | "herramientas";
 
-/** Enlace a la búsqueda de Amazon: no depende de ASIN ni muestra precios. */
-export function amazonUrl(query: string, group: AffiliateGroup): string {
-  const url = new URL(`https://${MONETIZATION.amazon.domain}/s`);
-  url.searchParams.set("k", query);
+/** Con ASIN va a la ficha; sin él, a la búsqueda del modelo. Nunca muestra precios. */
+export function amazonUrl(query: string, group: AffiliateGroup, asin?: string): string {
+  const url = new URL(`https://${MONETIZATION.amazon.domain}/${asin ? `dp/${asin}` : "s"}`);
+  if (!asin) url.searchParams.set("k", query);
   const tag = MONETIZATION.amazon.groupTags[group] || MONETIZATION.amazon.tag;
   if (tag) url.searchParams.set("tag", tag);
   return url.toString();

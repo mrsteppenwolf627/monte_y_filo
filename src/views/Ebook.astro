@@ -1,0 +1,45 @@
+---
+import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import Cover from "../components/Cover.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { getGuides } from "../lib/content";
+import { crumbsLd, type PageRef } from "../lib/pages";
+import { EBOOKS } from "../../content/ebooks";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const { locale } = page;
+const b = EBOOKS.find((x) => x.id === id)!;
+const guides = await getGuides(locale);
+const chapters = b.chapters.map((slug) => { const g = guides.find((x) => x.slug === slug); if (!g) throw new Error(`Capítulo inexistente: ${slug}`); return g; });
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path: path(locale, "ebooks") }, { name: b.title, path: page.path }];
+---
+
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+  <Crumbs items={crumbs} />
+  <section class="grid intro">
+    <h1 class="display">{b.title}</h1>
+    <p>{b.description}</p>
+  </section>
+  <div class="grid body">
+    <div class="cover-col"><Cover title={b.title} folio="Ebook PDF" shade={1} /></div>
+    <div class="content prose">
+      <p>{b.forWho}</p>
+      <h2>Qué incluye</h2>
+      <ol>{chapters.map((g) => <li><a href={path(locale, "guides", g.slug)}>{g.title}</a></li>)}</ol>
+      <p>El ebook reúne estas guías, que puedes leer gratis en la web, en un PDF para leer sin conexión o imprimir.</p>
+      <p><a class="button" href={`/muestras/${b.id}-muestra.pdf`} download data-track="download" data-group="ebooks">Descargar muestra gratis</a></p>
+      <p class="alert">La compra todavía no está disponible.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .body { align-items: start; }
+  .cover-col { grid-column: 1 / 3; }
+  .content { grid-column: 3 / 5; font-size: 1.1rem; }
+  .content p:first-child { margin-top: 0; }
+  @media (max-width: 860px) { .cover-col { margin-bottom: 24px; } }
+</style>

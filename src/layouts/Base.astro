@@ -5,7 +5,7 @@ import { Font } from "astro:assets";
 import { SITE } from "../config/site";
 import { path, type Locale } from "../i18n/routes";
 import { dict } from "../i18n/dict";
-import { absolute, alternates, type PageRef } from "../lib/pages";
+import { absolute, alternates, tree, type PageRef } from "../lib/pages";
 import Promo from "../components/Promo.astro";
 
 interface Props { page?: PageRef; locale: Locale; jsonld?: object[]; promo?: boolean }
@@ -17,10 +17,10 @@ const alt = page ? await alternates(page.key) : {};
 const isHome = page?.key === "home";
 const title = !page ? `${t.notFound} | ${SITE.name}` : isHome ? `${page.title} | ${SITE.name}` : `${page.title} | ${SITE.name}`;
 const description = page?.description.slice(0, 165);
-const nav = (["guides", "tools", "downloads", "gear", "shop"] as const).map((s) => {
-  const href = path(locale, s);
-  return { href, label: t.nav[s], current: page?.path === href || page?.path.startsWith(href + "/") };
-});
+const nav = [
+  ...(await tree(locale)).map((c) => ({ href: c.path, label: c.text.name })),
+  ...(locale === "es" ? [{ href: path(locale, "gear"), label: t.nav.gear }, { href: path(locale, "ebooks"), label: t.nav.ebooks }] : []),
+].map((n) => ({ ...n, current: page?.path === n.href || page?.path.startsWith(n.href + "/") }));
 ---
 
 <!doctype html>
@@ -66,6 +66,7 @@ const nav = (["guides", "tools", "downloads", "gear", "shop"] as const).map((s) 
       <footer class="grid site-footer">
         <p>{SITE.name}. {t.footer.note}</p>
         <nav aria-label={locale === "es" ? "Pie" : "Footer"}>
+          {(["guides", "tools", "downloads"] as const).map((s) => <a href={path(locale, s)}>{t.nav[s]}</a>)}
           {(["about", "affiliates", "legal", "privacy", "cookies"] as const).map((s) => <a href={path(locale, s)}>{t.footer[s]}</a>)}
         </nav>
       </footer>
@@ -86,7 +87,7 @@ const nav = (["guides", "tools", "downloads", "gear", "shop"] as const).map((s) 
   .skip:focus-visible { transform: none; }
   main:focus { outline: none; }
   .site-header { align-items: center; padding: 28px 0; border-bottom: 1px solid var(--grid); }
-  .wordmark { grid-column: 1 / 2; font-size: 1.35rem; font-weight: 700; font-variant-caps: all-small-caps; letter-spacing: 0.08em; text-decoration: none; white-space: nowrap; }
+  .wordmark { grid-column: 1 / 2; align-self: start; font-size: 1.35rem; font-weight: 700; font-variant-caps: all-small-caps; letter-spacing: 0.08em; text-decoration: none; white-space: nowrap; }
   .site-header nav { grid-column: 2 / 5; display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: flex-end; }
   nav a { text-decoration: none; color: var(--muted); }
   nav a:hover, nav a[aria-current="page"] { color: var(--ink); }

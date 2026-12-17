@@ -11,9 +11,9 @@ import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "../lib/content";
 import { absolute, crumbsLd, type PageRef } from "../lib/pages";
-import { CLUSTERS } from "../../content/clusters";
+import { CLUSTERS, clusterName } from "../../content/clusters";
 import { TOOLS, type ToolId } from "../../content/tools";
-import { PRODUCTS } from "../../content/products";
+import { ALL_PRODUCTS } from "../../content/products";
 
 interface Props { page: PageRef; id: string }
 const { page, id } = Astro.props;
@@ -22,7 +22,7 @@ const t = dict(locale);
 const meta = TOOLS[id as ToolId][locale];
 const crumbs = [{ name: SITE.name, path: path(locale) }, { name: t.tools.title, path: path(locale, "tools") }, { name: meta.title, path: page.path }];
 const guides = (await getGuides(locale)).filter((g) => g.tool === id || g.cluster === TOOLS[id as ToolId].cluster);
-const options = PRODUCTS.map((p) => ({ name: `${p.brand} ${p.name}`, href: path(locale, "gear", p.id), type: p.type, steelKind: p.steelKind }));
+const options = locale === "es" ? ALL_PRODUCTS.filter((p) => p.type && p.steelKind).map((p) => ({ name: p.name, href: `${path(locale, "gear", p.directory.id)}#${p.id}`, type: p.type!, steelKind: p.steelKind! })) : [];
 const app = { "@context": "https://schema.org", "@type": "WebApplication", name: meta.title, description: meta.description, url: absolute(page.path), applicationCategory: "UtilitiesApplication", operatingSystem: "Web", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } };
 ---
 
@@ -40,7 +40,7 @@ const app = { "@context": "https://schema.org", "@type": "WebApplication", name:
       {id === "knife-selector" && <KnifeSelector client:load locale={locale} options={options} />}
     </div>
   </div>
-  {guides.length > 0 && <Strip heading={t.guide.related} items={guides.map((g) => ({ href: path(locale, "guides", g.slug), label: CLUSTERS[g.cluster][locale].name, title: g.title }))} />}
+  {guides.length > 0 && <Strip heading={t.guide.related} items={guides.map((g) => ({ href: path(locale, "guides", g.slug), label: clusterName(g.cluster, locale), title: g.title }))} />}
 </Base>
 
 <style>

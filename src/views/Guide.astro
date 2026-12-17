@@ -3,13 +3,16 @@ import { render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Cover from "../components/Cover.astro";
 import Strip from "../components/Strip.astro";
+import P from "../components/P.astro";
 import ShopLinks from "../components/ShopLinks.astro";
 import { SITE } from "../config/site";
 import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "../lib/content";
-import { absolute, crumbsLd, type PageRef } from "../lib/pages";
-import { CLUSTERS } from "../../content/clusters";
+import { absolute, crumbsLd, tree, type PageRef } from "../lib/pages";
+import { findProduct, DIRECTORIES } from "../../content/products";
+import { affiliateActive, amazonUrl } from "../lib/affiliate";
+import { CLUSTERS, clusterName } from "../../content/clusters";
 import { TOOLS } from "../../content/tools";
 import { DOWNLOADS } from "../../content/downloads";
 
@@ -20,10 +23,14 @@ const t = dict(locale);
 const all = await getGuides(locale);
 const guide = all.find((g) => g.key === id)!;
 const { Content, headings } = await render(guide.entry);
-const cluster = CLUSTERS[guide.cluster][locale];
+const hub = (await tree(locale)).find((c) => c.id === guide.cluster)!;
+const sub = hub.subs.find((s) => s.id === guide.sub)!;
+const cluster = hub.text;
+const products = locale === "es" ? guide.products.map((pid) => findProduct(pid)!) : [];
+const directory = locale === "es" ? DIRECTORIES.find((d) => d.id === guide.directory) : undefined;
 // Relacionadas declaradas más el resto del clúster: así todo satélite enlaza a su pilar y viceversa.
-const related = [...new Set([...guide.related.map((k) => all.find((g) => g.key === k)), ...all.filter((g) => g.cluster === guide.cluster)])].filter((g) => g !== undefined && g.key !== guide.key);
-const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.name, path: path(locale, "topics", cluster.slug) }, { name: guide.title, path: page.path }];
+const related = [...new Set([...guide.related.map((k) => all.find((g) => g.key === k)), ...all.filter((g) => g.cluster === guide.cluster && g.sub === guide.sub), ...all.filter((g) => g.cluster === guide.cluster)])].filter((g) => g !== undefined && g.key !== guide.key).slice(0, 8);
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.name, path: hub.path }, { name: sub.text.name, path: sub.path }, { name: guide.title, path: page.path }];
 const tool = guide.tool ? TOOLS[guide.tool][locale] : null;
 const download = locale === "es" ? DOWNLOADS.find((d) => d.id === guide.download) : undefined;
 const jsonld = [
@@ -37,7 +44,7 @@ const toc = headings.filter((h) => h.depth === 2);
 <Base page={page} locale={locale} jsonld={jsonld}>
   <article>
     <header class="grid head">
-      <p class="tick cat"><a class="category" href={path(locale, "topics", cluster.slug)}>{cluster.name}</a></p>
+      <p class="tick cat"><a class="category" href={sub.path}>{cluster.name} · {sub.text.name}</a></p>
       <h1 class="display">{guide.title}</h1>
       <p class="tick date">{t.guide.updated}: <time datetime={guide.updated}>{guide.updated}</time></p>
     </header>
@@ -54,12 +61,19 @@ const toc = headings.filter((h) => h.depth === 2);
         <div class="prose">
           <p class="lede">{guide.description}</p>
           {guide.cover && <div class="hero"><Cover title={guide.title} folio={cluster.name} cover={guide.cover} size="large" /></div>}
-          <Content />
+          {(products.length > 0 || guide.shop.length > 0) && affiliateActive() && <p class="small muted">{t.affiliate.on}</p>}
+          <Content components={{ P }} />
         </div>
         {(tool || download) && (
           <div class="panel row tools">
             {tool && <a class="button" href={path(locale, "tools", tool.slug)}>{tool.title}</a>}
             {download && <a class="button ghost" href={`/descargas/${download.id}.pdf`} download data-track="download" data-group="guias">{t.downloads.get}: {download.title}</a>}
+          </div>
+        )}
+        {(products.length > 0 || directory) && (
+          <div class="panel row tools">
+            {products.map((p) => <a class="button ghost" href={amazonUrl(p!.query, "guias", p!.asin)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group="guias">{p!.name} en Amazon</a>)}
+            {directory && <a class="button" href={path(locale, "gear", directory.id)}>{directory.title}</a>}
           </div>
         )}
         <ShopLinks links={guide.shop} group="guias" locale={locale} />
@@ -80,7 +94,7 @@ const toc = headings.filter((h) => h.depth === 2);
       </div>
     </div>
   </article>
-  {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: path(locale, "guides", g!.slug), label: CLUSTERS[g!.cluster][locale].name, title: g!.title }))} />}
+  {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: path(locale, "guides", g!.slug), label: clusterName(g!.cluster, locale), title: g!.title }))} />}
 </Base>
 
 <style>
