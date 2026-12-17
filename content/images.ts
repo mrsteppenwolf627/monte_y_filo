@@ -24,6 +24,12 @@ export const IMG = {
   jamon: i("jamon", "Cuchillo jamonero cortando lonchas de jamón curado"),
   damasco: i("damasco", "Detalle de las vetas de una hoja de acero damasco sobre lino oscuro"),
   forja: i("forja", "Barras de acero sobre el banco de una herrería con un yunque al fondo"),
+  tarp: i("tarp", "Tarp de nylon verde montado en A entre dos pinos con esterilla y mochila debajo"),
+  vivac: i("vivac", "Funda de vivac sobre una esterilla en una cresta con mar de nubes al amanecer"),
+  kit: i("kit", "Kit de supervivencia compacto abierto sobre una roca: manta térmica, brújula, frontal, ferrocerio y cordino"),
+  tarp: i("tarp", "Tarp de nylon verde montado en A entre dos pinos con esterilla y mochila debajo"),
+  vivac: i("vivac", "Funda de vivac sobre una esterilla en una cresta con mar de nubes al amanecer"),
+  kit: i("kit", "Kit de supervivencia compacto abierto sobre una roca: manta térmica, brújula, frontal, ferrocerio y cordino"),
   piedras: i("piedras", "Tres piedras de afilar y un asentador de cuero sobre una mesa"),
 } satisfies Record<string, Img>;
 type Name = keyof typeof IMG;
@@ -31,13 +37,13 @@ type Name = keyof typeof IMG;
 /** Qué imagen lleva cada cosa. Las guías van por `key` (la misma en español y en inglés). */
 const MAP: Record<string, Name> = {
   "guide:damascus": "damasco", "guide:steels": "forja", "guide:water": "agua", "guide:first-aid": "seguridad",
-  "guide:beginners": "talla", "guide:sharpening": "afilado", "guide:fire": "fuego", "guide:tarp": "hamaca",
+  "guide:beginners": "talla", "guide:sharpening": "afilado", "guide:fire": "fuego", "guide:tarp": "tarp",
   "guide:knife-guide": "talla", "guide:hunting-knife": "monte", "guide:survival-knife": "batoning", "guide:ham-knife": "jamon",
   "guide:japanese-knife": "santoku", "guide:kitchen-knives": "cocina", "guide:law": "monte", "guide:fire-no-lighter": "fuego",
-  "guide:bushcraft-axe": "hachas", "guide:hammock": "hamaca", "guide:stoves": "hornillo", "guide:survival-kit": "seguridad",
+  "guide:bushcraft-axe": "hachas", "guide:hammock": "hamaca", "guide:stoves": "hornillo", "guide:survival-kit": "kit",
   "guide:pack-list": "mochila", "guide:hiking-knife": "navaja", "guide:knots": "nudos", "guide:ferro": "fuego",
   "guide:stones": "piedras", "guide:what-is-bushcraft": "campamento", "guide:sleeping-bags": "tienda", "guide:tents": "bosque",
-  "guide:bivouac": "tienda",
+  "guide:bivouac": "vivac",
   "hub:cuchillos": "monte", "hub:equipamiento-bushcraft": "mochila", "hub:equipamiento-acampada": "tienda", "hub:consejos-bushcraft": "bosque",
   "home": "campamento",
   "ebook:manual-de-afilado": "piedras", "ebook:bushcraft-desde-cero": "campamento",
