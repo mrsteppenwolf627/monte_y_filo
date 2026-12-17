@@ -1,0 +1,53 @@
+# Monte y Filo (nombre provisional)
+
+Web sobre bushcraft, cuchillería y material de montaña. Fase actual: **solo local**, nada publicado.
+
+- Plan: [PLAN.md](PLAN.md)
+- Avance y pendientes: [PROGRESO.md](PROGRESO.md)
+
+## Arrancar
+
+Requiere Node 24 (mínimo 22.18).
+
+```powershell
+npm install
+```
+
+```powershell
+npm run dev
+```
+
+Abre http://localhost:3000 (inglés en /en).
+
+Comprobación completa (tipos, tests, build y revisión de SEO y enlaces):
+
+```powershell
+npm run validate
+```
+
+## Dónde cambiar cada cosa
+
+| Quiero cambiar | Archivo |
+|---|---|
+| Colores, tipografías, anchos, modo oscuro | `src/theme/tokens.css` |
+| Estilo de tarjetas, botones, campos y texto de guías | `src/app/globals.css` |
+| Nombre, lema y dominio | `src/config/site.ts` |
+| Textos de la interfaz | `src/i18n/dict.ts` |
+| Cabecera y pie | `src/app/[locale]/layout.tsx` |
+| Portada | `src/app/[locale]/page.tsx` |
+| Guías | `content/guides/es` y `content/guides/en` (un `.mdx` por guía; el nombre del archivo es la URL) |
+| Temas | `content/clusters.ts` |
+| Fichas de material | `content/products.ts` |
+| PDF descargables | `content/downloads.ts` y después `npm run printables` |
+| Sobre, legales, privacidad | `content/pages.ts` |
+| Afiliación | `src/config/monetization.ts` o `NEXT_PUBLIC_AMAZON_TAG` |
+
+El nombre de la web también está en `scripts/printables.mjs` (pie de los PDF).
+
+Para que una guía tenga versión en inglés, crea el `.mdx` en `en/` con el mismo `key`.
+
+## Datos en local
+
+Los clics, descargas y correos se guardan en `.data/` (no se versiona). Con `SUPABASE_URL` y
+`SUPABASE_SERVICE_ROLE_KEY` irían a Supabase (`supabase/migrations/`), que todavía no está creado.
+Ver `.env.example`.

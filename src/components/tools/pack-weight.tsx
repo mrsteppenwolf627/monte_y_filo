@@ -4,7 +4,7 @@ import { packSummary, type PackItem } from "@/lib/tools/pack";
 import { track } from "@/lib/track";
 
 const T = {
-  es: { body: "Tu peso (kg)", item: "Objeto", grams: "Gramos", add: "Añadir", remove: "Quitar", total: "Total", ofBody: "de tu peso", pending: "por meter", print: "Imprimir", reset: "Restablecer", hint: "Pesa cada cosa en una báscula de cocina. Tu lista se guarda solo en este navegador.", newItem: "Nuevo objeto", extra: "Otros",
+  es: { body: "Tu peso (kg)", item: "Objeto", grams: "Gramos", add: "Añadir", remove: "Quitar", total: "Total", ofBody: "de tu peso", pending: "sin meter", print: "Imprimir", reset: "Restablecer", hint: "Pesa cada cosa en una báscula de cocina. Tu lista se guarda solo en este navegador.", newItem: "Nuevo objeto", extra: "Otros",
     defaults: [["Agua y comida", ["Agua", "Comida"]], ["Ropa", ["Capa impermeable", "Abrigo"]], ["Seguridad", ["Botiquín", "Frontal", "Manta térmica"]], ["Noche", ["Saco", "Esterilla", "Refugio"]]] },
   en: { body: "Body weight (kg)", item: "Item", grams: "Grams", add: "Add", remove: "Remove", total: "Total", ofBody: "of body weight", pending: "still to pack", print: "Print", reset: "Reset", hint: "Weigh each item on a kitchen scale. Your list stays in this browser only.", newItem: "New item", extra: "Other",
     defaults: [["Water and food", ["Water", "Food"]], ["Clothing", ["Waterproof layer", "Warm layer"]], ["Safety", ["First-aid kit", "Headlamp", "Emergency blanket"]], ["Night", ["Sleeping bag", "Sleeping pad", "Shelter"]]] },
