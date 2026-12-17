@@ -19,7 +19,7 @@ const publicPath = (file) => ("/" + relative(ROOT, file).split(sep).join("/").re
 
 const pages = new Map();
 for (const f of walk(ROOT)) {
-  if (publicPath(f) === "/404") continue;
+  if (publicPath(f) === "/404" || /^\/google[0-9a-f]+$/.test(publicPath(f))) continue;
   pages.set(publicPath(f), readFileSync(f, "utf8"));
 }
 if (!pages.size) errors.push("No hay HTML construido: ejecuta `astro build` antes.");
