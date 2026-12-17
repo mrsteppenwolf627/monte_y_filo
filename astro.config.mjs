@@ -6,6 +6,12 @@ import node from "@astrojs/node";
 import vercel from "@astrojs/vercel";
 import { fileURLToPath } from "node:url";
 
+// Valores públicos de producción (se pueden sobrescribir con variables de entorno en Vercel).
+if (process.env.VERCEL) {
+  process.env.PUBLIC_SITE_URL ||= "https://monte-y-filo.vercel.app";
+  process.env.PUBLIC_GA_ID ||= "G-SX5T2JB3KQ";
+}
+
 export default defineConfig({
   site: (process.env.PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
   output: "static",
