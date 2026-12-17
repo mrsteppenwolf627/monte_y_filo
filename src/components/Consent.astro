@@ -1,0 +1,51 @@
+---
+// GA4 solo se carga si la persona acepta. Sin PUBLIC_GA_ID no se muestra nada.
+import { path, type Locale } from "../i18n/routes";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const id = import.meta.env.PUBLIC_GA_ID || "";
+const es = locale === "es";
+---
+
+{id && (
+  <div class="consent panel" id="consent" data-ga={id} hidden role="dialog" aria-label={es ? "Cookies de analítica" : "Analytics cookies"}>
+    <p class="small">{es ? "Usamos cookies de Google Analytics para saber qué se lee, solo si las aceptas." : "We use Google Analytics cookies to see what gets read, only if you accept."} <a href={path(locale, "cookies")}>{es ? "Más información" : "Learn more"}</a></p>
+    <div class="row">
+      <button type="button" class="button" data-consent="yes">{es ? "Aceptar" : "Accept"}</button>
+      <button type="button" class="button ghost" data-consent="no">{es ? "Rechazar" : "Reject"}</button>
+    </div>
+  </div>
+)}
+
+<script>
+  const box = document.getElementById("consent");
+  if (box) {
+    const load = () => {
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${box.dataset.ga}`;
+      document.head.appendChild(s);
+      const w = window as any;
+      w.dataLayer = w.dataLayer || [];
+      w.gtag = function () { w.dataLayer.push(arguments); };
+      w.gtag("js", new Date());
+      w.gtag("config", box.dataset.ga);
+    };
+    const saved = localStorage.getItem("consent-ga");
+    if (saved === "yes") load();
+    else if (saved !== "no") box.hidden = false;
+    box.addEventListener("click", (e) => {
+      const choice = (e.target as HTMLElement).closest<HTMLElement>("[data-consent]")?.dataset.consent;
+      if (!choice) return;
+      localStorage.setItem("consent-ga", choice);
+      box.hidden = true;
+      if (choice === "yes") load();
+    });
+  }
+</script>
+
+<style>
+  .consent { position: fixed; z-index: 50; left: 16px; right: 16px; bottom: 16px; max-width: 460px; background: var(--bg, #fff); box-shadow: 0 10px 40px rgb(0 0 0 / 0.18); }
+  .consent[hidden] { display: none; }
+  .consent p { margin: 0 0 12px; }
+</style>

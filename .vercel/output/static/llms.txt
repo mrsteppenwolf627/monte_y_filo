@@ -1,0 +1,78 @@
+# Monte y Filo
+
+> Bushcraft, cuchillos y material de montaña, sin humo. Guías en español sobre bushcraft, cuchillería y material de montaña, herramientas gratuitas y normativa citada. No publica reseñas de pruebas no realizadas.
+
+## Guías
+- [Agua en la montaña: cuánta llevar y cómo tratarla](https://monte-y-filo.vercel.app/guias/agua-en-la-montana): Cómo planificar el agua de una ruta y qué hacen el hervido, los filtros y los tratamientos químicos.
+- [Bushcraft para principiantes: por dónde empezar](https://monte-y-filo.vercel.app/guias/bushcraft-para-principiantes): Qué es el bushcraft, qué habilidades aprender primero, qué material mínimo hace falta y qué normas respetar.
+- [Cómo afilar un cuchillo con piedra, paso a paso](https://monte-y-filo.vercel.app/guias/como-afilar-un-cuchillo): Método para afilar un cuchillo: elegir el ángulo, trabajar con piedra, retirar la rebaba y comprobar el filo.
+- [Cómo hacer fuego en el campo (cuando está permitido)](https://monte-y-filo.vercel.app/guias/como-hacer-fuego): Yesca, leña fina y estructura: cómo encender una hoguera pequeña con seguridad y cuándo está prohibido hacerlo.
+- [Cuchillo bushcraft: cómo elegirlo sin pagar de más](https://monte-y-filo.vercel.app/guias/cuchillo-bushcraft-como-elegirlo): Qué debe tener un cuchillo para bushcraft: hoja fija, grosor, bisel, acero, mango y funda. Criterios para elegir según el uso real.
+- [Cuchillo de supervivencia: qué debe tener de verdad](https://monte-y-filo.vercel.app/guias/cuchillo-de-supervivencia): Cómo elegir un cuchillo de supervivencia: espiga completa, un solo filo, longitud, acero y funda, y qué accesorios sobran.
+- [Cuchillos de cocina: cuáles necesitas de verdad](https://monte-y-filo.vercel.app/guias/cuchillos-de-cocina): Los tres cuchillos de cocina que cubren casi todo, cuándo compensa un juego y cómo mantener el filo en casa.
+- [Cuchillos y navajas en España: qué dice la ley](https://monte-y-filo.vercel.app/guias/cuchillos-y-navajas-que-dice-la-ley): Armas blancas prohibidas, el límite de 11 cm de las navajas y cuándo se puede llevar un cuchillo, con los artículos del Reglamento de Armas.
+- [Hacha para bushcraft o sierra plegable: qué llevar](https://monte-y-filo.vercel.app/guias/hacha-bushcraft): Cuándo compensa un hacha y cuándo una sierra plegable, medidas habituales, seguridad y modelos para comparar.
+- [Hornillo de camping: gas, alcohol o leña](https://monte-y-filo.vercel.app/guias/hornillo-de-camping): Ventajas de cada tipo de hornillo, compatibilidad de cartuchos, seguridad al cocinar y modelos para comparar.
+- [Lista para la mochila de montaña (un día y con noche fuera)](https://monte-y-filo.vercel.app/guias/lista-mochila-de-montana): Qué llevar en la mochila según la salida, cómo repartir el peso y qué no dejarse nunca.
+- [Saco de dormir: cómo leer las temperaturas](https://monte-y-filo.vercel.app/guias/saco-de-dormir-temperaturas): Qué significan las temperaturas de confort, límite y extrema, cuándo elegir fibra o plumón y por qué la esterilla importa.
+- [Tienda de campaña: cómo elegirla según tu salida](https://monte-y-filo.vercel.app/guias/tienda-de-campana-como-elegirla): Plazas reales, peso, doble techo, columna de agua y formato: cómo elegir una tienda de campaña para camping o travesía.
+- [Vivac para principiantes: material, lugar y normas](https://monte-y-filo.vercel.app/guias/vivac-para-principiantes): Cómo preparar tu primera noche de vivac: elegir sitio, aislarte del suelo, escoger saco y respetar la normativa.
+- [Aceros para cuchillos de monte: carbono frente a inoxidable](https://monte-y-filo.vercel.app/guias/aceros-para-cuchillos): Diferencias entre acero al carbono e inoxidable, aceros habituales y qué significa la dureza HRC al elegir un cuchillo.
+- [Botiquín y seguridad en montaña: lo básico](https://monte-y-filo.vercel.app/guias/botiquin-y-seguridad-en-montana): Qué incluir en un botiquín de excursión, cómo pedir ayuda y qué hacer antes de salir.
+- [Cómo hacer fuego sin mechero: métodos reales](https://monte-y-filo.vercel.app/guias/hacer-fuego-sin-mechero): Ferrocerio, cerillas de tormenta y fricción: cómo encender fuego sin mechero, qué método falla menos y con qué yesca.
+- [Cómo montar un tarp: tres configuraciones útiles](https://monte-y-filo.vercel.app/guias/como-montar-un-tarp): Montajes en A, cobertizo y diamante con un tarp, qué tamaño elegir y qué nudos usar.
+- [Cuchillo de monte: para qué sirve y en qué se diferencia](https://monte-y-filo.vercel.app/guias/cuchillo-de-monte): Qué es un cuchillo de monte, en qué se distingue de uno de bushcraft o de supervivencia y cuándo tiene sentido.
+- [Cuchillo jamonero: cómo elegirlo y afilarlo](https://monte-y-filo.vercel.app/guias/cuchillo-jamonero): Longitud, flexibilidad y alveolos del cuchillo jamonero, qué otros cuchillos hacen falta y cómo mantener el filo.
+- [Cuchillo japonés: santoku, gyuto y nakiri](https://monte-y-filo.vercel.app/guias/cuchillo-japones): Qué distingue a un cuchillo japonés, en qué se diferencian santoku, gyuto y nakiri y qué cuidados pide su filo.
+- [Cuchillos de acero damasco: qué son y qué no](https://monte-y-filo.vercel.app/guias/acero-damasco): Qué es el acero damasco actual, por qué tiene dibujo, qué aporta al corte y cómo distinguir un damasco de un grabado.
+- [Hamaca de camping: cómo colgarla y abrigarse](https://monte-y-filo.vercel.app/guias/hamaca-de-camping): Cómo colgar una hamaca de camping sin dañar los árboles, dormir sin pasar frío y protegerse de la lluvia con un tarp.
+- [Kit de supervivencia para el monte: qué incluir](https://monte-y-filo.vercel.app/guias/kit-de-supervivencia): Qué llevar en un kit de supervivencia pequeño para senderismo: abrigo, señalización, agua, luz y primeros auxilios.
+- [Navaja para senderismo: cuál llevar y qué límites hay](https://monte-y-filo.vercel.app/guias/navaja-para-senderismo): Cómo elegir navaja para senderismo y excursiones: bloqueo, tamaño de hoja, herramientas útiles y el límite legal de 11 cm.
+- [Nudos de acampada: los cuatro que resuelven casi todo](https://monte-y-filo.vercel.app/guias/nudos-basicos-de-acampada): As de guía, ballestrinque, tensor y dos cotes: para qué sirve cada nudo y cómo hacerlo.
+- [Pedernal (ferrocerio): cómo usarlo y cuándo merece la pena](https://monte-y-filo.vercel.app/guias/pedernal-ferrocerio): Qué es la barra de ferrocerio que se vende como pedernal, cómo sacar chispa y qué yescas funcionan.
+- [Piedras de afilar: tipos y granos sin complicaciones](https://monte-y-filo.vercel.app/guias/piedras-de-afilar): Piedras de agua, de aceite, de diamante y cerámicas: diferencias, qué grano usar y cómo cuidarlas.
+- [Qué es el bushcraft y en qué se diferencia](https://monte-y-filo.vercel.app/guias/que-es-el-bushcraft): Qué es el bushcraft, en qué se diferencia de la supervivencia y la acampada, y cómo practicarlo respetando el entorno.
+
+## Herramientas
+- [Comprobador de navajas y cuchillos](https://monte-y-filo.vercel.app/herramientas/comprobador-de-navaja): Comprueba si un tipo de navaja o cuchillo está entre las armas prohibidas en España según el Reglamento de Armas.
+- [Calculadora de ángulo de afilado](https://monte-y-filo.vercel.app/herramientas/angulo-de-afilado): Calcula cuántos milímetros levantar el lomo de la hoja para afilar al ángulo que quieres.
+- [Peso de mochila y lista de equipo](https://monte-y-filo.vercel.app/herramientas/peso-de-mochila): Haz tu lista de mochila, anota pesos y mira cuánto llevas respecto a tu peso.
+- [Selector de cuchillo](https://monte-y-filo.vercel.app/herramientas/selector-de-cuchillo): Tres preguntas para saber qué características buscar en tu cuchillo de campo.
+
+## Directorios de material (enlaces de afiliado)
+- [Cuchillos de bushcraft: modelos para mirar](https://monte-y-filo.vercel.app/equipo/cuchillos-de-bushcraft): Selección de cuchillos de hoja fija para bushcraft y monte, con para quién encaja cada uno y qué comprobar antes de comprar.
+- [Cuchillos de supervivencia: modelos para mirar](https://monte-y-filo.vercel.app/equipo/cuchillos-de-supervivencia): Cuchillos de supervivencia de hoja fija explicados uno a uno: uso, mantenimiento y qué comprobar antes de comprarlos.
+- [Navajas y multiusos para senderismo](https://monte-y-filo.vercel.app/equipo/navajas): Navajas plegables y multiherramientas para el campo y la comida: en qué se diferencian y qué dice la norma sobre llevarlas.
+- [Cuchillos de cocina: opciones para mirar](https://monte-y-filo.vercel.app/equipo/cuchillos-de-cocina): Cuchillo cebollero, santoku japonés, jamonero y juegos de cocina: para qué sirve cada uno y qué revisar antes de comprar.
+- [Piedras de afilar y afiladores](https://monte-y-filo.vercel.app/equipo/piedras-y-afiladores): Piedras de agua, diamante, asentador y chaira: qué hace cada herramienta de afilado y cuál comprar primero.
+- [Mochilas de montaña: modelos para mirar](https://monte-y-filo.vercel.app/equipo/mochilas-de-montana): Mochilas de montaña de marcas conocidas para salidas de un día y de fin de semana, y cómo elegir capacidad y ajuste.
+- [Hachas y sierras plegables](https://monte-y-filo.vercel.app/equipo/hachas-y-sierras): Hachas de mano y sierras plegables para bushcraft: cuál usar para cada trabajo y con qué medidas de seguridad.
+- [Material para encender fuego: modelos para mirar](https://monte-y-filo.vercel.app/equipo/material-de-fuego): Ferrocerio, cerillas de tormenta y yesca preparada: qué llevar para encender y por qué conviene tener dos métodos.
+- [Filtros de agua portátiles](https://monte-y-filo.vercel.app/equipo/filtros-de-agua): Filtros de agua para senderismo: qué eliminan, qué no eliminan y cómo mantenerlos para que sigan funcionando.
+- [Tiendas de campaña: modelos para mirar](https://monte-y-filo.vercel.app/equipo/tiendas-de-campana): Tiendas de campaña ligeras y familiares: cuántas plazas elegir, peso, montaje y qué revisar antes de comprar.
+- [Sacos de dormir: opciones para mirar](https://monte-y-filo.vercel.app/equipo/sacos-de-dormir): Sacos de dormir de fibra y de plumón: cómo leer la temperatura de confort y cuál encaja según la estación.
+- [Hornillos de camping: opciones para mirar](https://monte-y-filo.vercel.app/equipo/hornillos-camping): Hornillos de gas y de alcohol para acampada: compatibilidad de cartuchos, estabilidad y precauciones de uso.
+- [Hamacas, tarps y fundas de vivac](https://monte-y-filo.vercel.app/equipo/hamacas-y-tarps): Hamacas, tarps y fundas de vivac para dormir fuera: en qué se diferencian y qué comprobar de cada uno.
+
+## Temas
+- [Cuchillos y navajas: guías para elegir, afilar y cuidar](https://monte-y-filo.vercel.app/cuchillos): Cuchillos de bushcraft, monte, supervivencia y cocina, navajas, aceros, afilado y lo que dice la ley.
+- [Equipamiento de bushcraft: qué llevar y cómo elegirlo](https://monte-y-filo.vercel.app/equipamiento-bushcraft): Mochila, hacha, sierra, fuego y agua: el material de trabajo en el monte.
+- [Equipamiento de acampada: tiendas, sacos, cocina y refugio](https://monte-y-filo.vercel.app/equipamiento-acampada): Lo necesario para dormir y comer fuera, explicado sin humo.
+- [Consejos de bushcraft: técnicas para el campo](https://monte-y-filo.vercel.app/consejos-bushcraft): Por dónde empezar, fuego, refugio, nudos y seguridad.
+- [Cuchillos de bushcraft y de monte](https://monte-y-filo.vercel.app/cuchillos/bushcraft-y-monte): Hoja fija para tallar, preparar yesca y trabajar en el campamento. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Cuchillos de supervivencia](https://monte-y-filo.vercel.app/cuchillos/supervivencia): Qué pedir a un cuchillo del que vas a depender. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Navajas y multiusos para el campo](https://monte-y-filo.vercel.app/cuchillos/navajas): Navajas plegables y multiherramientas para senderismo y comida. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Cuchillos de cocina: japonés, jamonero y juegos](https://monte-y-filo.vercel.app/cuchillos/cocina): Los cuchillos de casa: cuál hace falta de verdad y cómo mantenerlo. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Aceros y afilado de cuchillos](https://monte-y-filo.vercel.app/cuchillos/aceros-y-afilado): Piedras, ángulos y qué acero te conviene. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Cuchillos y navajas: normativa en España](https://monte-y-filo.vercel.app/cuchillos/normativa): Qué se puede tener y llevar, con la norma citada. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Mochilas de montaña y bushcraft](https://monte-y-filo.vercel.app/equipamiento-bushcraft/mochilas): Capacidad, ajuste y cómo cargarla. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Hachas y sierras para bushcraft](https://monte-y-filo.vercel.app/equipamiento-bushcraft/hachas-y-sierras): Cuándo llevar hacha, cuándo basta una sierra plegable. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Material para encender fuego](https://monte-y-filo.vercel.app/equipamiento-bushcraft/material-de-fuego): Ferrocerio, mecheros y yesca. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Agua en la montaña: transporte y tratamiento](https://monte-y-filo.vercel.app/equipamiento-bushcraft/agua): Cuánta llevar y cómo tratarla. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Tiendas de campaña: cómo elegir](https://monte-y-filo.vercel.app/equipamiento-acampada/tiendas-de-campana): Plazas, peso, columnas de agua y montaje. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Sacos de dormir: temperaturas y relleno](https://monte-y-filo.vercel.app/equipamiento-acampada/sacos-de-dormir): Cómo leer las temperaturas de un saco. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Hornillos y cocina de acampada](https://monte-y-filo.vercel.app/equipamiento-acampada/hornillos): Gas, alcohol o leña, y qué permite cada zona. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Hamacas, tarps y vivac](https://monte-y-filo.vercel.app/equipamiento-acampada/hamacas-y-vivac): Refugios ligeros para dormir fuera. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Iniciación al bushcraft](https://monte-y-filo.vercel.app/consejos-bushcraft/iniciacion): Qué es y cómo empezar. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Fuego, refugio y nudos](https://monte-y-filo.vercel.app/consejos-bushcraft/fuego-y-refugio): Técnicas básicas, siempre donde estén permitidas. Guías prácticas con criterios claros y sin reseñas inventadas.
+- [Seguridad y supervivencia](https://monte-y-filo.vercel.app/consejos-bushcraft/seguridad): Preparar la salida y saber qué hacer si algo va mal. Guías prácticas con criterios claros y sin reseñas inventadas.

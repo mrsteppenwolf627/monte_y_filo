@@ -24,6 +24,8 @@ async function remote(endpoint: string, body: object, prefer = "return=minimal")
 }
 
 export async function countEvent(metric: string, group: string, page: string) {
+  // En Vercel no hay disco: sin Supabase no se guarda nada (GA4 cubre la medición).
+  if (!(url && key) && process.env.VERCEL) return;
   if (url && key) return remote("rpc/count_event", { p_metric: metric, p_group: group, p_page: page });
   return local("events.jsonl", { metric, group, page });
 }

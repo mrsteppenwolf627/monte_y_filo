@@ -3,13 +3,14 @@ import { defineConfig, fontProviders } from "astro/config";
 import react from "@astrojs/react";
 import mdx from "@astrojs/mdx";
 import node from "@astrojs/node";
+import vercel from "@astrojs/vercel";
 import { fileURLToPath } from "node:url";
 
 export default defineConfig({
   site: (process.env.PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
   output: "static",
-  // Solo /api/* se ejecuta en servidor; al desplegar en Vercel se cambia este adaptador.
-  adapter: node({ mode: "standalone" }),
+  // Solo /api/* se ejecuta en servidor: Vercel al desplegar, Node en local.
+  adapter: process.env.VERCEL ? vercel() : node({ mode: "standalone" }),
   trailingSlash: "never",
   build: { format: "file" },
   integrations: [react(), mdx()],

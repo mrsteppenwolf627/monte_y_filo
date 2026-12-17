@@ -12,7 +12,7 @@ const es = locale === "es";
 <section class="grid promo">
   <div class="lead">
     <h2 class="display">{t.newsletter.title}</h2>
-    <Newsletter locale={locale} />
+    {import.meta.env.PUBLIC_NEWSLETTER === "1" && <Newsletter locale={locale} />}
   </div>
   <div>
     <h3 class="tick tick-inset">{es ? "Cómo trabajamos" : "How we work"}</h3>
