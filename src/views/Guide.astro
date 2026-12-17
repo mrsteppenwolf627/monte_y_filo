@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import Cover from "../components/Cover.astro";
 import Strip from "../components/Strip.astro";
 import P from "../components/P.astro";
+import Videos from "../components/Videos.astro";
 import ShopLinks from "../components/ShopLinks.astro";
 import { SITE } from "../config/site";
 import { path } from "../i18n/routes";
@@ -77,6 +78,7 @@ const toc = headings.filter((h) => h.depth === 2);
           </div>
         )}
         <ShopLinks links={guide.shop} group="guias" locale={locale} />
+        {locale === "es" && <div class="prose"><Videos ids={guide.videos} heading="Vídeos para profundizar" note="Vídeos de YouTube de terceros que explican este tema. Los hemos comprobado, pero no son nuestros ni los recomendamos como único criterio." /></div>}
         <div class="prose">
           {guide.faq.length > 0 && (
             <section>

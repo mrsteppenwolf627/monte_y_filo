@@ -5,6 +5,7 @@ import { CLUSTERS, CLUSTER_IDS, type ClusterId } from "../content/clusters";
 import { TOOLS, type ToolId } from "../content/tools";
 import { DOWNLOADS } from "../content/downloads";
 import { DIRECTORIES, findProduct } from "../content/products";
+import VIDEOS from "../content/videos.json";
 
 /** Guías: content/guides/{es,en}/*.mdx. Un error en el frontmatter rompe el build a propósito. */
 const guides = defineCollection({
@@ -25,6 +26,8 @@ const guides = defineCollection({
     download: z.string().refine((id) => DOWNLOADS.some((d) => d.id === id), "descarga inexistente").optional(),
     /** Foto de portada opcional (ruta dentro de public/). Sin ella, portada tipográfica. */
     cover: z.object({ src: z.string(), alt: z.string() }).optional(),
+    /** ids de vídeos de YouTube comprobados con scripts/videos.mjs (content/videos.json). */
+    videos: z.array(z.string().refine((id) => id in VIDEOS, "vídeo no registrado: usa scripts/videos.mjs add")).default([]),
     shop: z.array(z.object({ label: z.string(), query: z.string() })).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
