@@ -32,7 +32,8 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path:
       <ol>{chapters.map((g) => <li><a href={path(locale, "guides", g.slug)}>{g.title}</a></li>)}</ol>
       <p>El ebook reúne estas guías, que puedes leer gratis en la web, en un PDF para leer sin conexión o imprimir.</p>
       <p><a class="button" href={`/muestras/${b.id}-muestra.pdf`} download data-track="download" data-group="ebooks">Descargar muestra gratis</a></p>
-      <p class="alert">La compra todavía no está disponible.</p>
+      <p><button class="button" type="button" disabled aria-disabled="true" title="La compra todavía no está disponible">Comprar el ebook completo (próximamente)</button></p>
+      <p class="alert">La compra todavía no está disponible. Mientras tanto, la muestra gratuita y las guías de la web son completas y gratuitas.</p>
     </div>
   </div>
 </Base>
