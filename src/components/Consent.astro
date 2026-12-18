@@ -9,7 +9,7 @@ const es = locale === "es";
 
 {id && (
   <div class="consent panel" id="consent" data-ga={id} hidden role="dialog" aria-label={es ? "Cookies de analítica" : "Analytics cookies"}>
-    <p class="small">{es ? "Usamos cookies de Google Analytics para saber qué se lee, solo si las aceptas." : "We use Google Analytics cookies to see what gets read, only if you accept."} <a href={path(locale, "cookies")}>{es ? "Más información" : "Learn more"}</a></p>
+    <p class="small">{es ? "Usamos cookies de Google Analytics para saber qué se lee, solo si las aceptas." : "We use Google Analytics cookies to see what gets read, only if you accept."} <a href={path(locale, "cookies")}>{es ? "Más información sobre las cookies" : "Learn more about cookies"}</a></p>
     <div class="row">
       <button type="button" class="button" data-consent="yes">{es ? "Aceptar" : "Accept"}</button>
       <button type="button" class="button ghost" data-consent="no">{es ? "Rechazar" : "Reject"}</button>
