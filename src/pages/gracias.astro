@@ -1,0 +1,21 @@
+---
+import Base from "../layouts/Base.astro";
+export const prerender = false;
+const sessionId = Astro.url.searchParams.get("session_id") ?? "";
+const valid = /^cs_[A-Za-z0-9_]{10,200}$/.test(sessionId);
+Astro.response.headers.set("Cache-Control", "private, no-store");
+---
+
+<Base locale="es" promo={false}>
+  <section class="grid intro">
+    <h1 class="display">Gracias por tu compra</h1>
+    {valid ? (
+      <>
+        <p>El pago se ha recibido. Descarga tu ebook en PDF con el botón de abajo; si algo falla, escríbenos desde la página de contacto indicando la fecha de la compra.</p>
+        <p><a class="button" href={`/api/descarga?session_id=${encodeURIComponent(sessionId)}`} rel="nofollow">Descargar el PDF</a></p>
+      </>
+    ) : (
+      <p>No encontramos ningún pedido en esta dirección. Si has pagado, abre el enlace que te dio Stripe al terminar o <a href="/">vuelve al inicio</a>.</p>
+    )}
+  </section>
+</Base>

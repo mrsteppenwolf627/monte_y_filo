@@ -27,9 +27,6 @@ export const IMG = {
   tarp: i("tarp", "Tarp de nylon verde montado en A entre dos pinos con esterilla y mochila debajo"),
   vivac: i("vivac", "Funda de vivac sobre una esterilla en una cresta con mar de nubes al amanecer"),
   kit: i("kit", "Kit de supervivencia compacto abierto sobre una roca: manta térmica, brújula, frontal, ferrocerio y cordino"),
-  tarp: i("tarp", "Tarp de nylon verde montado en A entre dos pinos con esterilla y mochila debajo"),
-  vivac: i("vivac", "Funda de vivac sobre una esterilla en una cresta con mar de nubes al amanecer"),
-  kit: i("kit", "Kit de supervivencia compacto abierto sobre una roca: manta térmica, brújula, frontal, ferrocerio y cordino"),
   piedras: i("piedras", "Tres piedras de afilar y un asentador de cuero sobre una mesa"),
 } satisfies Record<string, Img>;
 type Name = keyof typeof IMG;

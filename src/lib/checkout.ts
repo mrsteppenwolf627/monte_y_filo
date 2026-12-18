@@ -25,7 +25,7 @@ export async function createCheckoutSession(ebookId: string, origin: string): Pr
     mode: "payment",
     "line_items[0][price]": price,
     "line_items[0][quantity]": "1",
-    success_url: `${origin}/gracias`,
+    success_url: `${origin}/gracias?session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${origin}/ebooks/${ebookId}`,
     "metadata[ebook]": ebookId,
     allow_promotion_codes: "false",
@@ -49,4 +49,23 @@ export function verifyStripeSignature(payload: string, header: string | null, se
   if (!Number.isFinite(t) || sigs.length === 0 || Math.abs(nowSeconds - t) > 300) return false;
   const expected = createHmac("sha256", secret).update(`${t}.${payload}`).digest("hex");
   return sigs.some((s) => s.length === expected.length && timingSafeEqual(Buffer.from(s), Buffer.from(expected)));
+}
+
+/** Devuelve el ebook pagado de una sesión de Checkout, o null si no está pagada o no es válida. */
+export async function paidEbookForSession(sessionId: string): Promise<string | null> {
+  if (!purchasesEnabled() || !/^cs_[A-Za-z0-9_]{10,200}$/.test(sessionId)) return null;
+  const res = await fetch(`https://api.stripe.com/v1/checkout/sessions/${sessionId}`, { headers: { Authorization: `Bearer ${env("STRIPE_SECRET_KEY")}` } });
+  if (!res.ok) return null;
+  const s = (await res.json()) as { payment_status?: string; metadata?: { ebook?: string } };
+  const id = s.metadata?.ebook ?? "";
+  return s.payment_status === "paid" && knownEbook(id) ? id : null;
+}
+
+/** Descarga el PDF desde el almacenamiento privado (EBOOKS_STORAGE_URL + "/<id>.pdf", con EBOOKS_STORAGE_TOKEN). */
+export async function fetchEbookPdf(ebookId: string): Promise<Response | null> {
+  const base = env("EBOOKS_STORAGE_URL").replace(/\/$/, "");
+  if (!base || !knownEbook(ebookId)) return null;
+  const token = env("EBOOKS_STORAGE_TOKEN");
+  const res = await fetch(`${base}/${ebookId}.pdf`, { headers: token ? { Authorization: `Bearer ${token}` } : {} });
+  return res.ok ? res : null;
 }
