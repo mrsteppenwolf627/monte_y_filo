@@ -34,6 +34,7 @@ ${FONT_CSS}
 html { font-family: "Source Serif 4", Georgia, serif; font-size: 10.4pt; line-height: 1.52; color: #1b241c; hyphens: auto; }
 body { margin: 0; }
 .cover { page: cover; width: 148mm; height: 210mm; background: #1f3a28; color: #f7f4ea; padding: 22mm 18mm; display: flex; flex-direction: column; justify-content: space-between; page-break-after: always; }
+.cover{position:relative;overflow:hidden}.cover .art{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.5}.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,58,40,.55),rgba(31,58,40,.92))}.cover>div{position:relative;z-index:1}
 .cover .brand { font-family: "Inter", sans-serif; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; font-size: 8.5pt; color: #cfe3c0; }
 .cover .rule { width: 18mm; height: 2px; background: #9ccb86; margin: 8mm 0; }
 .cover h1 { font-size: 34pt; line-height: 1.05; font-weight: 700; margin: 0; letter-spacing: -.01em; }
@@ -119,7 +120,9 @@ function bookHtml(book, chapters, sample, totalChapters) {
 <p>Las medidas, temperaturas, tiempos y rangos son orientativos. Ajusta siempre al equipo, al terreno y a las indicaciones de cada fabricante.</p>
 <p style="margin-top:10mm;font-size:8.5pt;color:#5f6b5c">© ${YEAR} ${SITE_NAME}. Todos los derechos reservados. ${sample ? "Muestra gratuita: contiene solo una parte del primer capítulo." : "Uso personal; no se permite su redistribución."}</p></section>`;
   const body = chapters.map((slug, i) => chapterHtml(slug, i, sample && i === 0)).join("");
-  const cover = `<section class="cover${sample ? " sample" : ""}"><div><div class="brand">${SITE_NAME}</div><div class="rule"></div></div>
+  const COVER_ART = { "manual-de-afilado": "piedras", "bushcraft-desde-cero": "campamento" };
+  const artB64 = readFileSync(`public/img/${COVER_ART[book.id] || "campamento"}.webp`).toString("base64");
+  const cover = `<section class="cover${sample ? " sample" : ""}"><div class="art" style="background-image:url(data:image/webp;base64,${artB64})"></div><div class="shade"></div><div><div class="brand">${SITE_NAME}</div><div class="rule"></div></div>
 <div><h1>${esc(book.title)}</h1><div class="sub">${esc(book.description)}</div>${sample ? '<div class="tag">Muestra gratuita</div>' : ""}</div>
 <div class="foot">${totalChapters} capítulos · ${YEAR}</div></section>`;
   const more = sample ? `<section class="more"><h2>Hasta aquí la muestra</h2><p>El libro completo reúne ${totalChapters} capítulos con todo el contenido, tablas y listas de comprobación.</p><p style="color:#5f6b5c">${SITE_NAME}</p></section>` : "";
