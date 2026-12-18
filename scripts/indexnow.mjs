@@ -1,15 +1,16 @@
-// Avisa a los buscadores de URL nuevas. Solo para la web ya publicada; sin --send no envía nada.
-const site = process.env.PUBLIC_SITE_URL;
-const key = process.env.INDEXNOW_KEY;
-if (!site || site.includes("localhost") || !key) {
-  console.log("IndexNow desactivado: define PUBLIC_SITE_URL (dominio público) e INDEXNOW_KEY.");
-  process.exit(0);
-}
-const xml = await (await fetch(`${site}/sitemap.xml`)).text();
+/**
+ * Envía a IndexNow (Bing, Yandex y otros) las URL del sitemap. La clave es pública por diseño:
+ * el archivo public/<clave>.txt la demuestra. Uso: SITE=https://dominio node scripts/indexnow.mjs
+ */
+import { readdirSync } from "node:fs";
+const site = (process.env.SITE || "https://monte-y-filo.vercel.app").replace(/\/$/, "");
+const key = readdirSync("public").find((f) => /^[0-9a-f]{32}\.txt$/.test(f))?.replace(".txt", "");
+if (!key) throw new Error("Falta public/<clave>.txt");
+const xml = await (await fetch(site + "/sitemap.xml")).text();
 const urlList = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-if (!process.argv.includes("--send")) {
-  console.log(`Simulación: ${urlList.length} URL. Añade --send para enviarlas.`);
-  process.exit(0);
-}
-const res = await fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ host: new URL(site).host, key, keyLocation: `${site}/${key}.txt`, urlList }) });
-console.log(res.status);
+const res = await fetch("https://api.indexnow.org/indexnow", {
+  method: "POST",
+  headers: { "content-type": "application/json" },
+  body: JSON.stringify({ host: new URL(site).host, key, keyLocation: site + "/" + key + ".txt", urlList }),
+});
+console.log(urlList.length + " URL enviadas, respuesta " + res.status);
