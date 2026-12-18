@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 import { DOWNLOADS } from "../content/downloads.ts";
 
-const SITE_NAME = "Monte y Filo";
+const SITE_NAME = "Bushcraft España";
 const out = "public/descargas";
 mkdirSync(out, { recursive: true });
 

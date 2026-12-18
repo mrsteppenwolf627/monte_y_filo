@@ -1,4 +1,4 @@
-# Monte y Filo (nombre provisional)
+# Bushcraft España (nombre definitivo; dominio previsto: bushcraftespana.com)
 
 Web sobre bushcraft, cuchillería y material de montaña. Fase actual: **solo local**, nada publicado.
 
