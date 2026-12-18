@@ -39,6 +39,8 @@ const nav = [
     {Object.entries(alt).map(([l, p]) => <link rel="alternate" hreflang={l} href={absolute(p!)} />)}
     {alt.es && <link rel="alternate" hreflang="x-default" href={absolute(alt.es)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f7f4ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)" />
     {!page && <meta name="robots" content="noindex" />}
     {page && (
       <>

@@ -1,37 +1,35 @@
 /* Base: plantilla nohead-io/starter-portfolio-astro (MIT). Cambia aquí colores y tipografías. */
-/* Monochrome: ink on white, greys between, and no other colour. The accent
-   is the ink itself, so ticks, links and buttons are black (white in the
-   dark). */
+/* Paleta de bosque: papel crema, tinta verde muy oscura y acento verde bosque. Todos los pares texto/fondo cumplen contraste AA. */
 :root {
   color-scheme: light;
-  --paper: #ffffff;
-  --ink: #0d0d0d;
-  --muted: #5f5f5f;
-  --faint: #8f8f8f;
-  --guide: #e6e6e6;
+  --paper: #f7f4ea;
+  --ink: #1b241c;
+  --muted: #4a5648;
+  --faint: #5f6b5c;
+  --guide: #d9d4c0;
   /* The page's grid lines, quieter than other rules: translucent ink, so
      they read the same on the paper and on tinted bands. */
-  --grid: rgb(0 0 0 / 0.07);
+  --grid: rgb(27 36 28 / 0.09);
   /* Dashes lose half their ink to the gaps, so they get more. */
-  --grid-dash: rgb(0 0 0 / 0.1);
-  --accent: var(--ink);
-  --accent-strong: #333333;
-  --on-accent: #ffffff;
-  --band: #f4f4f4;
+  --grid-dash: rgb(27 36 28 / 0.13);
+  --accent: #2f5d3a;
+  --accent-strong: #234a2d;
+  --on-accent: #f7f4ea;
+  --band: #ece7d6;
   /* A selected or hovered row on a card, and a card's footer. */
-  --selected: #f6f6f6;
+  --selected: #efead9;
   /* The outline of a floating panel: translucent, so it stays a fine line
      over the page and over a photo behind it. */
   --panel-edge: var(--grid);
-  --card: #ffffff;
+  --card: #fbf9f2;
   /* The ring around a photograph: neutral, so it never tints the edge. */
-  --ring: oklch(0 0 0 / 0.06);
+  --ring: rgb(27 36 28 / 0.1);
 
   /* The typographic covers, one grey each. */
-  --buildings: #161616;
-  --drawing: #3a3a3a;
-  --materials: #262626;
-  --studio: #4d4d4d;
+  --buildings: #1f3a28;
+  --drawing: #4a5a2c;
+  --materials: #6a4a2a;
+  --studio: #3b4b3a;
 
   /* Headings in --display; long reading in --text; the interface and logo in
      --sans. All sans-serif. */
@@ -44,20 +42,21 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --paper: #0b0b0b;
-    --ink: #f2f2f2;
-    --muted: #a3a3a3;
-    --faint: #767676;
-    --guide: #262626;
-    --grid: rgb(255 255 255 / 0.045);
-    --grid-dash: rgb(255 255 255 / 0.065);
-    --accent-strong: #d4d4d4;
-    --on-accent: #0b0b0b;
-    --band: #141414;
-    --selected: #1f1f1f;
+    --paper: #0f1511;
+    --ink: #ece8da;
+    --muted: #b6bdaa;
+    --faint: #8c9484;
+    --guide: #263027;
+    --grid: rgb(236 232 218 / 0.06);
+    --grid-dash: rgb(236 232 218 / 0.09);
+    --accent: #9ccb86;
+    --accent-strong: #b6dca3;
+    --on-accent: #0f1511;
+    --band: #161d17;
+    --selected: #1c261d;
     --panel-edge: oklch(1 0 0 / 0.1);
-    --card: #161616;
-    --ring: oklch(1 0 0 / 0.06);
+    --card: #141b15;
+    --ring: rgb(236 232 218 / 0.1);
   }
 }
 
@@ -187,13 +186,12 @@ a.category:hover {
   font-feature-settings: "liga" 1;
 }
 
-/* Photographs are black and white, with a faint ring so a pale edge still
+/* Photographs keep their colour, with a faint ring so a pale edge still
    meets the paper. The filter never changes: animating one makes Safari
    redraw the image every frame. A linked photograph fades a little on hover
    or focus instead. */
 main img {
-  filter: grayscale(1) contrast(1.04);
-  outline: 1px solid var(--ring);
+    outline: 1px solid var(--ring);
   outline-offset: -1px;
 }
 main a img {
