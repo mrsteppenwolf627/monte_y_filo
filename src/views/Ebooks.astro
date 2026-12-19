@@ -8,9 +8,13 @@ import { EBOOKS } from "../../content/ebooks";
 
 interface Props { page: PageRef }
 const { page } = Astro.props;
+import Crumbs from "../components/Crumbs.astro";
+import { crumbsLd, topCrumbs } from "../lib/pages";
+const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={page.locale}>
+<Base page={page} locale={page.locale} jsonld={[crumbsLd(crumbs)]}>
+  <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{page.title}</h1>
     <p>{page.description}</p>

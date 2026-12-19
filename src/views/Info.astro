@@ -6,9 +6,13 @@ import { INFO, type InfoId } from "../../content/pages";
 interface Props { page: PageRef; id: string }
 const { page, id } = Astro.props;
 const info = INFO[id as InfoId][page.locale];
+import Crumbs from "../components/Crumbs.astro";
+import { crumbsLd, topCrumbs } from "../lib/pages";
+const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={page.locale} promo={false}>
+<Base page={page} locale={page.locale} promo={false} jsonld={[crumbsLd(crumbs)]}>
+  <Crumbs items={crumbs} />
   <div class="grid body">
     <h1 class="display">{info.title}</h1>
     <div class="content prose">{info.body.map((p) => <p>{p}</p>)}</div>

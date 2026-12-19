@@ -62,3 +62,7 @@ export const crumbsLd = (items: { name: string; path: string }[]) => ({
   "@type": "BreadcrumbList",
   itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, item: absolute(it.path) })),
 });
+
+/** Migas simples de una página de primer nivel: Inicio > esta página. */
+export const topCrumbs = (page: PageRef) => [{ name: SITE.name, path: locale0(page) }, { name: page.title, path: page.path }];
+const locale0 = (page: PageRef) => (page.locale === "es" ? "/" : `/${page.locale}`);

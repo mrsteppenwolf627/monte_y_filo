@@ -31,6 +31,8 @@ const items = guides.map((g, i) => ({ href: path(locale, "guides", g.slug), titl
 const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.text.name, path: cluster.path }, ...(sub ? [{ name: sub.text.name, path: sub.path }] : [])];
 const list = { "@context": "https://schema.org", "@type": "CollectionPage", name: text.title, url: absolute(page.path), hasPart: guides.map((g) => ({ "@type": "Article", headline: g.title, url: absolute(path(locale, "guides", g.slug)) })) };
 const es = locale === "es";
+// "Sigue por aquí": los subtemas del tema (o los hermanos del subtema actual).
+const follow = cluster.subs.filter((x) => x.id !== subId);
 ---
 
 <Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list]}>
@@ -46,6 +48,7 @@ const es = locale === "es";
   <Cards items={items} />
   {dirs.length > 0 && <Strip heading={es ? "Directorios de material" : "Directories"} items={dirs.map((d) => ({ href: path(locale, "gear", d.id), label: `${d.items.length} modelos`, title: d.title, text: d.intro }))} />}
   {tools.length > 0 && <Strip heading={t.home.tools} items={tools.map((tool) => ({ href: path(locale, "tools", TOOLS[tool][locale].slug), label: cluster.text.name, title: TOOLS[tool][locale].title }))} />}
+  {follow.length > 0 && <Strip heading={es ? "Sigue por aquí" : "Keep exploring"} items={follow.map((x) => ({ href: x.path, label: cluster.text.name, title: x.text.name, text: x.text.intro }))} />}
   <Strip heading={es ? "Otros temas" : "Other topics"} items={all.filter((c) => c.id !== clusterId).map((c) => ({ href: c.path, label: c.text.name, title: c.text.title }))} />
 </Base>
 

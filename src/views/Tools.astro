@@ -11,9 +11,13 @@ interface Props { page: PageRef }
 const { page } = Astro.props;
 const { locale } = page;
 const t = dict(locale).tools;
+import Crumbs from "../components/Crumbs.astro";
+import { crumbsLd, topCrumbs } from "../lib/pages";
+const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={locale}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+  <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{t.title}</h1>
     <p>{t.intro}</p>
