@@ -128,5 +128,10 @@
     "src": "/img/productos-ia/dd-tarp-3x3.webp",
     "width": 1200,
     "height": 900
+  },
+  "esterilla-thermarest": {
+    "src": "/img/productos-ia/esterilla-thermarest.webp",
+    "width": 1200,
+    "height": 900
   }
 }
