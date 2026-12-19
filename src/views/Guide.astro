@@ -58,8 +58,10 @@ const toc = headings.filter((h) => h.depth === 2);
       <aside class="side">
         {toc.length > 1 && (
           <nav aria-label={t.guide.toc}>
-            <p class="tick tick-inset">{t.guide.toc}</p>
-            <ul class="plain">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+            <details class="toc" open>
+              <summary class="tick tick-inset">{t.guide.toc}</summary>
+              <ul class="plain">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+            </details>
           </nav>
         )}
       </aside>
@@ -104,6 +106,11 @@ const toc = headings.filter((h) => h.depth === 2);
   {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: path(locale, "guides", g!.slug), label: clusterName(g!.cluster, locale), title: g!.title }))} />}
 </Base>
 
+<script>
+  // En móvil el índice empieza plegado para no empujar el texto fuera de la pantalla.
+  if (window.matchMedia("(max-width: 860px)").matches) document.querySelectorAll<HTMLDetailsElement>("details.toc").forEach((d) => (d.open = false));
+</script>
+
 <style>
   .head { padding: 24px 0 0; }
   .head > * { grid-column: 2 / 5; }
@@ -113,6 +120,9 @@ const toc = headings.filter((h) => h.depth === 2);
   .body { padding-top: 48px; align-items: start; }
   .side { grid-column: 1; font-size: 0.98rem; }
   .side p { margin: 0 0 12px; }
+  .toc > summary { cursor: pointer; margin: 0 0 12px; list-style: none; }
+  .toc > summary::-webkit-details-marker { display: none; }
+  @media (min-width: 861px) { .toc > summary { pointer-events: none; } }
   .side li { margin: 0 0 8px; line-height: 1.35; }
   .side a { text-decoration: none; color: var(--muted); }
   .side a:hover { color: var(--ink); }

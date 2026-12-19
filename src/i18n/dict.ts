@@ -3,7 +3,7 @@ import type { Locale } from "./routes";
 /** Textos de la interfaz. Las guías viven en content/guides. */
 const es = {
   nav: { guides: "Guías", tools: "Herramientas", downloads: "Descargas", gear: "Directorios", ebooks: "Ebooks" },
-  footer: { about: "Sobre la web", affiliates: "Afiliación", legal: "Aviso legal", privacy: "Privacidad", cookies: "Cookies", note: "Versión local de trabajo. Textos y diseño provisionales." },
+  footer: { about: "Sobre la web", affiliates: "Afiliación", legal: "Aviso legal", privacy: "Privacidad", cookies: "Cookies", note: "Guías de bushcraft, cuchillos y montaña con datos de fabricante y normativa citada." },
   home: {
     title: "Bushcraft, cuchillos y montaña con criterio",
     intro: "Guías claras, herramientas útiles y listas imprimibles. Datos de fabricante y normativa citada; nada de reseñas inventadas.",
@@ -23,7 +23,7 @@ const es = {
 
 const en: typeof es = {
   nav: { guides: "Guides", tools: "Tools", downloads: "Downloads", gear: "Directories", ebooks: "Ebooks" },
-  footer: { about: "About", affiliates: "Affiliate disclosure", legal: "Legal notice", privacy: "Privacy", cookies: "Cookies", note: "Local work-in-progress. Copy and design are provisional." },
+  footer: { about: "About", affiliates: "Affiliate disclosure", legal: "Legal notice", privacy: "Privacy", cookies: "Cookies", note: "Guides on bushcraft, knives and mountain gear, with manufacturer data and cited regulations." },
   home: {
     title: "Bushcraft, knives and mountain gear, thought through",
     intro: "Clear guides, useful tools and printable lists. Manufacturer data and cited regulations; no made-up reviews.",
