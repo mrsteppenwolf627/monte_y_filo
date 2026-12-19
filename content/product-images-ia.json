@@ -123,5 +123,10 @@
     "src": "/img/productos-ia/ticket-to-the-moon.webp",
     "width": 1200,
     "height": 900
+  },
+  "dd-tarp-3x3": {
+    "src": "/img/productos-ia/dd-tarp-3x3.webp",
+    "width": 1200,
+    "height": 900
   }
 }
