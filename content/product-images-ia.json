@@ -38,5 +38,30 @@
     "src": "/img/productos-ia/leatherman-wave.webp",
     "width": 1200,
     "height": 900
+  },
+  "bahco-laplander": {
+    "src": "/img/productos-ia/bahco-laplander.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "silky-pocketboy": {
+    "src": "/img/productos-ia/silky-pocketboy.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "gransfors-wildlife": {
+    "src": "/img/productos-ia/gransfors-wildlife.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "light-my-fire-firesteel": {
+    "src": "/img/productos-ia/light-my-fire-firesteel.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "sawyer-mini": {
+    "src": "/img/productos-ia/sawyer-mini.webp",
+    "width": 1200,
+    "height": 900
   }
 }
