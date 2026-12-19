@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 // Valores públicos de producción (se pueden sobrescribir con variables de entorno en Vercel).
 if (process.env.VERCEL) {
-  process.env.PUBLIC_SITE_URL ||= "https://monte-y-filo.vercel.app";
+  process.env.PUBLIC_SITE_URL ||= "https://bushcraftespana.com";
   process.env.PUBLIC_GA_ID ||= "G-SX5T2JB3KQ";
 }
 

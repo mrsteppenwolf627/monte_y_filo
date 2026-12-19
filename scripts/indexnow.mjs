@@ -3,7 +3,7 @@
  * el archivo public/<clave>.txt la demuestra. Uso: SITE=https://dominio node scripts/indexnow.mjs
  */
 import { readdirSync } from "node:fs";
-const site = (process.env.SITE || "https://monte-y-filo.vercel.app").replace(/\/$/, "");
+const site = (process.env.SITE || "https://bushcraftespana.com").replace(/\/$/, "");
 const key = readdirSync("public").find((f) => /^[0-9a-f]{32}\.txt$/.test(f))?.replace(".txt", "");
 if (!key) throw new Error("Falta public/<clave>.txt");
 const xml = await (await fetch(site + "/sitemap.xml")).text();
