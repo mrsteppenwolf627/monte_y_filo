@@ -1,0 +1,22 @@
+{
+  "victorinox-huntsman": {
+    "src": "/img/productos-ia/victorinox-huntsman.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "morakniv-companion-heavyduty": {
+    "src": "/img/productos-ia/morakniv-companion-heavyduty.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "morakniv-garberg": {
+    "src": "/img/productos-ia/morakniv-garberg.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "morakniv-garberg-supervivencia": {
+    "src": "/img/productos-ia/morakniv-garberg-supervivencia.webp",
+    "width": 1200,
+    "height": 900
+  }
+}

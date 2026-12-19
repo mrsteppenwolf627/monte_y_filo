@@ -1,11 +1,13 @@
 ---
 import PHOTOS from "../../content/product-photos.json";
+import IA from "../../content/product-images-ia.json";
 // Fichas de un directorio, explicadas una a una, con su enlace de afiliado.
 import { amazonUrl, affiliateActive, type AffiliateGroup } from "../lib/affiliate";
 import { dict } from "../i18n/dict";
 import type { Product } from "../../content/products";
 interface Props { items: Product[]; group: AffiliateGroup }
 const { items, group } = Astro.props;
+const iaImages: Record<string, { src: string; width: number; height: number }> = IA;
 const photos: Record<string, { src: string; width: number; height: number; author: string; license: string; source: string }> = PHOTOS;
 ---
 
@@ -13,7 +15,13 @@ const photos: Record<string, { src: string; width: number; height: number; autho
 {items.map((p) => (
   <article class="product panel" id={p.id}>
     <h2 class="display">{p.name}</h2>
-    {photos[p.id] && (
+    {iaImages[p.id] && (
+      <figure>
+        <img src={iaImages[p.id]!.src} alt={`${p.name}: imagen creada con IA`} width={iaImages[p.id]!.width} height={iaImages[p.id]!.height} loading="lazy" />
+        <figcaption class="small muted">Imagen creada con IA a partir de fotos del producto. Puede no coincidir al detalle con la versión exacta que se vende.</figcaption>
+      </figure>
+    )}
+    {!iaImages[p.id] && photos[p.id] && (
       <figure>
         <img src={photos[p.id]!.src} alt={p.name} width={photos[p.id]!.width} height={photos[p.id]!.height} loading="lazy" />
         <figcaption class="small muted">Foto: <a href={photos[p.id]!.source} target="_blank" rel="noopener">{photos[p.id]!.author}</a>, {photos[p.id]!.license}. Puede no ser la versión exacta que se vende.</figcaption>
