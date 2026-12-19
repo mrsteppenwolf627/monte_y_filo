@@ -1,0 +1,20 @@
+---
+// Imagen dentro de una guía: <Fig id="tarp-a" />. Si el archivo aún no existe, no pinta nada.
+import { existsSync } from "node:fs";
+import { FIGS } from "../../content/figures";
+interface Props { id: string }
+const fig = FIGS[Astro.props.id];
+const src = `/img/guias/${Astro.props.id}.webp`;
+const ok = !!fig && existsSync(`public${src}`);
+---
+{ok && (
+  <figure class="fig">
+    <img src={src} alt={fig.alt} width={fig.width} height={fig.height} loading="lazy" decoding="async" />
+    <figcaption>{fig.caption} <span class="muted">Ilustración generada con IA.</span></figcaption>
+  </figure>
+)}
+<style>
+  .fig { margin: 2rem 0; }
+  .fig img { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--guide); }
+  .fig figcaption { margin-top: 0.5rem; font-size: 0.875rem; color: var(--muted, #5f6b5c); }
+</style>

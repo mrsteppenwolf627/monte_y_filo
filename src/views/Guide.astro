@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import Cover from "../components/Cover.astro";
 import Strip from "../components/Strip.astro";
 import P from "../components/P.astro";
+import Fig from "../components/Fig.astro";
 import Videos from "../components/Videos.astro";
 import ShopLinks from "../components/ShopLinks.astro";
 import { SITE } from "../config/site";
@@ -63,7 +64,7 @@ const toc = headings.filter((h) => h.depth === 2);
           <p class="lede">{guide.description}</p>
           {guide.cover && <div class="hero"><Cover title={guide.title} folio={cluster.name} cover={guide.cover} size="large" /></div>}
           {(products.length > 0 || guide.shop.length > 0) && affiliateActive() && <p class="small muted">{t.affiliate.on}</p>}
-          <Content components={{ P }} />
+          <Content components={{ P, Fig }} />
         </div>
         {(tool || download) && (
           <div class="panel row tools">
