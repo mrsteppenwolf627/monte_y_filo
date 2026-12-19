@@ -83,5 +83,10 @@
     "src": "/img/productos-ia/mil-tec-assault.webp",
     "width": 1200,
     "height": 900
+  },
+  "joker-nomad": {
+    "src": "/img/productos-ia/joker-nomad.webp",
+    "width": 1200,
+    "height": 900
   }
 }
