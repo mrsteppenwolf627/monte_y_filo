@@ -28,5 +28,15 @@
     "src": "/img/productos-ia/ka-bar-becker-bk2.webp",
     "width": 1200,
     "height": 900
+  },
+  "opinel-n8-carbono": {
+    "src": "/img/productos-ia/opinel-n8-carbono.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "leatherman-wave": {
+    "src": "/img/productos-ia/leatherman-wave.webp",
+    "width": 1200,
+    "height": 900
   }
 }
