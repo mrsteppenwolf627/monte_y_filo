@@ -18,5 +18,15 @@
     "src": "/img/productos-ia/morakniv-garberg-supervivencia.webp",
     "width": 1200,
     "height": 900
+  },
+  "condor-bushlore": {
+    "src": "/img/productos-ia/condor-bushlore.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "ka-bar-becker-bk2": {
+    "src": "/img/productos-ia/ka-bar-becker-bk2.webp",
+    "width": 1200,
+    "height": 900
   }
 }
