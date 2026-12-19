@@ -108,5 +108,10 @@
     "src": "/img/productos-ia/deuter-orbit-0.webp",
     "width": 1200,
     "height": 900
+  },
+  "msr-pocketrocket-2": {
+    "src": "/img/productos-ia/msr-pocketrocket-2.webp",
+    "width": 1200,
+    "height": 900
   }
 }
