@@ -113,5 +113,10 @@
     "src": "/img/productos-ia/msr-pocketrocket-2.webp",
     "width": 1200,
     "height": 900
+  },
+  "campingaz-twister": {
+    "src": "/img/productos-ia/campingaz-twister.webp",
+    "width": 1200,
+    "height": 900
   }
 }
