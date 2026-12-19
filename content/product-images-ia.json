@@ -63,5 +63,15 @@
     "src": "/img/productos-ia/sawyer-mini.webp",
     "width": 1200,
     "height": 900
+  },
+  "lifestraw": {
+    "src": "/img/productos-ia/lifestraw.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "uco-stormproof": {
+    "src": "/img/productos-ia/uco-stormproof.webp",
+    "width": 1200,
+    "height": 900
   }
 }
