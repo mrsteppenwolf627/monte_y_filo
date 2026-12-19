@@ -182,5 +182,169 @@
   "ley-monte": {
     "width": 1344,
     "height": 756
+  },
+  "sinmechero-ferro": {
+    "width": 1344,
+    "height": 756
+  },
+  "sinmechero-uco": {
+    "width": 1344,
+    "height": 756
+  },
+  "sinmechero-lupa": {
+    "width": 1344,
+    "height": 756
+  },
+  "hacha-gransfors": {
+    "width": 1344,
+    "height": 756
+  },
+  "hacha-fiskars": {
+    "width": 1344,
+    "height": 756
+  },
+  "hacha-sierras": {
+    "width": 1344,
+    "height": 756
+  },
+  "hamaca-ttm": {
+    "width": 1344,
+    "height": 756
+  },
+  "hamaca-correas": {
+    "width": 1344,
+    "height": 756
+  },
+  "hamaca-interior": {
+    "width": 1344,
+    "height": 756
+  },
+  "hornillo-trangia": {
+    "width": 1344,
+    "height": 756
+  },
+  "hornillo-msr": {
+    "width": 1344,
+    "height": 756
+  },
+  "hornillo-campingaz": {
+    "width": 1344,
+    "height": 756
+  },
+  "kit-contenido": {
+    "width": 1344,
+    "height": 756
+  },
+  "kit-sawyer": {
+    "width": 1344,
+    "height": 756
+  },
+  "kit-mochila": {
+    "width": 1344,
+    "height": 756
+  },
+  "mochila-osprey": {
+    "width": 1344,
+    "height": 756
+  },
+  "mochila-deuter": {
+    "width": 1344,
+    "height": 756
+  },
+  "mochila-contenido": {
+    "width": 1344,
+    "height": 756
+  },
+  "navaja-leatherman": {
+    "width": 1344,
+    "height": 756
+  },
+  "navaja-picnic": {
+    "width": 1344,
+    "height": 756
+  },
+  "nudos-ballestrinque": {
+    "width": 1344,
+    "height": 756
+  },
+  "nudos-as-de-guia": {
+    "width": 1344,
+    "height": 756
+  },
+  "nudos-tarp": {
+    "width": 1344,
+    "height": 756
+  },
+  "ferro-lmf": {
+    "width": 1344,
+    "height": 756
+  },
+  "ferro-chispas": {
+    "width": 1344,
+    "height": 756
+  },
+  "ferro-uso": {
+    "width": 1344,
+    "height": 756
+  },
+  "piedras-grano": {
+    "width": 1344,
+    "height": 756
+  },
+  "piedras-dc4": {
+    "width": 1344,
+    "height": 756
+  },
+  "piedras-asentador": {
+    "width": 1344,
+    "height": 756
+  },
+  "bushcraft-refugio": {
+    "width": 1344,
+    "height": 756
+  },
+  "bushcraft-fuego": {
+    "width": 1344,
+    "height": 756
+  },
+  "bushcraft-talla": {
+    "width": 1344,
+    "height": 756
+  },
+  "saco-naturehike": {
+    "width": 1344,
+    "height": 756
+  },
+  "saco-esterilla": {
+    "width": 1344,
+    "height": 756
+  },
+  "saco-deuter": {
+    "width": 1344,
+    "height": 756
+  },
+  "tienda-naturehike": {
+    "width": 1344,
+    "height": 756
+  },
+  "tienda-ferrino": {
+    "width": 1344,
+    "height": 756
+  },
+  "tienda-coleman": {
+    "width": 1344,
+    "height": 756
+  },
+  "vivac-funda": {
+    "width": 1344,
+    "height": 756
+  },
+  "vivac-esterilla": {
+    "width": 1344,
+    "height": 756
+  },
+  "vivac-sitio": {
+    "width": 1344,
+    "height": 756
   }
 }
