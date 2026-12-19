@@ -88,5 +88,10 @@
     "src": "/img/productos-ia/joker-nomad.webp",
     "width": 1200,
     "height": 900
+  },
+  "fallkniven-dc4": {
+    "src": "/img/productos-ia/fallkniven-dc4.webp",
+    "width": 1200,
+    "height": 900
   }
 }
