@@ -12,6 +12,7 @@ import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "../lib/content";
 import { absolute, crumbsLd, tree, type PageRef } from "../lib/pages";
+import { imageFor } from "../../content/images";
 import { findProduct, DIRECTORIES } from "../../content/products";
 import { affiliateActive, amazonUrl } from "../lib/affiliate";
 import { CLUSTERS, clusterName } from "../../content/clusters";
@@ -35,8 +36,9 @@ const related = [...new Set([...guide.related.map((k) => all.find((g) => g.key =
 const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.name, path: hub.path }, { name: sub.text.name, path: sub.path }, { name: guide.title, path: page.path }];
 const tool = guide.tool ? TOOLS[guide.tool][locale] : null;
 const download = locale === "es" ? DOWNLOADS.find((d) => d.id === guide.download) : undefined;
+const cover = imageFor(`guide:${id}`);
 const jsonld = [
-  { "@context": "https://schema.org", "@type": "Article", headline: guide.title, description: guide.description, dateModified: guide.updated, inLanguage: locale, mainEntityOfPage: absolute(page.path), author: { "@type": "Organization", name: SITE.author }, publisher: { "@type": "Organization", name: SITE.name } },
+  { "@context": "https://schema.org", "@type": "Article", headline: guide.title, description: guide.description, dateModified: guide.updated, ...(cover ? { image: [absolute(cover.src)] } : {}), inLanguage: locale, mainEntityOfPage: absolute(page.path), author: { "@type": "Organization", name: SITE.author }, publisher: { "@type": "Organization", name: SITE.name } },
   crumbsLd(crumbs),
   ...(guide.faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: guide.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
 ];
