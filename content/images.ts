@@ -27,6 +27,12 @@ export const IMG = {
   tarp: i("tarp", "Tarp de nylon verde montado en A entre dos pinos con esterilla y mochila debajo"),
   vivac: i("vivac", "Funda de vivac sobre una esterilla en una cresta con mar de nubes al amanecer"),
   kit: i("kit", "Kit de supervivencia compacto abierto sobre una roca: manta térmica, brújula, frontal, ferrocerio y cordino"),
+  "portada-cuchillos": i("portada-cuchillos", "Varios cuchillos y navajas de bushcraft dispuestos en abanico sobre una mesa de madera"),
+  "portada-ley": i("portada-ley", "Navaja plegable cerrada junto a un libro cerrado, una mochila de senderismo y un mapa"),
+  "portada-friccion": i("portada-friccion", "Persona haciendo fuego por fricción con un arco de madera en un claro del bosque"),
+  "portada-ferro": i("portada-ferro", "Persona encendiendo yesca con las chispas de un ferrocerio al anochecer"),
+  "portada-tiendas": i("portada-tiendas", "Tres tiendas de campaña de distintos tipos montadas en una pradera de montaña"),
+  "portada-sacos": i("portada-sacos", "Sacos de dormir de distintos colores y formas en fila sobre una lona en un prado"),
   piedras: i("piedras", "Tres piedras de afilar y un asentador de cuero sobre una mesa"),
 } satisfies Record<string, Img>;
 type Name = keyof typeof IMG;
@@ -35,11 +41,11 @@ type Name = keyof typeof IMG;
 const MAP: Record<string, Name> = {
   "guide:damascus": "damasco", "guide:steels": "forja", "guide:water": "agua", "guide:first-aid": "seguridad",
   "guide:beginners": "talla", "guide:sharpening": "afilado", "guide:fire": "fuego", "guide:tarp": "tarp",
-  "guide:knife-guide": "talla", "guide:hunting-knife": "monte", "guide:survival-knife": "batoning", "guide:ham-knife": "jamon",
-  "guide:japanese-knife": "santoku", "guide:kitchen-knives": "cocina", "guide:law": "monte", "guide:fire-no-lighter": "fuego",
+  "guide:knife-guide": "portada-cuchillos", "guide:hunting-knife": "monte", "guide:survival-knife": "batoning", "guide:ham-knife": "jamon",
+  "guide:japanese-knife": "santoku", "guide:kitchen-knives": "cocina", "guide:law": "portada-ley", "guide:fire-no-lighter": "portada-friccion",
   "guide:bushcraft-axe": "hachas", "guide:hammock": "hamaca", "guide:stoves": "hornillo", "guide:survival-kit": "kit",
-  "guide:pack-list": "mochila", "guide:hiking-knife": "navaja", "guide:knots": "nudos", "guide:ferro": "fuego",
-  "guide:stones": "piedras", "guide:what-is-bushcraft": "campamento", "guide:sleeping-bags": "tienda", "guide:tents": "bosque",
+  "guide:pack-list": "mochila", "guide:hiking-knife": "navaja", "guide:knots": "nudos", "guide:ferro": "portada-ferro",
+  "guide:stones": "piedras", "guide:what-is-bushcraft": "campamento", "guide:sleeping-bags": "portada-sacos", "guide:tents": "portada-tiendas",
   "guide:bivouac": "vivac",
   "hub:cuchillos": "monte", "hub:equipamiento-bushcraft": "mochila", "hub:equipamiento-acampada": "tienda", "hub:consejos-bushcraft": "bosque",
   "home": "campamento",

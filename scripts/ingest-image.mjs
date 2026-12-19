@@ -15,9 +15,10 @@ const files = readdirSync(dir).filter((f) => (f.startsWith(`BW_${id}.`) || /^Gem
 if (!files.length) { console.error("sin descargas"); process.exit(1); }
 if (Date.now() - files[0].t > 5 * 60_000) { console.error("la última descarga tiene más de 5 min"); process.exit(1); }
 mkdirSync("public/img/guias", { recursive: true });
-const out = `public/img/guias/${id}.webp`;
+const out = id.startsWith("cover-") ? `public/img/${id.slice(6)}.webp` : `public/img/guias/${id}.webp`;
 const info = await sharp(join(dir, files[0].f)).resize({ width: 1344, withoutEnlargement: true }).webp({ quality: 80 }).toFile(out);
 unlinkSync(join(dir, files[0].f));
+if (id.startsWith("cover-")) { console.log(id, info.width + "x" + info.height); process.exit(0); }
 const dimsFile = "content/figures.dims.json";
 const dims = existsSync(dimsFile) ? JSON.parse(readFileSync(dimsFile, "utf8")) : {};
 dims[id] = { width: info.width, height: info.height };
