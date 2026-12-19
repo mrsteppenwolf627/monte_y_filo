@@ -15,6 +15,9 @@ const { locale } = page;
 const b = EBOOKS.find((x) => x.id === id)!;
 const guides = await getGuides(locale);
 const chapters = b.chapters.map((slug) => { const g = guides.find((x) => x.slug === slug); if (!g) throw new Error(`Capítulo inexistente: ${slug}`); return g; });
+// Botón de compra: solo activo si en el build PUBLIC_PURCHASES_ENABLED === "true" (por defecto, desactivado).
+// El servidor decide de verdad con PURCHASES_ENABLED: sin él, /api/checkout responde 503.
+const buyEnabled = import.meta.env.PUBLIC_PURCHASES_ENABLED === "true";
 const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path: path(locale, "ebooks") }, { name: b.title, path: page.path }];
 ---
 
@@ -32,11 +35,38 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path:
       <ol>{chapters.map((g) => <li><a href={path(locale, "guides", g.slug)}>{g.title}</a></li>)}</ol>
       <p>El ebook reúne estas guías, que puedes leer gratis en la web, en un PDF para leer sin conexión o imprimir.</p>
       <p><a class="button" href={`/muestras/${b.id}-muestra.pdf`} download data-track="download" data-group="ebooks">Descargar muestra gratis</a></p>
-      <p><button class="button" type="button" disabled aria-disabled="true" title="La compra todavía no está disponible">Comprar el ebook completo (próximamente)</button></p>
-      <p class="alert">La compra todavía no está disponible. Mientras tanto, la muestra gratuita y las guías de la web son completas y gratuitas.</p>
+      {buyEnabled ? (
+        <>
+          <p><button class="button" type="button" id="buy" data-ebook={b.id}>Comprar el ebook completo</button></p>
+          <p class="alert" id="buy-error" role="alert" hidden>No se ha podido iniciar el pago. Inténtalo de nuevo más tarde.</p>
+        </>
+      ) : (
+        <>
+          <p><button class="button" type="button" disabled aria-disabled="true" title="La compra todavía no está disponible">Comprar el ebook completo (próximamente)</button></p>
+          <p class="alert">La compra todavía no está disponible. Mientras tanto, la muestra gratuita y las guías de la web son completas y gratuitas.</p>
+        </>
+      )}
     </div>
   </div>
 </Base>
+
+<script>
+  const buy = document.getElementById("buy") as HTMLButtonElement | null;
+  if (buy) {
+    buy.addEventListener("click", async () => {
+      const err = document.getElementById("buy-error");
+      if (err) err.hidden = true;
+      buy.disabled = true;
+      try {
+        const res = await fetch("/api/checkout", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: buy.dataset.ebook }) });
+        const data = await res.json().catch(() => null);
+        if (res.ok && data?.url) { window.location.href = data.url; return; }
+      } catch {}
+      if (err) err.hidden = false;
+      buy.disabled = false;
+    });
+  }
+</script>
 
 <style>
   .body { align-items: start; }
