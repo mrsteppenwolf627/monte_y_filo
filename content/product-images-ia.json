@@ -73,5 +73,15 @@
     "src": "/img/productos-ia/uco-stormproof.webp",
     "width": 1200,
     "height": 900
+  },
+  "osprey-talon-22": {
+    "src": "/img/productos-ia/osprey-talon-22.webp",
+    "width": 1200,
+    "height": 900
+  },
+  "mil-tec-assault": {
+    "src": "/img/productos-ia/mil-tec-assault.webp",
+    "width": 1200,
+    "height": 900
   }
 }
