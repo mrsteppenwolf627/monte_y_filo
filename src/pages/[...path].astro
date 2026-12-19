@@ -13,6 +13,7 @@ import Directory from "../views/Directory.astro";
 import Ebooks from "../views/Ebooks.astro";
 import Ebook from "../views/Ebook.astro";
 import Info from "../views/Info.astro";
+import Search from "../views/Search.astro";
 
 export async function getStaticPaths() {
   return (await allPages()).map((page) => ({ params: { path: page.path === "/" ? undefined : page.path.slice(1) }, props: { page } }));
@@ -20,7 +21,7 @@ export async function getStaticPaths() {
 
 const { page } = Astro.props as { page: PageRef };
 const [kind, id] = page.key.split(":");
-const views = { home: Home, guides: Guides, guide: Guide, hub: Hub, sub: Hub, tools: Tools, tool: Tool, downloads: Downloads, gear: Gear, dir: Directory, ebooks: Ebooks, ebook: Ebook, info: Info };
+const views = { home: Home, guides: Guides, guide: Guide, hub: Hub, sub: Hub, tools: Tools, tool: Tool, downloads: Downloads, gear: Gear, dir: Directory, ebooks: Ebooks, ebook: Ebook, info: Info, search: Search };
 const View = views[kind as keyof typeof views];
 ---
 

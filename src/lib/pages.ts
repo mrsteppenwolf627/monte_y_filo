@@ -36,6 +36,7 @@ export async function allPages(): Promise<PageRef[]> {
     return [
       ref("home", path(locale), t.home.title, t.home.intro),
       ref("guides", path(locale, "guides"), t.nav.guides, t.home.intro),
+      ref("search", path(locale, "search"), locale === "es" ? "Buscar en el sitio" : "Search the site", locale === "es" ? "Busca guías, herramientas, ebooks y directorios de Bushcraft España." : "Search guides, tools and downloads on Bushcraft España."),
       ref("tools", path(locale, "tools"), t.tools.title, t.tools.intro),
       ref("downloads", path(locale, "downloads"), t.downloads.title, t.downloads.intro),
       ...(locale === "es" ? [ref("gear", path(locale, "gear"), t.gear.title, t.gear.intro), ref("ebooks", path(locale, "ebooks"), "Ebooks de cuchillos y bushcraft", "Manuales en PDF sobre afilado y bushcraft, con muestra gratuita para descargar antes de decidir.")] : []),

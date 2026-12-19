@@ -20,6 +20,14 @@ const { locale } = page;
 const t = dict(locale);
 const pillars = (await getGuides(locale)).filter((g) => g.role === "pillar").slice(0, 6);
 const clusters = await tree(locale);
+const startSub = clusters.find((c) => c.id === "consejos-bushcraft")?.subs.find((x) => x.id === "iniciacion");
+const es = locale === "es";
+const intents = [
+  { href: startSub?.path ?? path(locale, "guides"), title: es ? "Empiezo desde cero" : "I'm new to bushcraft", text: es ? "Qué es el bushcraft y cómo dar los primeros pasos, en orden y sin gastar de más." : "What bushcraft is and how to take the first steps, in order and without overspending." },
+  { href: es ? path(locale, "gear") : path(locale, "guides"), title: es ? "Quiero elegir equipo" : "I want to choose gear", text: es ? "Cuchillos, mochilas, tiendas, hornillos: directorios y guías para comprar con criterio." : "Knives and kit: guides to buy with confidence." },
+  { href: path(locale, "guides"), title: es ? "Quiero aprender" : "I want to learn", text: es ? "Todas las guías: fuego, refugio, nudos, agua, afilado y seguridad." : "All guides: fire, shelter, knots, water, sharpening and safety." },
+  ...(es ? [{ href: path(locale, "ebooks"), title: "Quiero llevarlo en PDF", text: "Ebooks de afilado y de bushcraft para leer sin conexión." }] : []),
+];
 ---
 
 <Base page={page} locale={locale} jsonld={[{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: absolute(page.path), inLanguage: locale }]}>
@@ -27,6 +35,10 @@ const clusters = await tree(locale);
     <h1 class="display">{t.home.title}</h1>
     <p>{t.home.intro}</p>
   </section>
+
+  <nav class="grid intents" aria-label={es ? "Por dónde empezar" : "Where to start"}>
+    {intents.map((i) => <a class="intent" href={i.href}><strong>{i.title}</strong><span>{i.text}</span></a>)}
+  </nav>
 
   <div class="grid"><div class="banner"><Cover title="" folio="" cover={imageFor("home")} size="large" /></div></div>
   <nav class="grid topics" aria-label={t.home.topics}>
@@ -44,6 +56,12 @@ const clusters = await tree(locale);
 </Base>
 
 <style>
+  .intents { gap: 16px 0; padding-bottom: 36px; }
+  .intent { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; margin: 0 8px; border: 1px solid var(--guide); border-radius: 10px; background: var(--card); text-decoration: none; color: var(--ink); }
+  .intent:hover { border-color: var(--ink); }
+  .intent strong { font-size: 1.15rem; }
+  .intent span { color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 860px) { .intent { margin: 0 var(--gutter); } }
   .topics { row-gap: 14px; padding-bottom: 56px; }
   .topics p { margin: 0; }
   @media (max-width: 860px) { .topics { grid-template-columns: 1fr 1fr; } .topics > p { grid-column: auto !important; } }

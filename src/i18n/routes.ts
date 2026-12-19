@@ -9,6 +9,7 @@ export const SECTIONS = {
   downloads: { es: "descargas", en: "downloads" },
   gear: { es: "equipo", en: "gear" },
   ebooks: { es: "ebooks", en: "ebooks" },
+  search: { es: "buscar", en: "search" },
   about: { es: "sobre", en: "about" },
   affiliates: { es: "afiliados", en: "affiliates" },
   legal: { es: "aviso-legal", en: "legal-notice" },

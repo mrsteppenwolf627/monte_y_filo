@@ -1,0 +1,66 @@
+---
+import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import type { PageRef } from "../lib/pages";
+
+interface Props { page: PageRef }
+const { page } = Astro.props;
+const { locale } = page;
+const es = locale === "es";
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: page.title, path: page.path }];
+const kinds: Record<string, string> = es
+  ? { guide: "Guía", hub: "Tema", sub: "Tema", tool: "Herramienta", tools: "Herramientas", downloads: "Descargas", gear: "Directorios", dir: "Directorio", ebooks: "Ebooks", ebook: "Ebook", guides: "Guías" }
+  : { guide: "Guide", hub: "Topic", sub: "Topic", tool: "Tool", tools: "Tools", downloads: "Downloads", guides: "Guides" };
+---
+
+<Base page={page} locale={locale} promo={false}>
+  <Crumbs items={crumbs} />
+  <section class="grid intro">
+    <h1 class="display">{es ? "Buscar en el sitio" : "Search the site"}</h1>
+    <p>{es ? "Escribe lo que buscas: un cuchillo, afilar, fuego, tarp, agua…" : "Type what you are looking for: knife, sharpening, fire, tarp, water…"}</p>
+  </section>
+  <div class="grid"><div class="box">
+    <form role="search" id="search-form" action="#" onsubmit="return false">
+      <label for="q" class="vh">{es ? "Buscar" : "Search"}</label>
+      <input id="q" type="search" autocomplete="off" placeholder={es ? "Buscar guías, herramientas, ebooks…" : "Search guides, tools…"} />
+    </form>
+    <p id="status" class="small" aria-live="polite"></p>
+    <ul id="results" class="results"></ul>
+    <noscript><p>{es ? "El buscador necesita JavaScript. Puedes explorar por temas desde el menú." : "Search needs JavaScript. You can browse by topic from the menu."}</p></noscript>
+  </div></div>
+</Base>
+
+<script is:inline define:vars={{ locale, kinds, es }}>
+  (async () => {
+    const q = document.getElementById("q"), out = document.getElementById("results"), st = document.getElementById("status");
+    let rows = [];
+    try { rows = (await (await fetch("/indice-busqueda.json")).json()).filter((r) => r.l === locale); } catch { st.textContent = es ? "No se pudo cargar el buscador." : "Search could not be loaded."; return; }
+    const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const run = () => {
+      const terms = norm(q.value).split(/\s+/).filter(Boolean);
+      if (!terms.length) { out.innerHTML = ""; st.textContent = ""; return; }
+      const hits = rows.map((r) => {
+        const t = norm(r.t), d = norm(r.d);
+        if (!terms.every((w) => t.includes(w) || d.includes(w))) return null;
+        return { r, s: terms.reduce((a, w) => a + (t.includes(w) ? 3 : 0) + (d.includes(w) ? 1 : 0), 0) };
+      }).filter(Boolean).sort((a, b) => b.s - a.s).slice(0, 30);
+      st.textContent = hits.length ? (es ? hits.length + " resultados" : hits.length + " results") : (es ? "Sin resultados. Prueba con otra palabra." : "No results. Try another word.");
+      out.innerHTML = hits.map(({ r }) => `<li><a href="${r.u}"><strong>${esc(r.t)}</strong></a> <span class="kind">${esc(kinds[r.k] || "")}</span><br><span class="small">${esc(r.d)}</span></li>`).join("");
+    };
+    q.addEventListener("input", run);
+    const init = new URLSearchParams(location.search).get("q");
+    if (init) { q.value = init; run(); }
+  })();
+</script>
+
+<style>
+  .box { grid-column: 1 / -1; padding-bottom: 64px; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  input[type="search"] { width: 100%; max-width: 640px; font: inherit; font-size: 1.15rem; padding: 14px 16px; border: 1px solid var(--guide); border-radius: 10px; background: var(--card); color: var(--ink); }
+  :global(.results) { list-style: none; padding: 0; margin: 20px 0 0; max-width: 720px; }
+  :global(.results li) { line-height: 1.5; padding: 14px 0; border-bottom: 1px solid var(--guide); }
+  :global(.kind) { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-left: 8px; }
+</style>

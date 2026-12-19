@@ -28,7 +28,7 @@ const xml = readFileSync(join(ROOT, "sitemap.xml"), "utf8");
 const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname.replace(/(.)\/$/, "$1"));
 const site = new URL(xml.match(/<loc>([^<]+)<\/loc>/)[1]).origin;
 for (const p of locs) if (!pages.has(p)) errors.push(`sitemap sin página: ${p}`);
-for (const p of pages.keys()) if (!locs.includes(p)) errors.push(`página fuera del sitemap: ${p}`);
+for (const [p, html] of pages) if (!locs.includes(p) && !/<meta name="robots" content="noindex"/.test(html)) errors.push(`página fuera del sitemap: ${p}`);
 
 const linked = new Set(["/", "/en"]);
 const titles = new Map();

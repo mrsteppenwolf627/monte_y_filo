@@ -1,7 +1,7 @@
 import { absolute, allPages } from "../lib/pages";
 
 export async function GET() {
-  const pages = await allPages();
+  const pages = (await allPages()).filter((p) => p.key !== "search");
   const urls = pages.map((p) => {
     const alt = pages.filter((o) => o.key === p.key).map((o) => `<xhtml:link rel="alternate" hreflang="${o.locale}" href="${absolute(o.path)}"/>`).join("");
     return `<url><loc>${absolute(p.path)}</loc><lastmod>${p.updated}</lastmod>${alt}</url>`;
