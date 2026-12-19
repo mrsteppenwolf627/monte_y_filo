@@ -118,5 +118,10 @@
     "src": "/img/productos-ia/campingaz-twister.webp",
     "width": 1200,
     "height": 900
+  },
+  "ticket-to-the-moon": {
+    "src": "/img/productos-ia/ticket-to-the-moon.webp",
+    "width": 1200,
+    "height": 900
   }
 }
