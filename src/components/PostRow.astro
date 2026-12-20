@@ -1,4 +1,5 @@
 ---
+import { guideHref, dirHref } from "../lib/urls";
 // Una guía en lista, sobre la rejilla de cuatro columnas (la fila del diario de la plantilla).
 import Cover from "./Cover.astro";
 import { path } from "../i18n/routes";
@@ -10,7 +11,7 @@ interface Props { guide: Guide }
 const { guide } = Astro.props;
 const { locale } = guide;
 const cluster = CLUSTERS[guide.cluster][locale as "es"];
-const href = path(locale, "guides", guide.slug);
+const href = guideHref(guide);
 ---
 
 <article class="grid post">
