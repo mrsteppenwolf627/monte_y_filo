@@ -1,4 +1,5 @@
 ---
+import { guideHref, dirHref } from "../lib/urls";
 import { render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Cover from "../components/Cover.astro";
@@ -81,7 +82,7 @@ const toc = headings.filter((h) => h.depth === 2);
         {(products.length > 0 || directory) && (
           <div class="panel row tools">
             {products.map((p) => <a class="button ghost" href={amazonUrl(p!.query, "guias", p!.asin)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group="guias">{p!.name} en Amazon</a>)}
-            {directory && <a class="button" href={path(locale, "gear", directory.id)}>{directory.title}</a>}
+            {directory && <a class="button" href={dirHref(directory)}>{directory.title}</a>}
           </div>
         )}
         <ShopLinks links={guide.shop} group="guias" locale={locale} />
@@ -103,7 +104,7 @@ const toc = headings.filter((h) => h.depth === 2);
       </div>
     </div>
   </article>
-  {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: path(locale, "guides", g!.slug), label: clusterName(g!.cluster, locale), title: g!.title }))} />}
+  {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: guideHref(g!), label: clusterName(g!.cluster, locale), title: g!.title }))} />}
 </Base>
 
 <script>

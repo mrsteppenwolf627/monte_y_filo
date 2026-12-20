@@ -1,4 +1,5 @@
 ---
+import { guideHref, dirHref } from "../lib/urls";
 import Cover from "../components/Cover.astro";
 import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
@@ -38,7 +39,7 @@ const list = { "@context": "https://schema.org", "@type": "ItemList", name: d.ti
     </aside>
     <div class="content"><ProductList items={d.items} group="equipo" /></div>
   </div>
-  {guides.length > 0 && <Strip heading="Guías relacionadas" items={guides.map((g) => ({ href: path(locale, "guides", g.slug), label: sub.text.name, title: g.title }))} />}
+  {guides.length > 0 && <Strip heading="Guías relacionadas" items={guides.map((g) => ({ href: guideHref(g), label: sub.text.name, title: g.title }))} />}
 </Base>
 
 <style>

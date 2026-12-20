@@ -1,4 +1,5 @@
 ---
+import { guideHref, dirHref } from "../lib/urls";
 import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
 import Cards from "../components/Cards.astro";
@@ -23,5 +24,5 @@ const crumbs = topCrumbs(page);
     <h1 class="display">{t.title}</h1>
     <p>{t.intro}</p>
   </section>
-  <Cards items={DIRECTORIES.map((d) => ({ href: path(locale, "gear", d.id), title: d.title, text: d.intro, folio: CLUSTERS[d.cluster].es.name, coverTitle: (CLUSTERS[d.cluster].subs as Record<string, Sub>)[d.sub].es.name, shade: CLUSTER_IDS.indexOf(d.cluster), cover: imageFor(`dir:${d.id}`) }))} />
+  <Cards items={DIRECTORIES.map((d) => ({ href: dirHref(d), title: d.title, text: d.intro, folio: CLUSTERS[d.cluster].es.name, coverTitle: (CLUSTERS[d.cluster].subs as Record<string, Sub>)[d.sub].es.name, shade: CLUSTER_IDS.indexOf(d.cluster), cover: imageFor(`dir:${d.id}`) }))} />
 </Base>

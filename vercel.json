@@ -3,16 +3,263 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self' data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+        }
       ]
     },
     {
       "source": "/img/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/en/guides/bushcraft-for-beginners",
+      "destination": "/en/bushcraft-tips/getting-started/bushcraft-for-beginners",
+      "permanent": true
+    },
+    {
+      "source": "/en/guides/how-to-choose-a-bushcraft-knife",
+      "destination": "/en/knives/bushcraft/how-to-choose-a-bushcraft-knife",
+      "permanent": true
+    },
+    {
+      "source": "/en/guides/how-to-sharpen-a-knife",
+      "destination": "/en/knives/sharpening/how-to-sharpen-a-knife",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/cuchillos-de-bushcraft",
+      "destination": "/cuchillos/bushcraft-y-monte/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/cuchillos-de-cocina",
+      "destination": "/cuchillos/cocina/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/cuchillos-de-supervivencia",
+      "destination": "/cuchillos/supervivencia/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/filtros-de-agua",
+      "destination": "/equipamiento-bushcraft/agua/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/hachas-y-sierras",
+      "destination": "/equipamiento-bushcraft/hachas-y-sierras/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/hamacas-y-tarps",
+      "destination": "/equipamiento-acampada/hamacas-y-vivac/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/hornillos-camping",
+      "destination": "/equipamiento-acampada/hornillos/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/material-de-fuego",
+      "destination": "/equipamiento-bushcraft/material-de-fuego/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/mochilas-de-montana",
+      "destination": "/equipamiento-bushcraft/mochilas/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/navajas",
+      "destination": "/cuchillos/navajas/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/piedras-y-afiladores",
+      "destination": "/cuchillos/aceros-y-afilado/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/sacos-de-dormir",
+      "destination": "/equipamiento-acampada/sacos-de-dormir/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/equipo/tiendas-de-campana",
+      "destination": "/equipamiento-acampada/tiendas-de-campana/directorio",
+      "permanent": true
+    },
+    {
+      "source": "/guias/acero-damasco",
+      "destination": "/cuchillos/aceros-y-afilado/acero-damasco",
+      "permanent": true
+    },
+    {
+      "source": "/guias/aceros-para-cuchillos",
+      "destination": "/cuchillos/bushcraft-y-monte/aceros-para-cuchillos",
+      "permanent": true
+    },
+    {
+      "source": "/guias/agua-en-la-montana",
+      "destination": "/equipamiento-bushcraft/agua/agua-en-la-montana",
+      "permanent": true
+    },
+    {
+      "source": "/guias/botiquin-y-seguridad-en-montana",
+      "destination": "/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana",
+      "permanent": true
+    },
+    {
+      "source": "/guias/bushcraft-para-principiantes",
+      "destination": "/consejos-bushcraft/iniciacion/bushcraft-para-principiantes",
+      "permanent": true
+    },
+    {
+      "source": "/guias/como-afilar-un-cuchillo",
+      "destination": "/cuchillos/aceros-y-afilado/como-afilar-un-cuchillo",
+      "permanent": true
+    },
+    {
+      "source": "/guias/como-hacer-fuego",
+      "destination": "/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego",
+      "permanent": true
+    },
+    {
+      "source": "/guias/como-montar-un-tarp",
+      "destination": "/consejos-bushcraft/fuego-y-refugio/como-montar-un-tarp",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillo-bushcraft-como-elegirlo",
+      "destination": "/cuchillos/bushcraft-y-monte/cuchillo-bushcraft-como-elegirlo",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillo-de-monte",
+      "destination": "/cuchillos/bushcraft-y-monte/cuchillo-de-monte",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillo-de-supervivencia",
+      "destination": "/cuchillos/supervivencia/cuchillo-de-supervivencia",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillo-jamonero",
+      "destination": "/cuchillos/cocina/cuchillo-jamonero",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillo-japones",
+      "destination": "/cuchillos/cocina/cuchillo-japones",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillos-de-cocina",
+      "destination": "/cuchillos/cocina/cuchillos-de-cocina",
+      "permanent": true
+    },
+    {
+      "source": "/guias/cuchillos-y-navajas-que-dice-la-ley",
+      "destination": "/cuchillos/normativa/cuchillos-y-navajas-que-dice-la-ley",
+      "permanent": true
+    },
+    {
+      "source": "/guias/hacer-fuego-sin-mechero",
+      "destination": "/consejos-bushcraft/fuego-y-refugio/hacer-fuego-sin-mechero",
+      "permanent": true
+    },
+    {
+      "source": "/guias/hacha-bushcraft",
+      "destination": "/equipamiento-bushcraft/hachas-y-sierras/hacha-bushcraft",
+      "permanent": true
+    },
+    {
+      "source": "/guias/hamaca-de-camping",
+      "destination": "/equipamiento-acampada/hamacas-y-vivac/hamaca-de-camping",
+      "permanent": true
+    },
+    {
+      "source": "/guias/hornillo-de-camping",
+      "destination": "/equipamiento-acampada/hornillos/hornillo-de-camping",
+      "permanent": true
+    },
+    {
+      "source": "/guias/kit-de-supervivencia",
+      "destination": "/consejos-bushcraft/seguridad/kit-de-supervivencia",
+      "permanent": true
+    },
+    {
+      "source": "/guias/lista-mochila-de-montana",
+      "destination": "/equipamiento-bushcraft/mochilas/lista-mochila-de-montana",
+      "permanent": true
+    },
+    {
+      "source": "/guias/navaja-para-senderismo",
+      "destination": "/cuchillos/navajas/navaja-para-senderismo",
+      "permanent": true
+    },
+    {
+      "source": "/guias/nudos-basicos-de-acampada",
+      "destination": "/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada",
+      "permanent": true
+    },
+    {
+      "source": "/guias/pedernal-ferrocerio",
+      "destination": "/consejos-bushcraft/fuego-y-refugio/pedernal-ferrocerio",
+      "permanent": true
+    },
+    {
+      "source": "/guias/piedras-de-afilar",
+      "destination": "/cuchillos/aceros-y-afilado/piedras-de-afilar",
+      "permanent": true
+    },
+    {
+      "source": "/guias/que-es-el-bushcraft",
+      "destination": "/consejos-bushcraft/iniciacion/que-es-el-bushcraft",
+      "permanent": true
+    },
+    {
+      "source": "/guias/saco-de-dormir-temperaturas",
+      "destination": "/equipamiento-acampada/sacos-de-dormir/saco-de-dormir-temperaturas",
+      "permanent": true
+    },
+    {
+      "source": "/guias/tienda-de-campana-como-elegirla",
+      "destination": "/equipamiento-acampada/tiendas-de-campana/tienda-de-campana-como-elegirla",
+      "permanent": true
+    },
+    {
+      "source": "/guias/vivac-para-principiantes",
+      "destination": "/equipamiento-acampada/hamacas-y-vivac/vivac-para-principiantes",
+      "permanent": true
     }
   ]
 }

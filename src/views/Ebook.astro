@@ -1,4 +1,5 @@
 ---
+import { guideHref, dirHref } from "../lib/urls";
 import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
 import Crumbs from "../components/Crumbs.astro";
@@ -32,7 +33,7 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path:
     <div class="content prose">
       <p>{b.forWho}</p>
       <h2>Qué incluye</h2>
-      <ol>{chapters.map((g) => <li><a href={path(locale, "guides", g.slug)}>{g.title}</a></li>)}</ol>
+      <ol>{chapters.map((g) => <li><a href={guideHref(g)}>{g.title}</a></li>)}</ol>
       <p>El ebook reúne estas guías, que puedes leer gratis en la web, en un PDF para leer sin conexión o imprimir.</p>
       <p><a class="button" href={`/muestras/${b.id}-muestra.pdf`} download data-track="download" data-group="ebooks">Descargar muestra gratis</a></p>
       {buyEnabled ? (

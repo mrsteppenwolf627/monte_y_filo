@@ -1,3 +1,4 @@
+import { guideHref, dirHref } from "./urls";
 import { LOCALES, path, type Locale } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "./content";
@@ -40,10 +41,10 @@ export async function allPages(): Promise<PageRef[]> {
       ref("tools", path(locale, "tools"), t.tools.title, t.tools.intro),
       ref("downloads", path(locale, "downloads"), t.downloads.title, t.downloads.intro),
       ...(locale === "es" ? [ref("gear", path(locale, "gear"), t.gear.title, t.gear.intro), ref("ebooks", path(locale, "ebooks"), "Ebooks de cuchillos y bushcraft", "Manuales en PDF sobre afilado y bushcraft, con muestra gratuita para descargar antes de decidir.")] : []),
-      ...(await getGuides(locale)).map((g) => ref(`guide:${g.key}`, path(locale, "guides", g.slug), g.title, g.description, g.updated)),
+      ...(await getGuides(locale)).map((g) => ref(`guide:${g.key}`, guideHref(g), g.title, g.description, g.updated)),
       ...(await tree(locale)).flatMap((c) => [ref(`hub:${c.id}`, c.path, c.text.title, c.text.intro), ...c.subs.map((s) => ref(`sub:${c.id}/${s.id}`, s.path, s.text.title, `${s.text.intro} ${locale === "es" ? "Guías prácticas con criterios claros y sin reseñas inventadas." : "Practical guides with clear criteria and no made-up reviews."}`))]),
       ...TOOL_IDS.map((id) => ref(`tool:${id}`, path(locale, "tools", TOOLS[id][locale].slug), TOOLS[id][locale].title, TOOLS[id][locale].description)),
-      ...(locale === "es" ? DIRECTORIES.map((d) => ref(`dir:${d.id}`, path(locale, "gear", d.id), d.title, d.description)) : []),
+      ...(locale === "es" ? DIRECTORIES.map((d) => ref(`dir:${d.id}`, dirHref(d), d.title, d.description)) : []),
       ...(locale === "es" ? EBOOKS.map((b) => ref(`ebook:${b.id}`, path(locale, "ebooks", b.id), b.title, b.description)) : []),
       ...(Object.keys(INFO) as InfoId[]).map((id) => ref(`info:${id}`, path(locale, id), INFO[id][locale].title, INFO[id][locale].body[0])),
     ];
