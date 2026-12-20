@@ -49,8 +49,26 @@ export async function allPages(): Promise<PageRef[]> {
       ...(Object.keys(INFO) as InfoId[]).map((id) => ref(`info:${id}`, path(locale, id), INFO[id][locale].title, INFO[id][locale].body[0])),
     ];
   }));
-  return perLocale.flat();
+  return perLocale.flat().map((pg) => (DESC[`${pg.locale}:${pg.key}`] ? { ...pg, description: DESC[`${pg.locale}:${pg.key}`] } : pg));
 }
+
+/** Descripciones propias (120-160 caracteres) para páginas cuyo texto por defecto es corto o repite el de la portada. */
+const DESC: Record<string, string> = {
+  "es:guides": "Todas las guías de Bushcraft España: bushcraft, cuchillos, afilado, fuego, refugio y material de montaña, con datos de fabricante y normativa citada.",
+  "en:guides": "All Bushcraft España guides in English: how to choose a bushcraft knife, how to sharpen it and where to start, with sources and Spanish rules cited.",
+  "es:hub:consejos-bushcraft": "Consejos de bushcraft para empezar: por dónde comenzar, fuego, refugio, nudos y seguridad, con normas españolas y sin humo.",
+  "es:hub:equipamiento-acampada": "Equipamiento de acampada explicado sin humo: tiendas, sacos de dormir, hamacas, vivac y hornillos, con criterios claros para elegir.",
+  "es:downloads": "Descargas gratuitas en PDF para imprimir: listas de material, registro de afilado y fichas de campo. Sin registro y sin coste.",
+  "en:downloads": "Free printable PDF sheets: gear checklists, a sharpening log and field cards. No sign-up and no cost.",
+  "en:hub:consejos-bushcraft": "Bushcraft tips for beginners: where to begin, how to learn in a sensible order and how to practise safely, with Spanish rules cited.",
+  "en:hub:cuchillos": "Field knives, sharpening and how to choose a bushcraft knife: guides in English with clear criteria and Spanish knife law cited.",
+  "en:tools": "Free calculators and checkers that run in your browser with no sign-up: sharpening angle, pack weight, knife selector and Spanish knife law.",
+  "en:tool:knife-selector": "Answer three questions to find the features to look for in a field knife: length, grind, steel and handle, with no sign-up.",
+  "en:tool:pack-weight": "Build your pack list, add the weight of each item and compare the total with your body weight. Free, in your browser, no sign-up.",
+  "en:tool:sharpening-angle": "Calculate how many millimetres to raise the spine of the blade to sharpen at the angle you want. Free and in your browser.",
+  "en:search": "Search the guides, tools and downloads of Bushcraft España, in English or Spanish.",
+  "es:search": "Busca en las guías, herramientas, ebooks y descargas de Bushcraft España, en español o en inglés.",
+};
 
 /** URL equivalentes en cada idioma (solo las que existen). */
 export async function alternates(key: string): Promise<Partial<Record<Locale, string>>> {

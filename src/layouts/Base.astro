@@ -17,8 +17,12 @@ const t = dict(locale);
 const other: Locale = locale === "es" ? "en" : "es";
 const alt = page ? await alternates(page.key) : {};
 const isHome = page?.key === "home";
-const title = !page ? `${t.notFound} | ${SITE.name}` : isHome ? `${page.title} | ${SITE.name}` : `${page.title} | ${SITE.name}`;
-const description = page?.description.slice(0, 165);
+// Título: con la marca si cabe en ~60 caracteres (lo que Google muestra); si no, solo el título de la página.
+const withBrand = page ? `${page.title} | ${SITE.name}` : "";
+const title = !page ? `${t.notFound} | ${SITE.name}` : withBrand.length <= 62 ? withBrand : page.title;
+// Descripción: recorta en palabra entera, nunca a mitad.
+const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "").replace(/[,;:\s]+$/, "") + "…");
+const description = page ? clip(page.description, 160) : undefined;
 const ogImage = (page && (imageFor(page.key) ?? imageFor(`guide:${page.key.slice(6)}`))) || IMG.campamento;
 const es = locale === "es";
 const clusters = await tree(locale);
@@ -48,7 +52,7 @@ const searchHref = path(locale, "search");
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#f7f4ea" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)" />
-    {(!page || page.key === "search") && <meta name="robots" content="noindex" />}
+    {(!page || page.key === "search") ? <meta name="robots" content="noindex" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />}
     {page && (
       <>
         <meta property="og:site_name" content={SITE.name} />
@@ -60,6 +64,9 @@ const searchHref = path(locale, "search");
         <meta property="og:image" content={absolute(ogImage.src)} />
         <meta property="og:image:alt" content={ogImage.alt} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={page.title} />
+        <meta name="twitter:description" content={description} />
+        <meta name="twitter:image" content={absolute(ogImage.src)} />
       </>
     )}
     {jsonld.map((data) => <script type="application/ld+json" is:inline set:html={JSON.stringify(data).replace(/</g, "\\u003c")} />)}
