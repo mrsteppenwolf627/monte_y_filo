@@ -1,10 +1,11 @@
-import { guideHref, dirHref } from "./urls";
+import { guideHref, dirHref, fichaHref } from "./urls";
 import { LOCALES, path, type Locale } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "./content";
 import { CLUSTERS, CLUSTER_IDS, type Cluster, type Sub } from "../../content/clusters";
 import { TOOLS, TOOL_IDS } from "../../content/tools";
 import { DIRECTORIES } from "../../content/products";
+import { FICHAS } from "../../content/fichas";
 import { EBOOKS } from "../../content/ebooks";
 import { INFO, type InfoId } from "../../content/pages";
 import { SITE } from "../config/site";
@@ -45,6 +46,7 @@ export async function allPages(): Promise<PageRef[]> {
       ...(await tree(locale)).flatMap((c) => [ref(`hub:${c.id}`, c.path, c.text.title, c.text.intro), ...c.subs.map((s) => ref(`sub:${c.id}/${s.id}`, s.path, s.text.title, `${s.text.intro} ${locale === "es" ? "Guías prácticas con criterios claros y sin reseñas inventadas." : "Practical guides with clear criteria and no made-up reviews."}`))]),
       ...TOOL_IDS.map((id) => ref(`tool:${id}`, path(locale, "tools", TOOLS[id][locale].slug), TOOLS[id][locale].title, TOOLS[id][locale].description)),
       ...(locale === "es" ? DIRECTORIES.map((d) => ref(`dir:${d.id}`, dirHref(d), d.title, d.description)) : []),
+      ...(locale === "es" ? FICHAS.map((f) => ref(`ficha:${f.slug}`, fichaHref(f), f.title, f.description, f.updated)) : []),
       ...(locale === "es" ? EBOOKS.map((b) => ref(`ebook:${b.id}`, path(locale, "ebooks", b.id), b.title, b.description)) : []),
       ...(Object.keys(INFO) as InfoId[]).map((id) => ref(`info:${id}`, path(locale, id), INFO[id][locale].title, INFO[id][locale].body[0])),
     ];

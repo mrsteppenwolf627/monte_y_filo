@@ -1,5 +1,6 @@
 ---
-import { guideHref, dirHref } from "../lib/urls";
+import { guideHref, dirHref, fichaHref } from "../lib/urls";
+import { fichasOf } from "../../content/fichas";
 import Cover from "../components/Cover.astro";
 import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
@@ -39,6 +40,7 @@ const list = { "@context": "https://schema.org", "@type": "ItemList", name: d.ti
     </aside>
     <div class="content"><ProductList items={d.items} group="equipo" /></div>
   </div>
+  {fichasOf(d.cluster, d.sub).length > 0 && <Strip heading="Fichas de modelos" items={fichasOf(d.cluster, d.sub).map((f) => ({ href: fichaHref(f), label: f.brand, title: f.name, text: f.cmp.key.join(": ") }))} />}
   {guides.length > 0 && <Strip heading="Guías relacionadas" items={guides.map((g) => ({ href: guideHref(g), label: sub.text.name, title: g.title }))} />}
 </Base>
 

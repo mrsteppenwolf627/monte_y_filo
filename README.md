@@ -39,7 +39,8 @@ npm run validate
 | Tarjetas, portadas y bandas | `src/components/` |
 | Guías | `content/guides/es` y `content/guides/en` (un `.mdx` por guía; el nombre del archivo es la URL) |
 | Temas | `content/clusters.ts` |
-| Fichas de material | `content/products.ts` |
+| Fichas de material (directorios) | `content/products.ts` |
+| Fichas de modelo (SEO programático) | `content/fichas/` (ver `docs/FICHAS-MODELO.md`) |
 | PDF descargables | `content/downloads.ts` y después `npm run printables` |
 | Sobre, legales, privacidad | `content/pages.ts` |
 | Afiliación | `src/config/monetization.ts` o `PUBLIC_AMAZON_TAG` |
