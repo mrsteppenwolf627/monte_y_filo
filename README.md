@@ -48,6 +48,10 @@ El nombre de la web también está en `scripts/printables.mjs` (pie de los PDF).
 
 Para que una guía tenga versión en inglés, crea el `.mdx` en `en/` con el mismo `key`.
 
+## Inventario SEO
+
+`docs/INVENTARIO-SEO.md` lista todas las URLs con su keyword principal, intención, definición SEO y puntos a mejorar. La versión filtrable está en `docs/inventario-seo.xlsx` (y `docs/inventario-seo.csv`). Se genera a partir del build; al crear guías o subtemas nuevos, actualízalo en el mismo commit.
+
 ## Datos en local
 
 Los clics, descargas y correos se guardan en `.data/` (no se versiona). Con `SUPABASE_URL` y
