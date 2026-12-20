@@ -9,10 +9,12 @@ const base = FIGS[Astro.props.id];
 const fig = base && en && FIGS_EN[Astro.props.id] ? { ...base, ...FIGS_EN[Astro.props.id] } : base;
 const src = `/img/guias/${Astro.props.id}.webp`;
 const ok = !!fig && existsSync(`public${src}`);
+const small = `/img/guias/${Astro.props.id}-640.webp`;
+const srcset = existsSync(`public${small}`) ? `${small} 640w, ${src} 1344w` : undefined;
 ---
 {ok && (
   <figure class="fig">
-    <img src={src} alt={fig.alt} width={fig.width} height={fig.height} loading="lazy" decoding="async" />
+    <img src={src} srcset={srcset} sizes={srcset ? "(max-width: 760px) 100vw, 720px" : undefined} alt={fig.alt} width={fig.width} height={fig.height} loading="lazy" decoding="async" />
     <figcaption>{fig.caption} <span class="muted">{en ? "AI-generated illustration." : "Ilustración generada con IA."}</span></figcaption>
   </figure>
 )}

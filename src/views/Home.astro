@@ -30,7 +30,7 @@ const intents = [
 ];
 ---
 
-<Base page={page} locale={locale} jsonld={[{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: absolute(page.path), inLanguage: locale }]}>
+<Base page={page} locale={locale} jsonld={[{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: absolute(page.path), inLanguage: locale }, { "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, email: SITE.contactEmail, description: SITE.tagline[locale] }]}>
   <section class="grid intro">
     <h1 class="display">{t.home.title}</h1>
     <p>{t.home.intro}</p>
