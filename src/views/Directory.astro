@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import { guideHref, dirHref, fichaHref } from "../lib/urls";
 import { fichasOf } from "../../content/fichas";
 import Cover from "../components/Cover.astro";
@@ -24,7 +26,7 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: cluster.text.na
 const list = { "@context": "https://schema.org", "@type": "ItemList", name: d.title, itemListElement: d.items.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${absolute(page.path)}#${p.id}` })) };
 ---
 
-<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list]}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list, ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{d.title}</h1>
@@ -40,6 +42,7 @@ const list = { "@context": "https://schema.org", "@type": "ItemList", name: d.ti
     </aside>
     <div class="content"><ProductList items={d.items} group="equipo" /></div>
   </div>
+  <Editorial page={page} />
   {fichasOf(d.cluster, d.sub).length > 0 && <Strip heading="Fichas de modelos" items={fichasOf(d.cluster, d.sub).map((f) => ({ href: fichaHref(f), label: f.brand, title: f.name, text: f.cmp.key.join(": ") }))} />}
   {guides.length > 0 && <Strip heading="Guías relacionadas" items={guides.map((g) => ({ href: guideHref(g), label: sub.text.name, title: g.title }))} />}
 </Base>

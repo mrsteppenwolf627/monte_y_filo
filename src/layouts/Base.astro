@@ -19,7 +19,7 @@ const alt = page ? await alternates(page.key) : {};
 const isHome = page?.key === "home";
 // Título: con la marca si cabe en ~60 caracteres (lo que Google muestra); si no, solo el título de la página.
 const withBrand = page ? `${page.title} | ${SITE.name}` : "";
-const title = !page ? `${t.notFound} | ${SITE.name}` : withBrand.length <= 62 ? withBrand : page.title;
+const title = !page ? `${t.notFound} | ${SITE.name}` : withBrand.length <= 60 ? withBrand : page.title;
 // Descripción: recorta en palabra entera, nunca a mitad.
 const clip = (s: string, n: number) => (s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "").replace(/[,;:\s]+$/, "") + "…");
 const description = page ? clip(page.description, 160) : undefined;

@@ -1,0 +1,39 @@
+---
+// Capa editorial de una página (content/editorial). Si la página no tiene, no pinta nada.
+import { editorialFor } from "../../content/editorial";
+import type { PageRef } from "../lib/pages";
+interface Props { page: PageRef }
+const { page } = Astro.props;
+const ed = editorialFor(page.locale, page.key);
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const inline = (s: string) => esc(s).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>').replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+const faqTitle = page.locale === "es" ? "Preguntas frecuentes" : "Frequently asked questions";
+---
+
+{ed && (
+  <section class="grid ed">
+    <div class="content prose">
+      {ed.sections.map((s) => (
+        <>
+          <h2>{s.h}</h2>
+          {s.p?.map((t) => <p set:html={inline(t)} />)}
+          {s.ul && <ul>{s.ul.map((t) => <li set:html={inline(t)} />)}</ul>}
+          {s.ol && <ol>{s.ol.map((t) => <li set:html={inline(t)} />)}</ol>}
+        </>
+      ))}
+      {ed.faq && ed.faq.length > 0 && (
+        <>
+          <h2>{faqTitle}</h2>
+          {ed.faq.map((f) => (<><h3>{f.q}</h3><p set:html={inline(f.a)} /></>))}
+        </>
+      )}
+    </div>
+  </section>
+)}
+
+<style>
+  .ed { padding-top: 96px; align-items: start; }
+  .content { grid-column: 2 / 5; min-width: 0; }
+  .content :global(h2:first-child) { margin-top: 0; }
+  @media (max-width: 860px) { .ed { padding-top: 56px; } .content { grid-column: 1 / -1; } }
+</style>

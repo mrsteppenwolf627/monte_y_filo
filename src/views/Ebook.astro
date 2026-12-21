@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import { guideHref, dirHref } from "../lib/urls";
 import { imageFor } from "../../content/images";
 import Base from "../layouts/Base.astro";
@@ -22,7 +24,7 @@ const buyEnabled = import.meta.env.PUBLIC_PURCHASES_ENABLED === "true";
 const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path: path(locale, "ebooks") }, { name: b.title, path: page.path }];
 ---
 
-<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{b.title}</h1>
@@ -49,6 +51,7 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path:
       )}
     </div>
   </div>
+  <Editorial page={page} />
 </Base>
 
 <script>

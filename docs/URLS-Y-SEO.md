@@ -28,8 +28,8 @@ La primera versión usaba `/guias/<slug>` y `/equipo/<slug>`: una estructura pla
 
 ## Metadatos por página (`src/layouts/Base.astro`)
 
-- `<title>`: `título | marca` si cabe en 62 caracteres; si no, solo el título.
-- `<meta name="description">`: 120–160 caracteres. Las descripciones cortas se sustituyen en `DESC` (`src/lib/pages.ts`).
+- `<title>`: `título | marca` si cabe en 60 caracteres; si no, solo el título (que debe medir como máximo 60).
+- `<meta name="description">`: 120–160 caracteres. Las descripciones propias viven en `content/seo-meta.ts` (clave `idioma:page.key`) y se aplican por encima del texto por defecto y de `DESC` en `src/lib/pages.ts`. Un test (`tests/seo-editorial.test.ts`) comprueba el rango.
 - `canonical` absoluto, y `hreflang` para cada idioma existente de la misma `key` (con `x-default`).
 - `robots`: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`. Las páginas 404 y de búsqueda llevan `noindex`.
 - Un único `<h1>` por página.
@@ -60,9 +60,22 @@ Prácticas aplicadas:
 - Fuentes autoalojadas con `fallbacks` del sistema.
 - GA4 solo tras consentimiento.
 
+## Contenido propio por tipo de página y diferenciación de keywords
+
+Cada tipo de página compite por una intención distinta, y eso debe verse en la keyword, el título, el H1, la meta y el texto:
+
+| Tipo | Intención | Ejemplo de keyword (cocina) |
+|---|---|---|
+| Subhub | Navegacional / categoría: mapa de la categoría | `tipos de cuchillos de cocina` |
+| Guía | Informacional: responde una pregunta | `qué cuchillos de cocina necesito` |
+| Directorio | Comercial: comparar modelos | `comprar cuchillos de cocina` |
+| Ficha de modelo | Comercial: un modelo concreto | nombre del modelo |
+
+El texto propio de hubs, subhubs, directorios, herramientas, ebooks e índices está en `content/editorial/` y lo pinta `src/components/Editorial.astro` (con JSON-LD `FAQPage` desde `faqLd`). Umbrales: ≥ 600 palabras en hubs, subhubs, directorios, portada e índices; ≥ 500 en herramientas y ebooks; ≥ 5.000 en guías. Las keywords asignadas están en `scripts/inventario-seo.manual.json`; si dos URLs comparten keyword, el inventario lo marca como canibalización.
+
 ## Control de calidad automático
 
-`scripts/check-site.mjs` revisa el HTML construido: título único, descripción, canonical correcto, hreflang sin roturas, un solo `h1`, enlaces internos sin romper, páginas huérfanas y coherencia con el sitemap. Detalles en [SCRIPTS-Y-CALIDAD.md](SCRIPTS-Y-CALIDAD.md).
+`scripts/check-site.mjs` revisa el HTML construido: título único, descripción, canonical correcto, hreflang sin roturas, un solo `h1`, enlaces internos sin romper, páginas huérfanas y coherencia con el sitemap. Detalles en [SCRIPTS-Y-CALIDAD.md](SCRIPTS-Y-CALIDAD.md). Además, `npm run inventario:check` (tras el build) regenera el [inventario SEO](INVENTARIO-SEO.md) y falla si queda alguna página fina, meta fuera de rango, título largo o keyword repetida.
 
 ## Indexación y Search Console
 

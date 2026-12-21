@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import Base from "../layouts/Base.astro";
 import { dict } from "../i18n/dict";
 import type { PageRef } from "../lib/pages";
@@ -13,7 +15,7 @@ import { crumbsLd, topCrumbs } from "../lib/pages";
 const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{t.title}</h1>
@@ -29,6 +31,7 @@ const crumbs = topCrumbs(page);
       <div class="get"><a class="button" href={`/descargas/${d.id}.pdf`} download data-track="download" data-group="descargas">{t.get}</a></div>
     </article>
   ))}
+  <Editorial page={page} />
 </Base>
 
 <style>

@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import Base from "../layouts/Base.astro";
 import type { PageRef } from "../lib/pages";
 import { INFO, type InfoId } from "../../content/pages";
@@ -11,12 +13,13 @@ import { crumbsLd, topCrumbs } from "../lib/pages";
 const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={page.locale} promo={false} jsonld={[crumbsLd(crumbs)]}>
+<Base page={page} locale={page.locale} promo={false} jsonld={[crumbsLd(crumbs), ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <div class="grid body">
     <h1 class="display">{info.title}</h1>
     <div class="content prose">{info.body.map((p) => <p>{p}</p>)}</div>
   </div>
+  <Editorial page={page} />
 </Base>
 
 <style>

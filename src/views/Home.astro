@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import { existsSync } from "node:fs";
 import { guideHref, dirHref } from "../lib/urls";
 import { imageFor, IMG } from "../../content/images";
@@ -159,6 +161,7 @@ const dirCount = DIRECTORIES.reduce((n, d) => n + d.items.length, 0);
     </ul>
     {!es && <p class="meta note">The sheets are currently available in Spanish only.</p>}
   </section>
+  <Editorial page={page} />
 </Base>
 
 <style>

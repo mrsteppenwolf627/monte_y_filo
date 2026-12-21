@@ -10,9 +10,9 @@ export const CLUSTERS = {
     en: t("knives", "Knives", "Knives: guides to choosing, sharpening and care", "Field knives, sharpening and how to choose."),
     subs: {
       "bushcraft-y-monte": { es: t("bushcraft-y-monte", "Bushcraft y monte", "Cuchillos de bushcraft y de monte", "Hoja fija para tallar, preparar yesca y trabajar en el campamento."), en: t("bushcraft", "Bushcraft knives", "Bushcraft knives", "Fixed blades for camp work.") },
-      supervivencia: { es: t("supervivencia", "Supervivencia", "Cuchillos de supervivencia", "Qué pedir a un cuchillo del que vas a depender.") },
+      supervivencia: { es: t("supervivencia", "Supervivencia", "Cuchillos de supervivencia: criterios y normativa", "Qué pedir a un cuchillo del que vas a depender.") },
       navajas: { es: t("navajas", "Navajas", "Navajas y multiusos para el campo", "Navajas plegables y multiherramientas para senderismo y comida.") },
-      cocina: { es: t("cocina", "Cocina", "Cuchillos de cocina: japonés, jamonero y juegos", "Los cuchillos de casa: cuál hace falta de verdad y cómo mantenerlo.") },
+      cocina: { es: t("cocina", "Cocina", "Cuchillos de cocina: familias, usos y cuidados", "Los cuchillos de casa: cuál hace falta de verdad y cómo mantenerlo.") },
       "aceros-y-afilado": { es: t("aceros-y-afilado", "Aceros y afilado", "Aceros y afilado de cuchillos", "Piedras, ángulos y qué acero te conviene."), en: t("sharpening", "Sharpening", "Steel and sharpening", "Stones, angles and edge care.") },
       normativa: { es: t("normativa", "Normativa", "Cuchillos y navajas: normativa en España", "Qué se puede tener y llevar, con la norma citada.") },
     },
@@ -22,15 +22,15 @@ export const CLUSTERS = {
     subs: {
       mochilas: { es: t("mochilas", "Mochilas", "Mochilas de montaña y bushcraft", "Capacidad, ajuste y cómo cargarla.") },
       "hachas-y-sierras": { es: t("hachas-y-sierras", "Hachas y sierras", "Hachas y sierras para bushcraft", "Cuándo llevar hacha, cuándo basta una sierra plegable.") },
-      fuego: { es: t("material-de-fuego", "Material de fuego", "Material para encender fuego", "Ferrocerio, mecheros y yesca.") },
-      agua: { es: t("agua", "Agua", "Agua en la montaña: transporte y tratamiento", "Cuánta llevar y cómo tratarla.") },
+      fuego: { es: t("material-de-fuego", "Material de fuego", "Material de fuego: ferrocerio, cerillas y yesca", "Ferrocerio, mecheros y yesca.") },
+      agua: { es: t("agua", "Agua", "Agua en la montaña: fuentes, filtros y tratamiento", "Cuánta llevar y cómo tratarla.") },
     },
   },
   "equipamiento-acampada": {
     es: t("equipamiento-acampada", "Equipo de acampada", "Equipamiento de acampada: tiendas, sacos, cocina y refugio", "Lo necesario para dormir y comer fuera, explicado sin humo."),
     subs: {
-      tiendas: { es: t("tiendas-de-campana", "Tiendas de campaña", "Tiendas de campaña: cómo elegir", "Plazas, peso, columnas de agua y montaje.") },
-      sacos: { es: t("sacos-de-dormir", "Sacos de dormir", "Sacos de dormir: temperaturas y relleno", "Cómo leer las temperaturas de un saco.") },
+      tiendas: { es: t("tiendas-de-campana", "Tiendas de campaña", "Tiendas de campaña: tipos y qué mirar", "Plazas, peso, columnas de agua y montaje.") },
+      sacos: { es: t("sacos-de-dormir", "Sacos de dormir", "Sacos de dormir: tipos y relleno", "Cómo leer las temperaturas de un saco.") },
       hornillos: { es: t("hornillos", "Hornillos", "Hornillos y cocina de acampada", "Gas, alcohol o leña, y qué permite cada zona.") },
       "hamacas-y-vivac": { es: t("hamacas-y-vivac", "Hamacas y vivac", "Hamacas, tarps y vivac", "Refugios ligeros para dormir fuera.") },
     },

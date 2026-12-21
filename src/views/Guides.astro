@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import Base from "../layouts/Base.astro";
 import PostRow from "../components/PostRow.astro";
 import { path } from "../i18n/routes";
@@ -17,7 +19,7 @@ import { crumbsLd, topCrumbs } from "../lib/pages";
 const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{t.nav.guides}</h1>
@@ -26,4 +28,5 @@ const crumbs = topCrumbs(page);
     </p>
   </section>
   {clusters.flatMap((c) => guides.filter((g) => g.cluster === c.id)).map((g) => <PostRow guide={g} />)}
+  <Editorial page={page} />
 </Base>

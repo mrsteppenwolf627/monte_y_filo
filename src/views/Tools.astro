@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import Base from "../layouts/Base.astro";
 import { imageFor } from "../../content/images";
 import Cards from "../components/Cards.astro";
@@ -17,11 +19,12 @@ import { crumbsLd, topCrumbs } from "../lib/pages";
 const crumbs = topCrumbs(page);
 ---
 
-<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs)]}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{t.title}</h1>
     <p>{t.intro}</p>
   </section>
   <Cards items={TOOL_IDS.map((id, i) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), title: TOOLS[id][locale].title, text: TOOLS[id][locale].description, folio: t.title, coverTitle: clusterName(TOOLS[id].cluster, locale), shade: i, cover: imageFor(`tool:${id}`) }))} />
+  <Editorial page={page} />
 </Base>

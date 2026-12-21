@@ -47,7 +47,7 @@ Regla: **la URL replica las migas de pan.**
 
 ## 4. SEO técnico (checklist de salida)
 
-- `<title>` único (≤ 62 caracteres con marca; sin marca si no cabe) y `meta description` de 120–160 caracteres, sin duplicados.
+- `<title>` único (≤ 60 caracteres con marca; sin marca si no cabe, y nunca más de 60) y `meta description` de 120–160 caracteres, sin duplicados.
 - `canonical` absoluto; `hreflang` recíproco con `x-default`.
 - Un solo `h1` por página.
 - JSON-LD: `Organization` y `WebSite` en portada, `BreadcrumbList` en todo, `Article` en guías, `FAQPage` donde proceda, `CollectionPage/ItemList` en hubs.
@@ -116,8 +116,11 @@ README potente en la raíz y `/docs` con arquitectura, URLs y SEO, servicios, sc
 | URLs planas `/guias/x`, `/equipo/x` | Migración a pirámide `tema/subtema/guía` con 45 redirecciones 301 | Jerarquía en la URL desde el primer commit |
 | Enlaces internos escritos a mano en MDX | Helpers `guideHref`/`dirHref` y enlaces actualizados | Prohibido escribir rutas a mano |
 | Guías de 800–1.000 palabras | Ampliación a ≥ 5.000 palabras con contenido verificado | Mínimo de longitud desde el inicio, con script |
-| Títulos largos y metas > 160 | Título sin marca si > 62; `DESC` para metas propias | Límites de longitud en la puerta de calidad |
-| Páginas hub y directorio finas (150–420 palabras) | Detectado en la auditoría; pendiente de ampliar | Dar contenido propio a hubs desde el principio |
+| Títulos largos y metas > 160 | Título sin marca si > 60; `DESC` y `content/seo-meta.ts` para metas propias | Límites de longitud en la puerta de calidad |
+| Páginas hub, subhub, directorio, herramienta e índices finas (150–420 palabras) | Capa editorial propia (`content/editorial`) con ≥ 600 palabras por página, FAQ y JSON-LD; umbrales vigilados por el inventario | Dar contenido propio a hubs y directorios desde el principio; una página de listado no es contenido |
+| Misma keyword en subhub, guía y directorio (13 URLs) | Una keyword e intención distintas por tipo (categoría, pregunta, compra), con título, H1 y meta diferenciados | Asignar keyword e intención por URL antes de escribir y detectar duplicados con script |
+| 45 metas fuera de 120–160 y títulos > 60 | `content/seo-meta.ts` y marca solo si el título completo cabe en 60 | Probar rango de metas y títulos con un test desde el primer día |
+| Inventario SEO hecho a mano y desfasado | `scripts/inventario-seo.py` lo regenera desde el build, con fichas incluidas | Inventario generado, nunca editado a mano |
 | Guías inglesas sin equivalente y hreflang parcial | `key` común y hreflang generado | No publicar hreflang a medias |
 | Imágenes pesadas en móvil | Variantes de 640 px con `srcset` | Generar variantes responsive en el pipeline |
 | Cuota de indexación manual limitada | Registro y orden de prioridad | Planificar la indexación desde el día 1 |
