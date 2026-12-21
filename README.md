@@ -7,6 +7,7 @@ Este README resume **cómo está hecha** la web. No describe su contenido editor
 | Documento | Contenido |
 |---|---|
 | [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md) | Stack, estructura de carpetas, registro de páginas, colecciones de contenido, vistas, API |
+| [docs/SISTEMA-VISUAL.md](docs/SISTEMA-VISUAL.md) | Sistema visual: paleta, tipografía, espaciado, composición de la portada y reglas de interacción |
 | [docs/URLS-Y-SEO.md](docs/URLS-Y-SEO.md) | Arquitectura de URLs jerárquica, redirecciones 301, sitemap, hreflang, JSON-LD, robots, llms.txt, GEO |
 | [docs/SERVICIOS-E-INFRAESTRUCTURA.md](docs/SERVICIOS-E-INFRAESTRUCTURA.md) | Vercel, DNS, GSC, GA4, IndexNow, Stripe, Supabase, Gemini, Amazon Afiliados, KDP |
 | [docs/SCRIPTS-Y-CALIDAD.md](docs/SCRIPTS-Y-CALIDAD.md) | Scripts de `/scripts`, tests, puerta de calidad `check:site`, build |

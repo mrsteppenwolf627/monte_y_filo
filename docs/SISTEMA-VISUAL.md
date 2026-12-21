@@ -1,0 +1,38 @@
+# Sistema visual («cuaderno de campo»)
+
+Todo el diseño se controla desde las variables de `src/styles/global.css` (bloque `:root`). Nada de degradados, sombras difusas ni radios grandes: bordes de 1 px, cambios de tono secos de 150 ms (`--t`) y radio de 2 px (`--radius`).
+
+## Color
+
+| Variable | Valor | Uso |
+|---|---|---|
+| `--paper` | `#f7f5f0` | Fondo de página |
+| `--surface` / `--band` / `--card` | `#eae5d9` | Cajas técnicas, fichas, paneles |
+| `--selected` | `#e1dbcc` | Fila o caja en hover |
+| `--guide` | `#d5cec0` | Filete fino de cajas |
+| `--ink` / `--muted` | `#1c1e1b` / `#4a4f48` | Texto principal / metadatos |
+| `--pine` (= `--accent`) | `#23382c` | Primario: enlaces, franja de herramientas |
+| `--signal` | `#c85a32` | Acento: solo CTAs clave y avisos o normativa |
+| `--signal-ink` | `#a3401d` | El acento para texto pequeño (cumple contraste AA) |
+
+El modo oscuro redefine las mismas variables bajo `prefers-color-scheme: dark`.
+
+## Tipografía
+
+- Titulares (`--display`): Fraunces. Lectura (`--text`, `--sans`): Source Sans 3. Datos (`--mono`): JetBrains Mono.
+- Etiquetas, metadatos, navegación y cifras técnicas: clases `.meta`, `.category`, `.tick` (mono, `--meta` 0,72 rem, mayúsculas, tracking `--meta-track`).
+- Fuentes cargadas con la API de fuentes de Astro (proveedor `fontsource`) en `astro.config.mjs`.
+
+## Espaciado y forma
+
+Escala de 4 px: `--s1` 4, `--s2` 8, `--s3` 12, `--s4` 16, `--s5` 24, `--s6` 32, `--s7` 48, `--s8` 72, `--s9` 112.
+
+## Portada (`src/views/Home.astro`)
+
+Seis bloques con ritmos distintos: 1) portada asimétrica de dos columnas con rutas rápidas y foto 4:5 con pie técnico; 2) lectura principal (guía protagonista + 3 apiladas); 3) índice numerado de temas con filetes (sin tarjetas); 4) panel de herramientas a sangre en verde pino; 5) fichas imprimibles de borde discontinuo; 6) sello editorial («Cómo trabajamos», «Afiliación») en `Promo.astro`, antes del pie.
+
+Cabecera (`Base.astro`): «Temas» (desplegable con los cuatro temas, directorios y todas las guías), Herramientas, Ebooks, Buscar e idioma. Sin enlaces duplicados.
+
+## Imágenes
+
+Proporciones fijas con `aspect-ratio` (4:5 portada, 3:2 protagonista, 4:3 miniaturas) y `object-fit: cover`. Tratamiento único: `contrast(1.03) saturate(0.97)`; sin filtros artificiales.

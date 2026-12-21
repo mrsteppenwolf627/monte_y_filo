@@ -16,7 +16,7 @@ src/content.config.ts (Zod)        ─┘                                       
 - `adapter`: `@astrojs/vercel` si existe la variable `VERCEL`; en caso contrario `@astrojs/node` (modo `standalone`) para desarrollo local.
 - En Vercel, `PUBLIC_SITE_URL` y `PUBLIC_GA_ID` toman valores públicos por defecto si no se definen.
 - Integraciones: React (herramientas) y MDX (guías). `prefetch.prefetchAll: true`.
-- Fuentes: API de fuentes de Astro con el proveedor `fontsource` (Inter Tight y Source Sans 3), con `fallbacks` del sistema.
+- Fuentes: API de fuentes de Astro con el proveedor `fontsource` (Fraunces, JetBrains Mono y Source Sans 3), con `fallbacks` del sistema.
 - Alias: `@` → `src`, `@content` → `content`.
 
 ## Un registro único de páginas

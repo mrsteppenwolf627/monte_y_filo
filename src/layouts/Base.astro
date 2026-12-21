@@ -26,12 +26,11 @@ const description = page ? clip(page.description, 160) : undefined;
 const ogImage = (page && (imageFor(page.key) ?? imageFor(`guide:${page.key.slice(6)}`))) || IMG.campamento;
 const es = locale === "es";
 const clusters = await tree(locale);
-const startSub = clusters.find((c) => c.id === "consejos-bushcraft")?.subs.find((s) => s.id === "iniciacion");
 const isCurrent = (href: string) => page?.path === href || !!page?.path.startsWith(href + "/");
+// Cabecera: una sola vez cada destino. «Temas» agrupa guías, temas y directorios; fuera quedan Herramientas y Ebooks.
 const links = [
-  { href: startSub?.path ?? path(locale, "guides"), label: es ? "Empezar aquí" : "Start here", accent: true },
-  ...(es ? [{ href: path(locale, "gear"), label: "Equipo" }, { href: path(locale, "ebooks"), label: "Ebooks" }] : []),
   { href: path(locale, "tools"), label: t.nav.tools },
+  ...(es ? [{ href: path(locale, "ebooks"), label: "Ebooks" }] : []),
 ].map((n) => ({ ...n, current: isCurrent(n.href) }));
 const topics = clusters.map((c) => ({ href: c.path, label: c.text.name, current: isCurrent(c.path), subs: c.subs.map((s) => ({ href: s.path, label: s.text.name })) }));
 const searchHref = path(locale, "search");
@@ -43,15 +42,16 @@ const searchHref = path(locale, "search");
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <Font cssVariable="--font-inter-tight" preload={[{ subset: "latin" }]} />
+    <Font cssVariable="--font-fraunces" preload={[{ subset: "latin" }]} />
+    <Font cssVariable="--font-jetbrains-mono" />
     <Font cssVariable="--font-source-sans" preload={[{ subset: "latin", style: "normal" }]} />
     {description && <meta name="description" content={description} />}
     {page && <link rel="canonical" href={absolute(page.path)} />}
     {Object.entries(alt).map(([l, p]) => <link rel="alternate" hreflang={l} href={absolute(p!)} />)}
     {alt.es && <link rel="alternate" hreflang="x-default" href={absolute(alt.es)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#f7f4ea" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131712" media="(prefers-color-scheme: dark)" />
     {(!page || page.key === "search") ? <meta name="robots" content="noindex" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />}
     {page && (
       <>
@@ -77,29 +77,30 @@ const searchHref = path(locale, "search");
       <header class="grid site-header">
         <a href={path(locale)} class="wordmark">{SITE.name}</a>
         <nav class="main" aria-label={es ? "Principal" : "Main"}>
-          <a href={links[0].href} class="accent" aria-current={links[0].current ? "page" : undefined}>{links[0].label}</a>
           <details class="topics-menu">
             <summary>{es ? "Temas" : "Topics"}</summary>
             <div class="panel-menu">
               {topics.map((c) => <a href={c.href} aria-current={c.current ? "page" : undefined}>{c.label}</a>)}
+              {es && <a href={path(locale, "gear")} aria-current={isCurrent(path(locale, "gear")) ? "page" : undefined}>Directorios de material</a>}
               <a href={path(locale, "guides")} class="all">{es ? "Todas las guías" : "All guides"}</a>
             </div>
           </details>
-          {links.slice(1).map(({ href, label, current }) => <a href={href} aria-current={current ? "page" : undefined}>{label}</a>)}
+          {links.map(({ href, label, current }) => <a href={href} aria-current={current ? "page" : undefined}>{label}</a>)}
           <a href={searchHref} class="search-link" aria-label={es ? "Buscar" : "Search"}>{es ? "Buscar" : "Search"}</a>
           <a href={alt[other] ?? path(other)} hreflang={other} class="lang">{other.toUpperCase()}</a>
         </nav>
         <details class="mobile-menu">
           <summary>{es ? "Menú" : "Menu"}</summary>
           <nav aria-label={es ? "Menú móvil" : "Mobile menu"}>
-            <a href={links[0].href} class="accent">{links[0].label}</a>
             {topics.map((c) => (
               <div class="m-topic">
                 <a href={c.href} aria-current={c.current ? "page" : undefined}>{c.label}</a>
                 <p>{c.subs.map((x) => <a href={x.href}>{x.label}</a>)}</p>
               </div>
             ))}
-            {links.slice(1).map(({ href, label }) => <a href={href}>{label}</a>)}
+            {es && <a href={path(locale, "gear")}>Directorios de material</a>}
+            <a href={path(locale, "guides")}>{es ? "Todas las guías" : "All guides"}</a>
+            {links.map(({ href, label }) => <a href={href}>{label}</a>)}
             <a href={path(locale, "downloads")}>{t.nav.downloads}</a>
             <a href={searchHref}>{es ? "Buscar" : "Search"}</a>
             <a href={alt[other] ?? path(other)} hreflang={other} class="lang">{other.toUpperCase()}</a>
@@ -130,37 +131,41 @@ const searchHref = path(locale, "search");
 </html>
 
 <style>
-  .skip { position: absolute; top: 12px; left: 12px; z-index: 10; padding: 8px 14px; border-radius: 6px; background: var(--ink); color: var(--paper); text-decoration: none; transform: translateY(-200%); }
+  .skip { position: absolute; top: 12px; left: 12px; z-index: 10; padding: 8px 14px; border-radius: var(--radius); background: var(--ink); color: var(--paper); text-decoration: none; transform: translateY(-200%); }
   .skip:focus-visible { transform: none; }
   main:focus { outline: none; }
-  .site-header { align-items: center; padding: 28px 0; border-bottom: 1px solid var(--grid); }
-  .wordmark { grid-column: 1 / 2; align-self: start; font-size: 1.35rem; font-weight: 700; font-variant-caps: all-small-caps; letter-spacing: 0.08em; text-decoration: none; white-space: nowrap; }
-  .site-header nav.main { grid-column: 2 / 5; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; justify-content: flex-end; }
-  nav a { text-decoration: none; color: var(--muted); }
+  .site-header > *, .site-footer > * { padding-left: 0; padding-right: 0; }
+  .site-header { align-items: center; padding: 36px 0; border-bottom: 1px solid var(--ink); }
+  .wordmark { grid-column: 1 / 3; font-family: var(--display); font-size: 1.45rem; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
+  .site-header nav.main { grid-column: 3 / 5; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; justify-content: flex-end; }
+  nav a, summary { font-family: var(--mono); font-size: 0.78rem; font-weight: 500; letter-spacing: var(--meta-track); text-transform: uppercase; }
+  nav a { text-decoration: none; color: var(--muted); transition: color var(--t); }
   nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
-  nav a.accent { color: var(--ink); font-weight: 700; }
-  .lang { font-weight: 700; }
+  nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.5em; text-decoration-thickness: 1px; }
+  .lang { color: var(--ink); font-weight: 700; }
   .topics-menu { position: relative; }
-  summary { cursor: pointer; color: var(--muted); list-style: none; }
+  summary { cursor: pointer; color: var(--muted); list-style: none; transition: color var(--t); }
   summary::-webkit-details-marker { display: none; }
-  summary::after { content: " ▾"; font-size: 0.8em; }
+  summary::after { content: " +"; }
+  details[open] > summary::after { content: " −"; }
   summary:hover, details[open] > summary { color: var(--ink); }
-  .panel-menu { position: absolute; z-index: 20; top: 100%; right: 0; margin-top: 10px; min-width: 230px; display: flex; flex-direction: column; gap: 4px; padding: 10px; background: var(--card); border: 1px solid var(--guide); border-radius: 10px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); }
-  .panel-menu a { padding: 8px 10px; border-radius: 6px; }
-  .panel-menu a:hover { background: var(--paper); }
-  .panel-menu .all { border-top: 1px solid var(--guide); border-radius: 0; margin-top: 4px; padding-top: 12px; }
+  .panel-menu { position: absolute; z-index: 20; top: 100%; right: 0; margin-top: 18px; min-width: 260px; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--ink); }
+  .panel-menu a { padding: 12px 16px; border-bottom: 1px solid var(--guide); transition: background-color var(--t), color var(--t); }
+  .panel-menu a:hover { background: var(--selected); }
+  .panel-menu .all { border-bottom: 0; color: var(--ink); font-weight: 700; }
   .mobile-menu { display: none; grid-column: 2 / 5; justify-self: end; }
-  .mobile-menu > summary { padding: 10px 16px; border: 1px solid var(--guide); border-radius: 8px; color: var(--ink); font-weight: 700; }
+  .mobile-menu > summary { padding: 10px 16px; border: 1px solid var(--ink); border-radius: var(--radius); color: var(--ink); font-weight: 700; }
   .mobile-menu nav { display: flex; flex-direction: column; gap: 4px; margin-top: 14px; max-height: 80vh; overflow: auto; }
-  .mobile-menu nav > a, .m-topic > a { padding: 10px 0; font-size: 1.1rem; }
-  .m-topic p { margin: 0 0 6px 14px; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 0.95rem; }
-  .m-topic p a { padding: 4px 0; }
-  .site-footer { padding: 32px 0 48px; color: var(--muted); font-size: 0.95rem; }
+  .mobile-menu nav > a, .m-topic > a { padding: 10px 0; }
+  .m-topic p { margin: 0 0 6px 14px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .m-topic p a { padding: 4px 0; font-size: 0.72rem; }
+  .site-footer { padding: 40px 0 56px; color: var(--muted); font-size: 0.95rem; }
   .site-footer p { grid-column: 1 / 3; margin: 0; }
   .site-footer nav { grid-column: 3 / 5; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: flex-end; }
   @media (max-width: 860px) {
-    .site-header { flex-wrap: wrap; }
+    .site-header { flex-wrap: wrap; padding: 24px 0; }
     .site-header nav.main { display: none; }
+    .wordmark { grid-column: 1 / -1; }
     .mobile-menu { display: block; grid-column: 1 / -1; justify-self: stretch; margin-top: 14px; }
     .site-footer nav { justify-content: flex-start; margin-top: 16px; }
   }

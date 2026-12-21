@@ -22,10 +22,9 @@ const { items } = Astro.props;
 <style>
   .cards { row-gap: 72px; }
   .card { grid-column: span 2; text-decoration: none; display: block; }
-  .card :global(.cover) { transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
-  @media (hover: hover) and (prefers-reduced-motion: no-preference) { .card:hover :global(.cover) { transform: translateY(-4px); } }
+  .card:hover .name { text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   .text { display: grid; gap: 8px; padding-top: 22px; }
-  .name { font-size: clamp(1.4rem, 2.2vw, 1.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em; }
+  .name { font-size: clamp(1.4rem, 2.2vw, 1.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
   .summary { max-width: 32em; color: var(--muted); font-size: 1.05rem; line-height: 1.6; }
   @media (max-width: 860px) { .cards { row-gap: 48px; } }
 </style>
