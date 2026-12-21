@@ -7,13 +7,15 @@ Medido sobre <https://bushcraftespana.com> con PageSpeed Insights (Lighthouse 13
 | Página | Móvil | Escritorio |
 |---|---|---|
 | Portada `/` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | 100 / 100 / 100 / 100 (LCP 0,4 s, CLS 0) |
-| Ficha `/cuchillos/bushcraft-y-monte/morakniv-bushcraft-black` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | pendiente de medir |
-| Herramienta `/herramientas/angulo-de-afilado` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | pendiente de medir |
-| Guía `/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego` | antes **83** (CLS **0,342**); tras el PR #7: **100 / 100 / 100 / 100** (LCP 1,1 s, CLS 0) | pendiente de medir |
+| Ficha `/cuchillos/bushcraft-y-monte/morakniv-garberg` (ya con imagen de cabecera, tras el PR #8) | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | 100 / 100 / 100 / 100 (LCP 0,5 s, CLS 0) |
+| Herramienta `/herramientas/angulo-de-afilado` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | 100 / 100 / 100 / 100 (LCP 0,2 s, CLS 0) |
+| Guía `/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego` | antes **83** (CLS **0,342**); tras el PR #7: **100 / 100 / 100 / 100** (LCP 1,1 s, CLS 0) | 100 / 100 / 100 / 100 (LCP 0,5 s, CLS 0) |
 
 ### Fallo encontrado y corregido
 
 El índice de las guías (`details.toc`) se servía abierto y un script lo cerraba en móvil tras el primer pintado. Ese cierre desplazaba todo el texto (CLS 0,342). Ahora se sirve plegado y solo se abre en escritorio, donde está en una columna lateral y no mueve nada (`src/views/Guide.astro`). Medida de nuevo tras el despliegue del PR #7 (commit 0a053ed): 100 en todo y CLS 0.
+
+Las cuatro plantillas (portada, ficha, herramienta y guía) puntúan 100 en las cuatro categorías en móvil y en escritorio, medido el 21-12-2026 tras el despliegue del PR #8 (commit ea5f4c3, producción READY).
 
 ## Redirecciones
 
