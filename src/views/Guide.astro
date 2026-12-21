@@ -60,7 +60,7 @@ const toc = headings.filter((h) => h.depth === 2);
       <aside class="side">
         {toc.length > 1 && (
           <nav aria-label={t.guide.toc}>
-            <details class="toc" open>
+            <details class="toc">
               <summary class="tick tick-inset">{t.guide.toc}</summary>
               <ul class="plain">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
             </details>
@@ -110,8 +110,9 @@ const toc = headings.filter((h) => h.depth === 2);
 </Base>
 
 <script>
-  // En móvil el índice empieza plegado para no empujar el texto fuera de la pantalla.
-  if (window.matchMedia("(max-width: 860px)").matches) document.querySelectorAll<HTMLDetailsElement>("details.toc").forEach((d) => (d.open = false));
+  // El índice se sirve plegado (en móvil no empuja el texto: abrirlo o cerrarlo tras pintar provocaba un CLS de 0,34).
+  // En escritorio está en una columna lateral y abrirlo no mueve ningún otro elemento.
+  if (window.matchMedia("(min-width: 861px)").matches) document.querySelectorAll<HTMLDetailsElement>("details.toc").forEach((d) => (d.open = true));
 </script>
 
 <style>
