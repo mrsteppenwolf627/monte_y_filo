@@ -16,7 +16,7 @@ src/content.config.ts (Zod)        ─┘                                       
 - `adapter`: `@astrojs/vercel` si existe la variable `VERCEL`; en caso contrario `@astrojs/node` (modo `standalone`) para desarrollo local.
 - En Vercel, `PUBLIC_SITE_URL` y `PUBLIC_GA_ID` toman valores públicos por defecto si no se definen.
 - Integraciones: React (herramientas) y MDX (guías). `prefetch.prefetchAll: true`.
-- Fuentes: API de fuentes de Astro con el proveedor `fontsource` (Inter Tight y Source Sans 3), con `fallbacks` del sistema.
+- Fuentes: API de fuentes de Astro con el proveedor `fontsource` (Fraunces, JetBrains Mono y Source Sans 3), con `fallbacks` del sistema.
 - Alias: `@` → `src`, `@content` → `content`.
 
 ## Un registro único de páginas
@@ -98,6 +98,7 @@ Tablas `daily_metrics` (contadores por día, métrica, grupo y página) y `leads
 
 ## Imágenes
 
+- Estilo y composición de la portada: ver [SISTEMA-VISUAL.md](SISTEMA-VISUAL.md). `Promo.astro` es el sello editorial («Cómo trabajamos», «Afiliación») que cierra todas las páginas.
 - WebP en `public/img` (portadas) y `public/img/guias` (figuras dentro de guías), máximo 1344 px de ancho.
 - Variantes de 640 px (`nombre-640.webp`) generadas por `scripts/responsive.mjs` y servidas con `srcset`.
 - Las medidas reales se guardan en `figures.dims.json` para evitar saltos de maquetación (CLS) con `width`/`height`.

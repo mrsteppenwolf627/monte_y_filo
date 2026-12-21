@@ -1,16 +1,14 @@
 ---
+import { existsSync } from "node:fs";
 import { guideHref, dirHref } from "../lib/urls";
-import Cover from "../components/Cover.astro";
-import { imageFor } from "../../content/images";
+import { imageFor, IMG } from "../../content/images";
 import Base from "../layouts/Base.astro";
-import Cards from "../components/Cards.astro";
-import Strip from "../components/Strip.astro";
 import { SITE } from "../config/site";
 import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
 import { getGuides } from "../lib/content";
+import { clusterName as toolCluster } from "../../content/clusters";
 import { absolute, tree, type PageRef } from "../lib/pages";
-import { CLUSTERS, clusterName } from "../../content/clusters";
 import { TOOLS, TOOL_IDS } from "../../content/tools";
 import { DIRECTORIES } from "../../content/products";
 import { DOWNLOADS } from "../../content/downloads";
@@ -19,51 +17,263 @@ interface Props { page: PageRef }
 const { page } = Astro.props;
 const { locale } = page;
 const t = dict(locale);
-const pillars = (await getGuides(locale)).filter((g) => g.role === "pillar").slice(0, 6);
+const es = locale === "es";
+const guides = await getGuides(locale);
+const allPillars = guides.filter((g) => g.role === "pillar").slice(0, 6);
+const pillars = allPillars.slice(0, 4);
+const morePillars = allPillars.slice(4);
 const clusters = await tree(locale);
 const startSub = clusters.find((c) => c.id === "consejos-bushcraft")?.subs.find((x) => x.id === "iniciacion");
-const es = locale === "es";
-const intents = [
-  { href: startSub?.path ?? path(locale, "guides"), title: es ? "Empiezo desde cero" : "I'm new to bushcraft", text: es ? "Qué es el bushcraft y cómo dar los primeros pasos, en orden y sin gastar de más." : "What bushcraft is and how to take the first steps, in order and without overspending." },
-  { href: es ? path(locale, "gear") : path(locale, "guides"), title: es ? "Quiero elegir equipo" : "I want to choose gear", text: es ? "Cuchillos, mochilas, tiendas, hornillos: directorios y guías para comprar con criterio." : "Knives and kit: guides to buy with confidence." },
-  { href: path(locale, "guides"), title: es ? "Quiero aprender" : "I want to learn", text: es ? "Todas las guías: fuego, refugio, nudos, agua, afilado y seguridad." : "All guides: fire, shelter, knots, water, sharpening and safety." },
-  ...(es ? [{ href: path(locale, "ebooks"), title: "Quiero llevarlo en PDF", text: "Ebooks de afilado y de bushcraft para leer sin conexión." }] : []),
+const clusterName = (id: string) => clusters.find((c) => c.id === id)?.text.name ?? "";
+const [lead, ...rest] = pillars;
+// Foto con versión de 640 px si existe (scripts/responsive.mjs las genera).
+const small = (src: string) => src.replace(/\.webp$/, "-640.webp");
+const srcsetOf = (src: string) => (existsSync(`public${small(src)}`) ? `${small(src)} 640w, ${src} 1344w` : undefined);
+const routes = [
+  { href: startSub?.path ?? path(locale, "guides"), label: es ? "Empiezo desde cero" : "I'm new to bushcraft" },
+  { href: es ? path(locale, "gear") : path(locale, "guides"), label: es ? "Elegir equipo" : "Choose gear" },
+  { href: path(locale, "guides"), label: es ? "Aprender técnicas" : "Learn techniques" },
+  { href: path(locale, "downloads"), label: "PDFs" },
 ];
+const hero = IMG.campamento;
+const num = (n: number) => String(n + 1).padStart(2, "0");
+const dirCount = DIRECTORIES.reduce((n, d) => n + d.items.length, 0);
 ---
 
 <Base page={page} locale={locale} jsonld={[{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: absolute(page.path), inLanguage: locale }, { "@context": "https://schema.org", "@type": "Organization", name: SITE.name, url: SITE.url, email: SITE.contactEmail, description: SITE.tagline[locale] }]}>
-  <section class="grid intro">
-    <h1 class="display">{t.home.title}</h1>
-    <p>{t.home.intro}</p>
+  <!-- 1 · Portada asimétrica -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="meta kicker">{es ? "Cuaderno de campo · Cuchillos, bushcraft y montaña" : "Field notebook · Knives, bushcraft and mountains"}</p>
+      <h1 class="display">{t.home.title}</h1>
+      <p class="sub">{t.home.intro}</p>
+      <nav class="routes" aria-label={es ? "Por dónde empezar" : "Where to start"}>
+        {routes.map((r, i) => <a href={r.href}><span class="meta">{num(i)}</span><span class="r-label">{r.label}</span><span class="arrow" aria-hidden="true">→</span></a>)}
+      </nav>
+    </div>
+    <figure class="hero-fig">
+      <img src={hero.src} srcset={srcsetOf(hero.src)} sizes="(max-width: 860px) 100vw, 520px" alt={hero.alt} width="1344" height="756" loading="eager" fetchpriority="high" />
+      <figcaption class="meta">{es ? "Fig. 01 — Campamento con tarp, pinar al amanecer. Imagen de ambiente generada; no muestra un producto real." : "Fig. 01 — Tarp camp in a pine wood at dawn. Generated mood image; not a real product."}</figcaption>
+    </figure>
   </section>
 
-  <nav class="grid intents" aria-label={es ? "Por dónde empezar" : "Where to start"}>
-    {intents.map((i) => <a class="intent" href={i.href}><strong>{i.title}</strong><span>{i.text}</span></a>)}
-  </nav>
+  <!-- 2 · Lectura principal -->
+  {lead && (
+    <section class="editorial" aria-labelledby="ed-h">
+      <header class="sec-head"><p class="meta">{es ? "Lectura principal" : "Main reading"}</p><h2 id="ed-h" class="display">{t.home.latest}</h2><a class="more meta" href={path(locale, "guides")}>{es ? "Todas las guías" : "All guides"} →</a></header>
+      <div class="ed-grid">
+        <a class="lead" href={guideHref(lead)}>
+          <img src={lead.cover!.src} srcset={srcsetOf(lead.cover!.src)} sizes="(max-width: 860px) 100vw, 640px" alt={lead.cover!.alt} width="1344" height="756" loading="lazy" decoding="async" />
+          <span class="meta">{clusterName(lead.cluster)} · {t.guide.updated} {lead.updated}</span>
+          <span class="l-title display">{lead.title}</span>
+          <span class="l-text">{lead.description}</span>
+        </a>
+        <ul class="side plain">
+          {rest.map((g) => (
+            <li>
+              <a href={guideHref(g)}>
+                <img src={g.cover!.src} srcset={srcsetOf(g.cover!.src)} sizes="160px" alt={g.cover!.alt} width="1344" height="756" loading="lazy" decoding="async" />
+                <span class="s-body">
+                  <span class="meta">{clusterName(g.cluster)}</span>
+                  <span class="s-title display">{g.title}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      {morePillars.length > 0 && (
+        <ul class="more-reading plain">
+          {morePillars.map((g) => <li><a href={guideHref(g)}><span class="meta">{clusterName(g.cluster)}</span><span class="display">{g.title}</span></a></li>)}
+        </ul>
+      )}
+    </section>
+  )}
 
-  <div class="grid"><div class="banner"><Cover title="" folio="" cover={imageFor("home")} size="large" /></div></div>
-  <nav class="grid topics" aria-label={t.home.topics}>
-    {clusters.map((c) => <p class="tick"><a class="category" href={c.path}>{c.text.name}</a></p>)}
-  </nav>
-
-  <section aria-label={t.home.latest}>
-    <Cards items={pillars.map((g, i) => ({ href: guideHref(g), title: g.title, text: g.description, folio: t.guide.topic, coverTitle: clusters.find((c) => c.id === g.cluster)!.text.name, shade: i, cover: g.cover }))} />
+  <!-- 3 · Índice de temas -->
+  <section class="index" aria-labelledby="ix-h">
+    <header class="sec-head"><p class="meta">{es ? "Navegar por temas" : "Browse by topic"}</p><h2 id="ix-h" class="display">{t.home.topics}</h2></header>
+    <ol class="plain rows">
+      {clusters.map((c, i) => {
+        const count = guides.filter((g) => g.cluster === c.id).length;
+        return (
+          <li class="row">
+            <span class="meta n">{num(i)} / {c.text.name}</span>
+            <div class="r-main">
+              <h3 class="display"><a href={c.path}>{c.text.name}</a></h3>
+              <p>{c.text.intro}</p>
+            </div>
+            <ul class="plain subs">
+              {c.subs.map((s) => <li><a href={s.path}>{s.text.name}</a></li>)}
+            </ul>
+            <span class="meta count">{count} {es ? (count === 1 ? "guía" : "guías") : count === 1 ? "guide" : "guides"}</span>
+          </li>
+        );
+      })}
+      {es && (
+        <li class="row">
+          <span class="meta n">{num(clusters.length)} / {"Directorios"}</span>
+          <div class="r-main">
+            <h3 class="display"><a href={path(locale, "gear")}>Directorios de material</a></h3>
+            <p>Modelos explicados uno a uno, con datos de fabricante. No los hemos probado.</p>
+          </div>
+          <ul class="plain subs">
+            {DIRECTORIES.slice(0, 5).map((d) => <li><a href={dirHref(d)}>{d.title}</a></li>)}
+          </ul>
+          <span class="meta count">{dirCount} modelos</span>
+        </li>
+      )}
+    </ol>
   </section>
 
-  {clusters.map((c) => <Strip heading={c.text.name} more={{ href: c.path, label: locale === "es" ? "Ver todo" : "See all" }} items={c.subs.slice(0, 4).map((s) => ({ href: s.path, label: s.text.name, title: s.text.title, text: s.text.intro }))} />)}
-  {locale === "es" && <Strip heading="Directorios de material" more={{ href: path(locale, "gear"), label: "Ver todos" }} items={DIRECTORIES.slice(0, 4).map((d) => ({ href: dirHref(d), label: `${d.items.length} modelos`, title: d.title }))} />}
-  <Strip heading={t.home.tools} more={{ href: path(locale, "tools"), label: t.nav.tools }} items={TOOL_IDS.map((id) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), label: clusterName(TOOLS[id].cluster, locale), title: TOOLS[id][locale].title, text: TOOLS[id][locale].description }))} />
-  <Strip heading={t.home.downloads} more={{ href: path(locale, "downloads"), label: t.nav.downloads }} items={DOWNLOADS.slice(0, 4).map((d) => ({ href: path(locale, "downloads"), label: "PDF", title: d.title, text: d.description }))} />
+  <!-- 4 · Panel de herramientas -->
+  <section class="panel-band" aria-labelledby="tl-h">
+    <header class="sec-head dark"><p class="meta">{es ? "Utilidades · en tu navegador, sin registro" : "Utilities · in your browser, no sign-up"}</p><h2 id="tl-h" class="display">{t.home.tools}</h2><a class="more meta" href={path(locale, "tools")}>{t.nav.tools} →</a></header>
+    <ul class="plain instruments">
+      {TOOL_IDS.map((id, i) => (
+        <li>
+          <a href={path(locale, "tools", TOOLS[id][locale].slug)}>
+            <span class="meta">{num(i)} · {toolCluster(TOOLS[id].cluster, locale)}</span>
+            <span class="i-title display">{TOOLS[id][locale].title}</span>
+            <span class="i-text">{TOOLS[id][locale].description}</span>
+            <span class="meta open">{es ? "Abrir" : "Open"} →</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 5 · Fichas imprimibles -->
+  <section class="sheets" aria-labelledby="dl-h">
+    <header class="sec-head"><p class="meta">{es ? "Archivador · PDF para imprimir" : "Binder · printable PDFs"}</p><h2 id="dl-h" class="display">{t.home.downloads}</h2><a class="more meta" href={path(locale, "downloads")}>{t.nav.downloads} →</a></header>
+    <ul class="plain files" lang="es">
+      {DOWNLOADS.slice(0, 4).map((d, i) => (
+        <li>
+          <span class="meta f-top"><span>{es ? "Ficha" : "Sheet"} {num(i)}</span><span>PDF</span></span>
+          <h3 class="display">{d.title}</h3>
+          <p>{d.description}</p>
+          <span class="meta f-meta">{d.sections.length} {es ? "apartados · imprimible" : "sections · printable"}</span>
+          <a class="get meta" href={`/descargas/${d.id}.pdf`} download data-track="download" data-group="descargas">{t.downloads.get} ↓</a>
+        </li>
+      ))}
+    </ul>
+    {!es && <p class="meta note">The sheets are currently available in Spanish only.</p>}
+  </section>
 </Base>
 
 <style>
-  .intents { gap: 16px 0; padding-bottom: 36px; }
-  .intent { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; margin: 0 8px; border: 1px solid var(--guide); border-radius: 10px; background: var(--card); text-decoration: none; color: var(--ink); }
-  .intent:hover { border-color: var(--ink); }
-  .intent strong { font-size: 1.15rem; }
-  .intent span { color: var(--muted); font-size: 0.95rem; }
-  @media (max-width: 860px) { .intent { margin: 0 var(--gutter); } }
-  .topics { row-gap: 14px; padding-bottom: 56px; }
-  .topics p { margin: 0; }
-  @media (max-width: 860px) { .topics { grid-template-columns: 1fr 1fr; } .topics > p { grid-column: auto !important; } }
+  section { margin-top: var(--s9); }
+  .hero { margin-top: var(--s7); }
+  .sec-head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 8px 24px; padding-bottom: var(--s5); border-bottom: 1px solid var(--ink); margin-bottom: var(--s6); }
+  .sec-head p { grid-column: 1 / -1; margin: 0; color: var(--signal-ink); font-weight: 700; }
+  .sec-head h2 { margin: 0; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.015em; }
+  .more { text-decoration: none; color: var(--ink); font-weight: 700; transition: color var(--t); }
+  .more:hover { color: var(--signal-ink); }
+
+  /* 1 · portada */
+  .hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: var(--s7); align-items: start; }
+  .kicker { margin: 0 0 var(--s5); color: var(--signal-ink); font-weight: 700; }
+  h1 { margin: 0; font-size: clamp(2.8rem, 6.4vw, 5.2rem); font-weight: 700; line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
+  .sub { margin: var(--s5) 0 var(--s6); max-width: 30em; font-size: 1.3rem; line-height: 1.5; color: var(--muted); }
+  .routes { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--ink); }
+  .routes a { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: baseline; padding: 14px 12px 14px 0; border-bottom: 1px solid var(--guide); text-decoration: none; transition: background-color var(--t), padding var(--t); }
+  .routes a:nth-child(odd) { margin-right: var(--s4); }
+  .routes a:nth-child(even) { margin-left: var(--s4); }
+  .routes a:hover { background: var(--selected); padding-left: 10px; }
+  .r-label { font-family: var(--display); font-size: 1.15rem; font-weight: 600; }
+  .arrow { color: var(--signal-ink); font-weight: 700; }
+  .hero-fig { margin: 0; }
+  .hero-fig img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 62% 50%; }
+  figcaption { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--guide); color: var(--muted); line-height: 1.5; text-transform: none; }
+
+  /* 2 · lectura principal */
+  .ed-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: var(--s7); }
+  .lead { display: grid; gap: 12px; text-decoration: none; align-content: start; }
+  .lead img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 8px; }
+  .lead .meta, .s-body .meta { color: var(--signal-ink); font-weight: 700; }
+  .l-title { font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 600; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+  .l-text { max-width: 34em; color: var(--muted); font-size: 1.12rem; line-height: 1.6; }
+  .lead:hover .l-title, .side a:hover .s-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+  .side { display: grid; align-content: start; border-top: 1px solid var(--ink); }
+  .side li { border-bottom: 1px solid var(--guide); }
+  .side a { display: grid; grid-template-columns: 148px 1fr; gap: var(--s4); padding: var(--s4) 0; text-decoration: none; transition: background-color var(--t); }
+  .side a:hover { background: var(--selected); }
+  .side img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .s-body { display: grid; gap: 6px; align-content: start; }
+  .s-title { font-size: 1.28rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+
+  .more-reading { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s7); margin-top: var(--s6); border-top: 1px solid var(--ink); }
+  .more-reading li { border-bottom: 1px solid var(--guide); }
+  .more-reading a { display: grid; gap: 4px; padding: var(--s4) 0; text-decoration: none; transition: background-color var(--t); }
+  .more-reading a:hover { background: var(--selected); }
+  .more-reading .meta { color: var(--signal-ink); font-weight: 700; }
+  .more-reading .display { font-size: 1.28rem; font-weight: 600; line-height: 1.2; }
+
+  /* 3 · índice */
+  .rows { border-top: 0; }
+  .row { position: relative; display: grid; grid-template-columns: 11rem 1.2fr 1.2fr auto; gap: var(--s5); align-items: baseline; padding: var(--s5) 0; border-bottom: 1px solid var(--guide); transition: background-color var(--t); }
+  .row:hover { background: var(--selected); }
+  .n { color: var(--signal-ink); font-weight: 700; }
+  .r-main h3 { margin: 0; font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; }
+  .r-main h3 a { text-decoration: none; }
+  .r-main h3 a::after { content: ""; position: absolute; inset: 0; }
+  .r-main p { margin: 8px 0 0; color: var(--muted); line-height: 1.5; max-width: 30em; }
+  .subs { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .subs a { font-size: 0.98rem; text-decoration: underline; text-decoration-color: var(--guide); text-decoration-thickness: 1px; text-underline-offset: 0.25em; transition: text-decoration-color var(--t); }
+  .subs a:hover { text-decoration-color: var(--ink); }
+  .count { color: var(--muted); white-space: nowrap; }
+
+  /* 4 · panel de herramientas (cinta a sangre, verde pino) */
+  .panel-band { position: relative; padding: var(--s8) 0; color: var(--on-pine); }
+  .panel-band::before { content: ""; position: absolute; inset: 0 calc(50% - 50vw); z-index: -1; background: var(--pine); }
+  .sec-head.dark { border-bottom-color: var(--pine-edge); }
+  .sec-head.dark p { color: #e9a07f; }
+  .sec-head.dark .more { color: var(--on-pine); }
+  .sec-head.dark .more:hover { color: #e9a07f; }
+  .instruments { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--pine-edge); }
+  .instruments li + li { border-left: 1px solid var(--pine-edge); }
+  .instruments a { display: grid; grid-template-rows: auto auto 1fr auto; gap: 12px; height: 100%; padding: var(--s5); text-decoration: none; transition: background-color var(--t); }
+  .instruments a:hover { background: var(--pine-hover); }
+  .instruments .meta { color: var(--on-pine-muted); }
+  .i-title { font-size: 1.35rem; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
+  .i-text { color: var(--on-pine-muted); font-size: 0.98rem; line-height: 1.5; }
+  .instruments .open { margin-top: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--pine-edge); color: var(--on-pine); font-weight: 700; }
+
+  /* 5 · fichas imprimibles */
+  .files { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s4); }
+  .files li { position: relative; display: grid; grid-template-rows: auto auto 1fr auto auto; gap: 10px; padding: var(--s5) var(--s4) var(--s4); border: 1px dashed var(--ink); background: var(--surface); transition: background-color var(--t); }
+  .files li:hover { background: var(--selected); }
+  .f-top { display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px dashed var(--guide); color: var(--signal-ink); font-weight: 700; }
+  .files h3 { margin: 6px 0 0; font-size: 1.28rem; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
+  .files p { margin: 0; color: var(--muted); font-size: 0.98rem; line-height: 1.5; }
+  .f-meta { color: var(--muted); }
+  .get { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
+  .get::after { content: ""; position: absolute; inset: 0; }
+  .note { margin: var(--s4) 0 0; color: var(--muted); }
+
+  @media (max-width: 1000px) {
+    .row { grid-template-columns: 9rem 1fr; }
+    .row .subs, .row .count { grid-column: 2; }
+    .instruments { grid-template-columns: 1fr 1fr; }
+    .instruments li:nth-child(3) { border-left: 0; }
+    .instruments li:nth-child(n+3) { border-top: 1px solid var(--pine-edge); }
+    .files { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 860px) {
+    section { margin-top: var(--s8); }
+    .hero { grid-template-columns: 1fr; gap: var(--s6); margin-top: var(--s5); }
+    .hero-fig img { aspect-ratio: 4 / 3; }
+    .routes { grid-template-columns: 1fr; }
+    .routes a:nth-child(odd), .routes a:nth-child(even) { margin: 0; }
+    .ed-grid, .more-reading { grid-template-columns: 1fr; gap: var(--s6); }
+    .more-reading { gap: 0; }
+    .sec-head { grid-template-columns: 1fr; }
+    .row { grid-template-columns: 1fr; gap: var(--s3); }
+    .row .subs, .row .count { grid-column: auto; }
+    .panel-band { padding: var(--s7) 0; }
+    .instruments, .files { grid-template-columns: 1fr; }
+    .instruments li + li { border-left: 0; border-top: 1px solid var(--pine-edge); }
+    .side a { grid-template-columns: 112px 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>

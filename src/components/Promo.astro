@@ -7,32 +7,43 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = dict(locale);
 const es = locale === "es";
+const news = import.meta.env.PUBLIC_NEWSLETTER === "1";
 ---
 
-<section class="grid promo">
-  <div class="lead">
-    <h2 class="display">{t.newsletter.title}</h2>
-    {import.meta.env.PUBLIC_NEWSLETTER === "1" && <Newsletter locale={locale} />}
-  </div>
-  <div>
-    <h3 class="tick tick-inset">{es ? "Cómo trabajamos" : "How we work"}</h3>
-    <p>{es ? "Datos de fabricante con fecha de consulta y normativa citada. No publicamos pruebas ni reseñas que no hayamos hecho." : "Dated manufacturer data and cited regulations. No tests or reviews we have not done."}</p>
-    <a href={path(locale, "about")}>{t.footer.about} →</a>
-  </div>
-  <div>
-    <h3 class="tick tick-inset">{es ? "Enlaces a tiendas" : "Store links"}</h3>
-    <p>{es ? "Cuando un enlace sea de afiliado se indicará en la propia página." : "Affiliate links are flagged on the page where they appear."}</p>
-    <a href={path(locale, "affiliates")}>{t.footer.affiliates} →</a>
+<section class="promo" aria-label={es ? "Transparencia" : "Transparency"}>
+  <div class="seal">
+    <p class="meta label">{es ? "Sello editorial" : "Editorial seal"}</p>
+    <div class:list={["cols", { two: !news }]}>
+      {news && (
+        <div class="lead">
+          <h2 class="display">{t.newsletter.title}</h2>
+          <Newsletter locale={locale} />
+        </div>
+      )}
+      <div>
+        <h3 class="meta">{es ? "Cómo trabajamos" : "How we work"}</h3>
+        <p>{es ? "Datos de fabricante con fecha de consulta y normativa citada. No publicamos pruebas ni reseñas que no hayamos hecho." : "Dated manufacturer data and cited regulations. No tests or reviews we have not done."}</p>
+        <a href={path(locale, "about")}>{t.footer.about} →</a>
+      </div>
+      <div>
+        <h3 class="meta">{es ? "Afiliación" : "Affiliation"}</h3>
+        <p>{es ? "Cuando un enlace sea de afiliado se indicará en la propia página." : "Affiliate links are flagged on the page where they appear."}</p>
+        <a href={path(locale, "affiliates")}>{t.footer.affiliates} →</a>
+      </div>
+    </div>
   </div>
 </section>
 
 <style>
-  .promo { position: relative; margin-top: 128px; padding: 96px 0; align-items: start; }
-  .promo::before { content: ""; position: absolute; inset: 0 calc(50% - 50vw); z-index: -2; background: var(--band); }
-  .lead { grid-column: 1 / 3; max-width: 30rem; }
-  h2 { margin: 0 0 24px; font-size: clamp(1.6rem, 2.5vw, 2rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; }
-  h3 { margin: 0; font-size: 1.1rem; color: var(--ink); }
+  .promo { margin-top: var(--s9); }
+  .seal { position: relative; padding: 40px 40px 44px; border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: -7px; }
+  .label { position: absolute; top: -0.7em; left: 28px; margin: 0; padding: 0 12px; background: var(--paper); color: var(--ink); }
+  .cols { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 40px; padding-top: 8px; }
+  .cols.two { grid-template-columns: 1fr 1fr; }
+  h2 { margin: 0 0 20px; font-size: clamp(1.4rem, 2.2vw, 1.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
+  h3 { margin: 0; color: var(--signal-ink); font-weight: 700; }
   p { margin: 10px 0 14px; line-height: 1.6; color: var(--muted); }
-  a { font-weight: 600; text-decoration: none; }
-  @media (max-width: 860px) { .promo { margin-top: 80px; padding: 64px 0; row-gap: 40px; } }
+  a { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; transition: color var(--t); }
+  a:hover { color: var(--accent-strong); }
+  @media (max-width: 860px) { .promo { margin-top: var(--s8); } .cols { grid-template-columns: 1fr; gap: 28px; } .seal { padding: 32px 24px; } }
 </style>

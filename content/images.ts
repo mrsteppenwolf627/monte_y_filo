@@ -33,6 +33,10 @@ export const IMG = {
   "portada-ferro": i("portada-ferro", "Persona encendiendo yesca con las chispas de un ferrocerio al anochecer"),
   "portada-tiendas": i("portada-tiendas", "Tres tiendas de campaña de distintos tipos montadas en una pradera de montaña"),
   "portada-sacos": i("portada-sacos", "Sacos de dormir de distintos colores y formas en fila sobre una lona en un prado"),
+  "herramienta-navajas": i("herramienta-navajas", "Tres navajas plegables de distintos tamaños junto a una regla metálica sobre una mesa de madera clara"),
+  "herramienta-angulo": i("herramienta-angulo", "Cuchillo de hoja fija sobre una piedra de afilar mojada con una cuña de madera y un calibre de ángulo"),
+  "herramienta-mochila": i("herramienta-mochila", "Mochila abierta en un pinar con saco, cazo, frontal, cuerda y botella ordenados y una báscula colgada de una rama"),
+  "herramienta-selector": i("herramienta-selector", "Tres cuchillos de campo de distinto tipo sobre una lona verde oliva: hoja fija, plegable y hoja corta con funda"),
   piedras: i("piedras", "Tres piedras de afilar y un asentador de cuero sobre una mesa"),
 } satisfies Record<string, Img>;
 type Name = keyof typeof IMG;
@@ -49,6 +53,7 @@ const MAP: Record<string, Name> = {
   "guide:bivouac": "vivac",
   "hub:cuchillos": "monte", "hub:equipamiento-bushcraft": "mochila", "hub:equipamiento-acampada": "tienda", "hub:consejos-bushcraft": "bosque",
   "home": "campamento",
+  "tool:knife-checker": "herramienta-navajas", "tool:sharpening-angle": "herramienta-angulo", "tool:pack-weight": "herramienta-mochila", "tool:knife-selector": "herramienta-selector",
   "ebook:manual-de-afilado": "piedras", "ebook:bushcraft-desde-cero": "campamento",
   "dir:cuchillos-de-bushcraft": "talla", "dir:cuchillos-de-supervivencia": "batoning", "dir:navajas": "navaja", "dir:cuchillos-de-cocina": "cocina",
   "dir:piedras-y-afiladores": "piedras", "dir:mochilas-de-montana": "mochila", "dir:hachas-y-sierras": "hachas", "dir:material-de-fuego": "fuego",

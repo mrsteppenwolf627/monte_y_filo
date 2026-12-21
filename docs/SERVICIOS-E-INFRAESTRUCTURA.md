@@ -74,6 +74,8 @@ Flujo manual asistido:
 
 Para productos: `node scripts/ingest-product.mjs <id-producto>`.
 
+Fotos de portadas y tarjetas (p. ej. `herramienta-*.webp`): se generan en el mismo chat de Gemini, se descargan y se convierten a WebP de 1344 px más variante `-640`; se enlazan en `content/images.ts`.
+
 ## Amazon Afiliados
 
 Etiqueta de seguimiento en `src/config/monetization.ts` (sobrescribible con `PUBLIC_AMAZON_TAG`). Los enlaces apuntan a la ficha (si hay ASIN) o a la búsqueda del modelo. Un dominio nuevo hay que darlo de alta en el programa antes de publicar enlaces. Las páginas llevan el aviso de afiliación.

@@ -22,7 +22,8 @@ export default defineConfig({
   integrations: [react(), mdx()],
   prefetch: { prefetchAll: true },
   fonts: [
-    { provider: fontProviders.fontsource(), name: "Inter Tight", cssVariable: "--font-inter-tight", weights: ["100 900"], styles: ["normal"], subsets: ["latin", "latin-ext"], fallbacks: ["system-ui", "sans-serif"] },
+    { provider: fontProviders.fontsource(), name: "Fraunces", cssVariable: "--font-fraunces", weights: ["400 800"], styles: ["normal"], subsets: ["latin", "latin-ext"], fallbacks: ["Georgia", "serif"] },
+    { provider: fontProviders.fontsource(), name: "JetBrains Mono", cssVariable: "--font-jetbrains-mono", weights: ["400 700"], styles: ["normal"], subsets: ["latin", "latin-ext"], fallbacks: ["ui-monospace", "monospace"] },
     { provider: fontProviders.fontsource(), name: "Source Sans 3", cssVariable: "--font-source-sans", weights: ["200 900"], styles: ["normal", "italic"], subsets: ["latin", "latin-ext"], fallbacks: ["system-ui", "sans-serif"] },
   ],
   vite: {
