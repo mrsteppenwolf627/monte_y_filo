@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { imageFor } from "../../content/images";
 import Cards from "../components/Cards.astro";
 import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
@@ -22,5 +23,5 @@ const crumbs = topCrumbs(page);
     <h1 class="display">{t.title}</h1>
     <p>{t.intro}</p>
   </section>
-  <Cards items={TOOL_IDS.map((id, i) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), title: TOOLS[id][locale].title, text: TOOLS[id][locale].description, folio: t.title, coverTitle: clusterName(TOOLS[id].cluster, locale), shade: i }))} />
+  <Cards items={TOOL_IDS.map((id, i) => ({ href: path(locale, "tools", TOOLS[id][locale].slug), title: TOOLS[id][locale].title, text: TOOLS[id][locale].description, folio: t.title, coverTitle: clusterName(TOOLS[id].cluster, locale), shade: i, cover: imageFor(`tool:${id}`) }))} />
 </Base>

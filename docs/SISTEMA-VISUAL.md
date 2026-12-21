@@ -42,3 +42,5 @@ Proporciones fijas con `aspect-ratio` (4:5 portada, 3:2 protagonista, 4:3 miniat
 Se compilaron `main` y la rama del rediseño y se compararon las 128 páginas HTML: título, canonical, hreflang, JSON-LD, H1, etiquetas `og:`/`twitter:`, robots, texto alternativo y enlaces internos son idénticos. Cambios esperados: `theme-color` y hashes de CSS. `sitemap.xml`, `robots.txt` y `llms.txt` salen byte a byte iguales.
 
 Regresión detectada y corregida: la portada pasó de enlazar 6 guías pilar a 4; las 2 restantes vuelven como bloque «Más lectura». La cabecera ya no repite «Empezar aquí» y «Equipo», que siguen enlazados desde el menú Temas, el pie y las páginas de tema. El h2 «Avisos de nuevas guías y listas» ya no se emite mientras el boletín esté desactivado (`PUBLIC_NEWSLETTER`).
+
+Las 4 tarjetas de Herramientas (`/herramientas`, `/en/tools`) llevan ya foto generada con Gemini (`public/img/herramienta-*.webp` y variantes `-640`), enlazadas en `content/images.ts` con la clave `tool:<id>`. Esa imagen es también la `og:image` de cada herramienta.
