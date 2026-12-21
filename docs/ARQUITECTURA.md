@@ -107,6 +107,10 @@ Tablas `daily_metrics` (contadores por día, métrica, grupo y página) y `leads
 - La portada principal de cada página carga con `loading="eager"` y `fetchpriority="high"`; el resto, diferida.
 - Las ilustraciones de Gemini se declaran como ilustraciones generadas por IA, no como fotografías del producto.
 
+## Visor de nudos (prototipo)
+
+Página de revisión `/prototipo/nudos/as-de-guia`: isla React con Three.js (`src/components/nudos/NudoVisor.tsx`, `client:visible`), datos en `content/nudos/`, geometría y validación en `src/lib/nudos/`, SVG por paso generados en el build. Está fuera del registro de páginas (sin sitemap, `llms.txt` ni buscador) y con `noindex` (propiedad `noindex` de `Base.astro`). Detalle en [NUDOS.md](NUDOS.md).
+
 ## Seguridad (`vercel.json`)
 
 Cabeceras globales: `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` y una `Content-Security-Policy` restrictiva (solo se permite Google Tag Manager y Analytics como terceros). `/img/*` lleva caché pública de un día con `stale-while-revalidate`. **Si se añade un servicio de terceros que cargue scripts, imágenes o conexiones, hay que ampliar la CSP.**

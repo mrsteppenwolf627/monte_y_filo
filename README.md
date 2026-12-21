@@ -45,18 +45,18 @@ npm run validate   # type-check + tests + build + check:site
 ```
 astro.config.mjs        Configuración de Astro, adaptador, fuentes, alias (@, @content)
 vercel.json             Cabeceras de seguridad y caché, y las redirecciones 301 permanentes
-content/                Datos y contenido: clusters, productos, ebooks, guías MDX, figuras, vídeos
+content/                Datos y contenido: clusters, productos, ebooks, guías MDX, figuras, vídeos; nudos/ (prototipo del visor 3D de nudos, ver docs/NUDOS.md)
   editorial/            Texto propio de hubs, subhubs, directorios, herramientas, ebooks e índices (ES y EN)
   seo-meta.ts           Metadescripciones propias (120–160 caracteres)
   guides/{es,en}/*.mdx  Una guía por archivo; el frontmatter se valida en src/content.config.ts
 src/config/             site.ts (identidad) y monetization.ts (afiliación)
 src/i18n/               routes.ts (segmentos de URL por idioma) y dict.ts (textos de interfaz)
-src/lib/                pages.ts (registro de páginas), urls.ts, checkout.ts, store.ts, affiliate.ts…
+src/lib/                pages.ts (registro de páginas), urls.ts, checkout.ts, store.ts, affiliate.ts…; nudos/ (geometría y validación de cuerdas)
 src/pages/              [...path].astro (ruta única), sitemap, robots, llms.txt, índice de búsqueda, /api
 src/views/              Una vista por tipo de página (Guide, Hub, Directory, Ebook…)
 src/components/         Piezas reutilizables y herramientas React (components/tools)
 scripts/                Utilidades de línea de comandos (ver docs/SCRIPTS-Y-CALIDAD.md), incluido el generador del inventario SEO
-tests/                  core.test.ts (lógica pura), fichas.test.ts y seo-editorial.test.ts (capa editorial y metas)
+tests/                  core.test.ts (lógica pura), fichas.test.ts y seo-editorial.test.ts (capa editorial y metas), nudos-*.test.ts (validación de nudos)
 supabase/migrations/    Esquema SQL para métricas y suscriptores
 public/                 Estáticos: imágenes, PDF de descargas y muestras, archivos de verificación
 ```

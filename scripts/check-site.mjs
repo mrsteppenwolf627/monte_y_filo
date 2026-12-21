@@ -64,7 +64,8 @@ for (const [url, html] of pages) {
     else if (to !== url) linked.add(to);
   }
 }
-for (const p of pages.keys()) if (!linked.has(p)) errors.push(`huérfana: ${p}`);
+// Las páginas con noindex (p. ej. el prototipo de nudos) son de revisión interna y pueden no estar enlazadas.
+for (const [p, html] of pages) if (!linked.has(p) && !/<meta name="robots" content="noindex"/.test(html)) errors.push(`huérfana: ${p}`);
 
 if (errors.length) {
   console.error(`${errors.length} errores:\n` + [...new Set(errors)].slice(0, 60).join("\n"));

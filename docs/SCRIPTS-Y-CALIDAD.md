@@ -45,13 +45,15 @@ Trabaja sobre `dist/client` ya construido, sin levantar servidor. Falla (código
 - `hreflang` que apunta a una página inexistente;
 - una página sin un único `<h1>`;
 - enlaces internos rotos o a archivos inexistentes;
-- páginas huérfanas (ningún enlace interno las alcanza).
+- páginas huérfanas (ningún enlace interno las alcanza), salvo las que llevan `noindex` (p. ej. el prototipo de nudos).
 
 Es la red de seguridad de cualquier cambio de arquitectura de URLs.
 
 ## Pruebas (`tests/`)
 
 `tests/seo-editorial.test.ts` comprueba que cada hub, subhub, directorio, herramienta y ebook tiene texto propio con preguntas frecuentes, que los enlaces internos de ese texto son rutas bien formadas, que no hay precios, que las metas de `content/seo-meta.ts` miden 120–160 y que el selector de cuchillo responde como describe su página.
+
+`tests/nudos-geometria.test.ts` y `tests/nudos-as-de-guia.test.ts` validan el visor de nudos: el cálculo del polinomio de Alexander contra nudos de referencia y que la trayectoria del as de guía es un as de guía (tipo de cierre, cruces, control negativo y claridad entre tramos). Detalle en [NUDOS.md](NUDOS.md).
 
 ### Pruebas de lógica (`tests/core.test.ts`)
 

@@ -10,9 +10,9 @@ import { dict } from "../i18n/dict";
 import { absolute, alternates, tree, type PageRef } from "../lib/pages";
 import Promo from "../components/Promo.astro";
 
-interface Props { page?: PageRef; locale: Locale; jsonld?: object[]; promo?: boolean }
+interface Props { page?: PageRef; locale: Locale; jsonld?: object[]; promo?: boolean; noindex?: boolean }
 
-const { page, locale, jsonld = [], promo = true } = Astro.props;
+const { page, locale, jsonld = [], promo = true, noindex = false } = Astro.props;
 const t = dict(locale);
 const other: Locale = locale === "es" ? "en" : "es";
 const alt = page ? await alternates(page.key) : {};
@@ -52,7 +52,7 @@ const searchHref = path(locale, "search");
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#131712" media="(prefers-color-scheme: dark)" />
-    {(!page || page.key === "search") ? <meta name="robots" content="noindex" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />}
+    {(!page || page.key === "search" || noindex) ? <meta name="robots" content="noindex" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />}
     {page && (
       <>
         <meta property="og:site_name" content={SITE.name} />

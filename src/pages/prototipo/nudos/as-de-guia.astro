@@ -1,0 +1,134 @@
+---
+// PROTOTIPO (lote 0 de nudos): página de revisión, fuera del sitemap, sin enlaces desde el resto de la web y con noindex.
+import Base from "../../../layouts/Base.astro";
+import Crumbs from "../../../components/Crumbs.astro";
+import NudoVisor from "../../../components/nudos/NudoVisor.tsx";
+import { FICHA, PASOS, RADIUS, WAYPOINTS } from "../../../../content/nudos/as-de-guia";
+import { PER_SEG, validar } from "../../../lib/nudos/validar";
+import { absolute, crumbsLd, type PageRef } from "../../../lib/pages";
+import { SITE } from "../../../config/site";
+import { path } from "../../../i18n/routes";
+
+const page: PageRef = {
+  key: "proto:nudo:as-de-guia",
+  locale: "es",
+  path: "/prototipo/nudos/as-de-guia",
+  title: "As de guía paso a paso (prototipo del visor 3D)",
+  description: "Prototipo interno del visor 3D de nudos de Bushcraft España: el as de guía paso a paso, con cuerda en 3D, giro, zoom y dibujos de cada paso.",
+  updated: "2026-12-21",
+};
+const informe = validar();
+const crumbs = [{ name: SITE.name, path: path("es") }, { name: "Nudos (prototipo)", path: page.path }];
+const stepSrc = PASOS.map((_, i) => `/prototipo/nudos/as-de-guia/paso-${i + 1}.svg`);
+const howto = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "Cómo hacer un as de guía",
+  description: FICHA.resumen,
+  supply: [{ "@type": "HowToSupply", name: "Cuerda" }],
+  step: PASOS.map((p, i) => ({ "@type": "HowToStep", position: i + 1, name: p.title, text: p.text, image: absolute(stepSrc[i]) })),
+};
+const tipo = informe.alexander.join(", ");
+---
+
+<Base page={page} locale="es" noindex promo={false} jsonld={[howto, crumbsLd(crumbs)]}>
+  <Crumbs items={crumbs} />
+  <section class="grid intro">
+    <h1 class="display">{FICHA.nombre}</h1>
+    <p>{FICHA.resumen}</p>
+  </section>
+
+  <div class="grid">
+    <p class="proto" role="note"><strong>Prototipo en revisión.</strong> Esta página no está en el buscador ni enlazada desde el resto de la web. {FICHA.aviso}</p>
+  </div>
+
+  <div class="grid">
+    <div class="visor-caja">
+      <NudoVisor client:visible waypoints={WAYPOINTS.map((w) => w.p)} perSeg={PER_SEG} stopIdx={PASOS.map((p) => WAYPOINTS.findIndex((w) => w.id === p.to))} steps={PASOS.map(({ title, text, cam }) => ({ title, text, cam }))} radius={RADIUS} staticSrc={stepSrc} />
+    </div>
+  </div>
+
+  <section class="grid bloque" aria-labelledby="pasos">
+    <h2 id="pasos">Paso a paso</h2>
+    <ol class="pasos">
+      {PASOS.map((p, i) => (
+        <li data-paso={i}>
+          <img src={stepSrc[i]} alt={`Dibujo del paso ${i + 1}: ${p.title}`} width="1340" height="1000" loading="lazy" decoding="async" />
+          <div><h3>{i + 1}. {p.title}</h3><p>{p.text}</p></div>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="grid bloque doble">
+    <div>
+      <h2>Para qué sirve</h2>
+      <ul>{FICHA.usos.map((u) => <li>{u}</li>)}</ul>
+      <h2>Cuándo no usarlo</h2>
+      <ul>{FICHA.cuandoNo.map((u) => <li>{u}</li>)}</ul>
+    </div>
+    <div>
+      <h2>Errores típicos</h2>
+      <ul>{FICHA.errores.map((u) => <li>{u}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="grid bloque" aria-labelledby="verif">
+    <h2 id="verif">Cómo se ha comprobado la trayectoria</h2>
+    <div class="panel verif">
+      <p>La cuerda del visor es una curva dibujada a mano. Estas comprobaciones se ejecutan en cada compilación (<code>tests/nudos-as-de-guia.test.ts</code>) y hacen fallar el despliegue si algo cambia:</p>
+      <ul>
+        <li><strong>Cruces:</strong> {informe.cruces.length} cruces en el diagrama, con el orden por encima y por debajo de la descripción «conejo, agujero, árbol».</li>
+        <li><strong>Tipo de nudo del cierre:</strong> al unir la punta con el cabo de carga sale un nudo con polinomio de Alexander {tipo} (nudo 6₂). Es el tipo que la bibliografía consultada da para el as de guía; una tesis lo da como 6₃, así que está pendiente de contrastar con una fuente primaria.</li>
+        <li><strong>Control negativo:</strong> con la vuelta al firme en sentido contrario el resultado cambia (dos nudos de trébol unidos), de modo que la validación distingue el nudo correcto del que no lo es.</li>
+        <li><strong>Sin atravesar la cuerda:</strong> en {informe.estados} estados del tendido la distancia mínima entre tramos es {informe.claridadMinima.toFixed(2)} (el diámetro de cuerda es {informe.diametro.toFixed(2)}).</li>
+      </ul>
+      <p><strong>Pendiente antes de publicar:</strong> atar el nudo con cuerda real siguiendo solo esta ficha (revisión independiente), contrastar con el <em>Ashley Book of Knots</em> n.º 1010 y con un manual técnico, y verificar los datos de resistencia y remate que se quieran añadir. Esta comprobación automática es necesaria pero no suficiente.</p>
+    </div>
+  </section>
+
+  <section class="grid bloque" aria-labelledby="fuentes">
+    <h2 id="fuentes">Fuentes consultadas</h2>
+    <ul class="fuentes">
+      {FICHA.fuentes.map((f) => (
+        <li>{f.url ? <a href={f.url} rel="noopener" target="_blank">{f.titulo}</a> : f.titulo}. {f.uso} <span class="meta">Consultada: {f.consultada}</span></li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style is:global>
+  .proto { grid-column: 1 / -1; margin: 0 0 24px; padding: 12px 16px; border: 1px dashed var(--signal-ink); border-radius: var(--radius); color: var(--ink); font-size: 0.95rem; line-height: 1.5; }
+  .visor-caja { grid-column: 1 / -1; min-width: 0; }
+  .visor { display: grid; gap: 12px; }
+  .visor-lienzo { position: relative; aspect-ratio: 4 / 3; max-height: 78vh; width: 100%; background: var(--card); border: 1px solid var(--guide); border-radius: var(--radius); overflow: hidden; outline-offset: 3px; }
+  .visor-lienzo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  .visor-estado { position: absolute; left: 12px; bottom: 12px; margin: 0; padding: 4px 10px; background: var(--paper); border: 1px solid var(--guide); font-size: 0.9rem; z-index: 1; }
+  .visor-paso { margin: 0; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  .visor-controles { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .visor-controles button, .visor-controles select { min-height: 44px; min-width: 44px; padding: 0 14px; border: 1px solid var(--ink); border-radius: var(--radius); background: transparent; color: var(--ink); font: inherit; cursor: pointer; transition: background-color var(--t); }
+  .visor-controles button:hover:not(:disabled), .visor-controles select:hover { background: var(--selected); }
+  .visor-controles button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .visor-controles button:disabled { opacity: 0.45; cursor: default; }
+  .visor-sel { display: inline-flex; align-items: center; gap: 8px; font-size: 0.95rem; }
+  .visor-puntos { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; }
+  .visor-puntos button { width: 32px; height: 32px; border: 1px solid var(--guide); border-radius: 50%; background: transparent; color: var(--muted); font: inherit; font-size: 0.8rem; cursor: pointer; }
+  .visor-puntos button.hecho { border-color: var(--ink); color: var(--ink); }
+  .visor-puntos button.on { background: var(--signal-ink); border-color: var(--signal-ink); color: #fffdf8; }
+  .visor-ayuda { margin: 0; }
+  .bloque { padding-top: 64px; }
+  .bloque > * { grid-column: 1 / -1; }
+  .bloque.doble { grid-template-columns: repeat(2, 1fr); }
+  .bloque.doble > * { grid-column: auto; }
+  .bloque h2 { margin: 0 0 16px; font-family: var(--display); font-size: 1.6rem; font-weight: 600; }
+  .bloque ul { margin: 0 0 24px; padding-left: 1.2em; line-height: 1.6; }
+  .pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .pasos li { display: grid; gap: 12px; padding: 16px; border: 1px solid var(--guide); border-radius: var(--radius); background: var(--card); }
+  .pasos li[data-activo] { border-color: var(--signal-ink); }
+  .pasos img { width: 100%; height: auto; aspect-ratio: 4 / 3; background: #eae5d9; }
+  .pasos h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .pasos p { margin: 0; line-height: 1.55; }
+  .verif code { font-family: var(--mono); font-size: 0.85em; }
+  .fuentes { margin: 0; padding-left: 1.2em; line-height: 1.6; }
+  @media (max-width: 860px) { .pasos, .bloque.doble { grid-template-columns: 1fr; } .bloque { padding-top: 40px; } }
+</style>

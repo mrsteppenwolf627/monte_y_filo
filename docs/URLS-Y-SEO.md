@@ -26,6 +26,10 @@ La primera versión usaba `/guias/<slug>` y `/equipo/<slug>`: una estructura pla
 - Se redirige directamente al destino final, sin cadenas.
 - Los enlaces internos se actualizan al destino nuevo (no dependen de la redirección).
 
+## Páginas de revisión con `noindex`
+
+`/prototipo/...` (hoy solo `/prototipo/nudos/as-de-guia`) no está en el registro de páginas: no entra en sitemap, `llms.txt` ni búsqueda y `Base.astro` emite `<meta name="robots" content="noindex">` (propiedad `noindex`). No se bloquea en `robots.txt` para que el buscador pueda leer el `noindex`. Antes de publicar una ficha de nudos hay que registrarla en `src/lib/pages.ts` y pasarla por la puerta de indexación por lotes. Ver [NUDOS.md](NUDOS.md).
+
 ## Metadatos por página (`src/layouts/Base.astro`)
 
 - `<title>`: `título | marca` si cabe en 60 caracteres; si no, solo el título (que debe medir como máximo 60).
