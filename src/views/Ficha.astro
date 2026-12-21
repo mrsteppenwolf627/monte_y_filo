@@ -3,6 +3,8 @@ import { guideHref, dirHref, fichaHref } from "../lib/urls";
 import Base from "../layouts/Base.astro";
 import Crumbs from "../components/Crumbs.astro";
 import Strip from "../components/Strip.astro";
+import Cover from "../components/Cover.astro";
+import { imageFor } from "../../content/images";
 import { SITE } from "../config/site";
 import { path } from "../i18n/routes";
 import { dict } from "../i18n/dict";
@@ -30,6 +32,7 @@ const rows = [f, ...alts.map((a) => a.ficha)];
 const showWeight = rows.some((r) => r.cmp.grams !== undefined);
 const grams = (n?: number) => (n === undefined ? "No publicado" : `${n.toLocaleString("es-ES")} g`);
 const fullName = `${f.brand} ${f.name}`;
+const cover = imageFor(`ficha:${f.slug}`);
 const jsonld = [
   crumbsLd(crumbs),
   {
@@ -66,6 +69,7 @@ const toc = f.sections.map((s, i) => ({ id: `s${i + 1}`, h: s.h }));
         </nav>
       </aside>
       <div class="content">
+        {cover && (<figure class="hero"><Cover title={fullName} folio="Ficha" cover={cover} size="large" /><figcaption class="small muted">Ilustración generada con IA a partir de la descripción del modelo; no es una fotografía del fabricante.</figcaption></figure>)}
         <div class="prose">
           <p class="panel status"><strong>Ficha técnica verificada.</strong> No hemos probado este producto: los datos proceden de la web del fabricante, que enlazamos con la fecha de consulta. Sin precios ni valoraciones.</p>
           <h2 id="respuesta">Respuesta corta</h2>
@@ -114,6 +118,8 @@ const toc = f.sections.map((s, i) => ({ id: `s${i + 1}`, h: s.h }));
 </Base>
 
 <style>
+  .hero { margin: 0 0 32px; }
+  .hero figcaption { margin-top: 8px; }
   .head { padding: 24px 0 0; }
   .head > * { grid-column: 2 / 5; }
   .cat { margin: 0 0 14px; }
