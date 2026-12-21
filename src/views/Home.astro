@@ -19,7 +19,9 @@ const { locale } = page;
 const t = dict(locale);
 const es = locale === "es";
 const guides = await getGuides(locale);
-const pillars = guides.filter((g) => g.role === "pillar").slice(0, 4);
+const allPillars = guides.filter((g) => g.role === "pillar").slice(0, 6);
+const pillars = allPillars.slice(0, 4);
+const morePillars = allPillars.slice(4);
 const clusters = await tree(locale);
 const startSub = clusters.find((c) => c.id === "consejos-bushcraft")?.subs.find((x) => x.id === "iniciacion");
 const clusterName = (id: string) => clusters.find((c) => c.id === id)?.text.name ?? "";
@@ -80,6 +82,11 @@ const dirCount = DIRECTORIES.reduce((n, d) => n + d.items.length, 0);
           ))}
         </ul>
       </div>
+      {morePillars.length > 0 && (
+        <ul class="more-reading plain">
+          {morePillars.map((g) => <li><a href={guideHref(g)}><span class="meta">{clusterName(g.cluster)}</span><span class="display">{g.title}</span></a></li>)}
+        </ul>
+      )}
     </section>
   )}
 
@@ -195,6 +202,13 @@ const dirCount = DIRECTORIES.reduce((n, d) => n + d.items.length, 0);
   .s-body { display: grid; gap: 6px; align-content: start; }
   .s-title { font-size: 1.28rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
 
+  .more-reading { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s7); margin-top: var(--s6); border-top: 1px solid var(--ink); }
+  .more-reading li { border-bottom: 1px solid var(--guide); }
+  .more-reading a { display: grid; gap: 4px; padding: var(--s4) 0; text-decoration: none; transition: background-color var(--t); }
+  .more-reading a:hover { background: var(--selected); }
+  .more-reading .meta { color: var(--signal-ink); font-weight: 700; }
+  .more-reading .display { font-size: 1.28rem; font-weight: 600; line-height: 1.2; }
+
   /* 3 · índice */
   .rows { border-top: 0; }
   .row { position: relative; display: grid; grid-template-columns: 11rem 1.2fr 1.2fr auto; gap: var(--s5); align-items: baseline; padding: var(--s5) 0; border-bottom: 1px solid var(--guide); transition: background-color var(--t); }
@@ -251,7 +265,8 @@ const dirCount = DIRECTORIES.reduce((n, d) => n + d.items.length, 0);
     .hero-fig img { aspect-ratio: 4 / 3; }
     .routes { grid-template-columns: 1fr; }
     .routes a:nth-child(odd), .routes a:nth-child(even) { margin: 0; }
-    .ed-grid { grid-template-columns: 1fr; gap: var(--s6); }
+    .ed-grid, .more-reading { grid-template-columns: 1fr; gap: var(--s6); }
+    .more-reading { gap: 0; }
     .sec-head { grid-template-columns: 1fr; }
     .row { grid-template-columns: 1fr; gap: var(--s3); }
     .row .subs, .row .count { grid-column: auto; }

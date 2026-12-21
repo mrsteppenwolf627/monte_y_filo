@@ -36,3 +36,9 @@ Cabecera (`Base.astro`): «Temas» (desplegable con los cuatro temas, directorio
 ## Imágenes
 
 Proporciones fijas con `aspect-ratio` (4:5 portada, 3:2 protagonista, 4:3 miniaturas) y `object-fit: cover`. Tratamiento único: `contrast(1.03) saturate(0.97)`; sin filtros artificiales.
+
+## Verificación SEO/GEO/técnica del rediseño (2026-12-21)
+
+Se compilaron `main` y la rama del rediseño y se compararon las 128 páginas HTML: título, canonical, hreflang, JSON-LD, H1, etiquetas `og:`/`twitter:`, robots, texto alternativo y enlaces internos son idénticos. Cambios esperados: `theme-color` y hashes de CSS. `sitemap.xml`, `robots.txt` y `llms.txt` salen byte a byte iguales.
+
+Regresión detectada y corregida: la portada pasó de enlazar 6 guías pilar a 4; las 2 restantes vuelven como bloque «Más lectura». La cabecera ya no repite «Empezar aquí» y «Equipo», que siguen enlazados desde el menú Temas, el pie y las páginas de tema. El h2 «Avisos de nuevas guías y listas» ya no se emite mientras el boletín esté desactivado (`PUBLIC_NEWSLETTER`).
