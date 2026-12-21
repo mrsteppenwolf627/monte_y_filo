@@ -20,7 +20,7 @@ La primera versión usaba `/guias/<slug>` y `/equipo/<slug>`: una estructura pla
 
 ### Redirecciones
 
-45 redirecciones `301` permanentes en `vercel.json` (`/guias/x`, `/en/guides/x`, `/equipo/x` → URL nueva). Reglas:
+45 redirecciones `301` (`"statusCode": 301`; con `"permanent": true` Vercel emite 308) en `vercel.json` (`/guias/x`, `/en/guides/x`, `/equipo/x` → URL nueva). Reglas:
 
 - Toda URL que haya podido indexarse se redirige con 301 antes de borrarse.
 - Se redirige directamente al destino final, sin cadenas.

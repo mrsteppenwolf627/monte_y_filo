@@ -1,0 +1,22 @@
+# Verificación en producción (2026-12-21)
+
+Medido sobre <https://bushcraftespana.com> con PageSpeed Insights (Lighthouse 13.8, emulación Moto G Power con 4G lenta y escritorio) y con Chrome.
+
+## Lighthouse (rendimiento / accesibilidad / buenas prácticas / SEO)
+
+| Página | Móvil | Escritorio |
+|---|---|---|
+| Portada `/` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | 100 / 100 / 100 / 100 (LCP 0,4 s, CLS 0) |
+| Ficha `/cuchillos/bushcraft-y-monte/morakniv-bushcraft-black` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | pendiente de medir |
+| Herramienta `/herramientas/angulo-de-afilado` | 100 / 100 / 100 / 100 (LCP 0,9 s, CLS 0) | pendiente de medir |
+| Guía `/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego` | **83** / 100 / 100 / 100 (CLS **0,342**) | pendiente de medir |
+
+### Fallo encontrado y corregido
+
+El índice de las guías (`details.toc`) se servía abierto y un script lo cerraba en móvil tras el primer pintado. Ese cierre desplazaba todo el texto (CLS 0,342). Ahora se sirve plegado y solo se abre en escritorio, donde está en una columna lateral y no mueve nada (`src/views/Guide.astro`). Hay que volver a medir la guía tras el despliegue.
+
+## Redirecciones
+
+Las 45 redirecciones de `vercel.json` se probaron desde Chrome: las 45 acaban en su destino exacto, con 200 y en un solo salto. La cabecera real que devolvía Vercel con `"permanent": true` es **308**, no 301. Google trata ambos como permanentes, pero la documentación decía 301, así que `vercel.json` usa ahora `"statusCode": 301` en las 45.
+
+Lección: en Vercel, `permanent: true` emite 308. Si se quiere 301 hay que declarar `statusCode: 301`.
