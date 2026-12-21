@@ -57,6 +57,8 @@ Las descripciones demasiado cortas o repetidas se sobrescriben en el objeto `DES
 | `figures.ts` | **Generado** por `scripts/apply-figures.mjs`. No editar a mano |
 | `figures.dims.json`, `product-images-ia.json`, `product-photos.json`, `videos.json` | Medidas de imagen y vídeos verificados |
 | `pages.ts` | Textos de las páginas informativas y legales |
+| `editorial/` | Capa editorial propia por página (`idioma:page.key`): secciones, preguntas frecuentes y, en `extra*.ts`, secciones añadidas. La pinta `src/components/Editorial.astro` y alimenta el JSON-LD `FAQPage` |
+| `seo-meta.ts` | Metadescripciones propias de 120–160 caracteres, por encima del texto por defecto |
 
 ### Validación del frontmatter (`src/content.config.ts`)
 

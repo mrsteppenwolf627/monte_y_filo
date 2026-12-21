@@ -16,6 +16,8 @@
     "test": "vitest run --maxWorkers=2",
     "printables": "node scripts/printables.mjs",
     "check:site": "node scripts/check-site.mjs",
+    "inventario": "python3 -I scripts/inventario-seo.py",
+    "inventario:check": "python3 -I scripts/inventario-seo.py --check",
     "indexnow": "node scripts/indexnow.mjs",
     "validate": "npm run type-check && npm run test && npm run build && npm run check:site"
   },

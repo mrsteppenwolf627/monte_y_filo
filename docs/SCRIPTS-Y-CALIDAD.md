@@ -14,6 +14,8 @@
 | `npm run printables` | Genera los PDF imprimibles de `public/descargas` |
 | `npm run ebooks` | Genera ebooks completos y muestras en PDF (requiere Chrome) |
 | `npm run indexnow` | Envía el sitemap de producción a IndexNow |
+| `npm run inventario` | Regenera `docs/INVENTARIO-SEO.md`, `.csv` y `.xlsx` desde `dist/client` (requiere build previo, Python 3, `beautifulsoup4` y `openpyxl`) |
+| `npm run inventario:check` | Igual, pero sale con error si queda alguna incidencia (fina, meta, título, canibalización) |
 
 ## Scripts de `/scripts`
 
@@ -22,6 +24,7 @@
 | `printables.mjs` | Genera PDF A4 con `pdf-lib` desde `content/downloads.ts` | Fecha fija para que los PDF sean reproducibles |
 | `ebooks.mjs` | Guías en español → HTML con tipografía incrustada → Chrome sin interfaz → PDF | Salida completa en `private/ebooks` (ignorada por git); muestra gratuita en `public/muestras` |
 | `check-site.mjs` | Revisa el HTML construido | Ver abajo |
+| `inventario-seo.py` | `python3 -I scripts/inventario-seo.py [--check]` | Lee el HTML construido y genera el inventario SEO. Keyword, intención y definición de cada URL salen de `scripts/inventario-seo.manual.json`; las URL nuevas reciben una keyword inferida del H1 que conviene revisar a mano |
 | `check-length.mjs` | Informe de palabras por guía; marca las que no llegan a 5.000 | Norma permanente |
 | `indexnow.mjs` | `SITE=https://dominio node scripts/indexnow.mjs` | Lee la clave de `public/<clave>.txt` |
 | `responsive.mjs` | Crea variantes `-640.webp` | Idempotente |
@@ -46,7 +49,11 @@ Trabaja sobre `dist/client` ya construido, sin levantar servidor. Falla (código
 
 Es la red de seguridad de cualquier cambio de arquitectura de URLs.
 
-## Pruebas (`tests/core.test.ts`)
+## Pruebas (`tests/`)
+
+`tests/seo-editorial.test.ts` comprueba que cada hub, subhub, directorio, herramienta y ebook tiene texto propio con preguntas frecuentes, que los enlaces internos de ese texto son rutas bien formadas, que no hay precios, que las metas de `content/seo-meta.ts` miden 120–160 y que el selector de cuchillo responde como describe su página.
+
+### Pruebas de lógica (`tests/core.test.ts`)
 
 Solo lógica pura, sin red: normativa de cuchillos (límites de longitud, automáticas, puñales), cálculo del ángulo de afilado, suma del peso de mochila, generación de rutas por idioma, validación de entradas de la API, y afiliación (etiqueta en todos los enlaces e ids de producto únicos). Los textos legales calculados por herramienta deben tener test.
 

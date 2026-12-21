@@ -23,7 +23,7 @@ const p = (id: string, name: string, what: string, forWho: string, check: string
 export const DIRECTORIES: Directory[] = [
   {
     id: "cuchillos-de-bushcraft", cluster: "cuchillos", sub: "bushcraft-y-monte",
-    title: "Cuchillos de bushcraft: modelos para mirar", description: "Selección de cuchillos de hoja fija para bushcraft y monte, con para quién encaja cada uno y qué comprobar antes de comprar.",
+    title: "Cuchillos de bushcraft: modelos para comparar", description: "Selección de cuchillos de hoja fija para bushcraft y monte, con para quién encaja cada uno y qué comprobar antes de comprar.",
     intro: "Cuchillos de hoja fija conocidos para trabajo de campamento. No es una clasificación ni los hemos probado: explicamos en qué se diferencian.",
     howTo: ["Hoja de unos 9 a 11 cm para controlar la talla.", "Bisel scandi si vas a trabajar madera y afilar en el campo.", "Funda que sujete bien el cuchillo boca abajo."],
     items: [
@@ -35,7 +35,7 @@ export const DIRECTORIES: Directory[] = [
   },
   {
     id: "cuchillos-de-supervivencia", cluster: "cuchillos", sub: "supervivencia",
-    title: "Cuchillos de supervivencia: modelos para mirar", description: "Cuchillos de supervivencia de hoja fija explicados uno a uno: uso, mantenimiento y qué comprobar antes de comprarlos.",
+    title: "Comprar un cuchillo de supervivencia: modelos de hoja fija", description: "Cuchillos de supervivencia de hoja fija explicados uno a uno: uso, mantenimiento y qué comprobar antes de comprarlos.",
     intro: "Aquí pesa más la robustez que la finura de corte. Lee antes la guía y la normativa.",
     howTo: ["Espiga completa.", "Un solo filo: un puñal de doble filo está prohibido en España.", "Funda segura y que se pueda fijar al equipo."],
     items: [
@@ -57,7 +57,7 @@ export const DIRECTORIES: Directory[] = [
   },
   {
     id: "cuchillos-de-cocina", cluster: "cuchillos", sub: "cocina",
-    title: "Cuchillos de cocina: opciones para mirar", description: "Cuchillo cebollero, santoku japonés, jamonero y juegos de cocina: para qué sirve cada uno y qué revisar antes de comprar.",
+    title: "Comprar cuchillos de cocina: modelos y qué comprobar", description: "Cuchillo cebollero, santoku japonés, jamonero y juegos de cocina: para qué sirve cada uno y qué revisar antes de comprar.",
     intro: "Con un cebollero, una puntilla y un cuchillo de sierra se cocina casi todo. El resto depende de lo que cortes.",
     howTo: ["Mango cómodo antes que un juego grande.", "Un acero que puedas afilar.", "No meterlos en el lavavajillas."],
     items: [
@@ -103,7 +103,7 @@ export const DIRECTORIES: Directory[] = [
   },
   {
     id: "material-de-fuego", cluster: "equipamiento-bushcraft", sub: "fuego",
-    title: "Material para encender fuego: modelos para mirar", description: "Ferrocerio, cerillas de tormenta y yesca preparada: qué llevar para encender y por qué conviene tener dos métodos.",
+    title: "Comprar ferrocerio y cerillas de tormenta: modelos", description: "Ferrocerio, cerillas de tormenta y yesca preparada: qué llevar para encender y por qué conviene tener dos métodos.",
     intro: "Lleva siempre dos formas de encender y comprueba si en tu zona se puede hacer fuego.",
     howTo: ["Un mechero como método principal.", "Ferrocerio o cerillas de reserva.", "Yesca seca en bolsa estanca."],
     items: [
@@ -123,7 +123,7 @@ export const DIRECTORIES: Directory[] = [
   },
   {
     id: "tiendas-de-campana", cluster: "equipamiento-acampada", sub: "tiendas",
-    title: "Tiendas de campaña: modelos para mirar", description: "Tiendas de campaña ligeras y familiares: cuántas plazas elegir, peso, montaje y qué revisar antes de comprar.",
+    title: "Comprar una tienda de campaña: modelos para comparar", description: "Tiendas de campaña ligeras y familiares: cuántas plazas elegir, peso, montaje y qué revisar antes de comprar.",
     intro: "Las plazas indicadas suelen ir justas: cuenta una más si quieres guardar equipo dentro.",
     howTo: ["Peso, si vas a cargarla andando.", "Doble techo para evitar condensación.", "Columna de agua declarada por el fabricante."],
     items: [
@@ -134,7 +134,7 @@ export const DIRECTORIES: Directory[] = [
   },
   {
     id: "sacos-de-dormir", cluster: "equipamiento-acampada", sub: "sacos",
-    title: "Sacos de dormir: opciones para mirar", description: "Sacos de dormir de fibra y de plumón: cómo leer la temperatura de confort y cuál encaja según la estación.",
+    title: "Comprar un saco de dormir: modelos y qué comprobar", description: "Sacos de dormir de fibra y de plumón: cómo leer la temperatura de confort y cuál encaja según la estación.",
     intro: "Fíjate en la temperatura de confort, no en la extrema.",
     howTo: ["Confort por debajo de la mínima prevista.", "Fibra si hay humedad; plumón si prima el peso.", "Esterilla: sin ella el saco no basta."],
     items: [
@@ -156,7 +156,7 @@ export const DIRECTORIES: Directory[] = [
   },
   {
     id: "hamacas-y-tarps", cluster: "equipamiento-acampada", sub: "hamacas-y-vivac",
-    title: "Hamacas, tarps y fundas de vivac", description: "Hamacas, tarps y fundas de vivac para dormir fuera: en qué se diferencian y qué comprobar de cada uno.",
+    title: "Comprar hamacas, tarps y fundas de vivac: modelos", description: "Hamacas, tarps y fundas de vivac para dormir fuera: en qué se diferencian y qué comprobar de cada uno.",
     intro: "Antes de dormir fuera, confirma que el vivac está permitido en ese lugar y esa fecha.",
     howTo: ["Cinchas anchas para no dañar el árbol.", "Tarp más largo que la hamaca.", "Funda de vivac transpirable."],
     items: [

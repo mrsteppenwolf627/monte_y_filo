@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import { guideHref, dirHref } from "../lib/urls";
 import Base from "../layouts/Base.astro";
 import Crumbs from "../components/Crumbs.astro";
@@ -27,7 +29,7 @@ const options = locale === "es" ? ALL_PRODUCTS.filter((p) => p.type && p.steelKi
 const app = { "@context": "https://schema.org", "@type": "WebApplication", name: meta.title, description: meta.description, url: absolute(page.path), applicationCategory: "UtilitiesApplication", operatingSystem: "Web", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } };
 ---
 
-<Base page={page} locale={locale} jsonld={[app, crumbsLd(crumbs)]}>
+<Base page={page} locale={locale} jsonld={[app, crumbsLd(crumbs), ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{meta.title}</h1>
@@ -41,6 +43,7 @@ const app = { "@context": "https://schema.org", "@type": "WebApplication", name:
       {id === "knife-selector" && <KnifeSelector client:load locale={locale} options={options} />}
     </div>
   </div>
+  <Editorial page={page} />
   {guides.length > 0 && <Strip heading={t.guide.related} items={guides.map((g) => ({ href: guideHref(g), label: clusterName(g.cluster, locale), title: g.title }))} />}
 </Base>
 

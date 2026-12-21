@@ -1,0 +1,522 @@
+{
+ "/": {
+  "kw": "bushcraft españa",
+  "intent": "Navegacional (marca)",
+  "def": "Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por la marca, no por términos genéricos."
+ },
+ "/guias": {
+  "kw": "guías de bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de todas las guías. Reparte autoridad entre temas y sirve de punto de entrada para «guías de bushcraft»."
+ },
+ "/herramientas": {
+  "kw": "herramientas bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de herramientas interactivas (calculadoras y comprobadores). Ataca «herramientas bushcraft» con enlaces a cada herramienta."
+ },
+ "/descargas": {
+  "kw": "descargas gratis bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de PDF gratuitos para imprimir. Ataca búsquedas de descarga gratuita y captura registros de afilado y listas."
+ },
+ "/equipo": {
+  "kw": "directorios de material bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de directorios de material (modelos para comparar). Ataca búsquedas de compra de equipo."
+ },
+ "/ebooks": {
+  "kw": "ebooks de cuchillos y bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de ebooks en PDF de pago con muestra gratuita. Ataca búsquedas de manuales de afilado y bushcraft."
+ },
+ "/consejos-bushcraft": {
+  "kw": "consejos de bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Hub del tema «Consejos». Agrupa sus subtemas y ataca el término general «consejos de bushcraft»."
+ },
+ "/cuchillos": {
+  "kw": "cuchillos y navajas",
+  "intent": "Navegacional / categoría",
+  "def": "Hub del tema «Cuchillos». Agrupa sus subtemas y ataca el término general «cuchillos y navajas»."
+ },
+ "/equipamiento-acampada": {
+  "kw": "equipo de acampada",
+  "intent": "Navegacional / categoría",
+  "def": "Hub del tema «Equipo de acampada». Agrupa sus subtemas y ataca el término general «equipo de acampada»."
+ },
+ "/equipamiento-bushcraft": {
+  "kw": "equipamiento de bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Hub del tema «Equipo de bushcraft». Agrupa sus subtemas y ataca el término general «equipamiento de bushcraft»."
+ },
+ "/consejos-bushcraft/fuego-y-refugio": {
+  "kw": "fuego y refugio en bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Fuego y refugio» dentro de Consejos. Ataca «fuego y refugio en bushcraft» y enlaza las guías satélite del subtema."
+ },
+ "/consejos-bushcraft/iniciacion": {
+  "kw": "iniciación al bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Iniciación» dentro de Consejos. Ataca «iniciación al bushcraft» y enlaza las guías satélite del subtema."
+ },
+ "/consejos-bushcraft/seguridad": {
+  "kw": "seguridad y supervivencia en el monte",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Seguridad» dentro de Consejos. Ataca «seguridad y supervivencia en el monte» y enlaza las guías satélite del subtema."
+ },
+ "/cuchillos/aceros-y-afilado": {
+  "kw": "aceros y afilado de cuchillos",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Aceros y afilado» dentro de Cuchillos. Ataca «aceros y afilado de cuchillos» y enlaza las guías satélite del subtema."
+ },
+ "/cuchillos/bushcraft-y-monte": {
+  "kw": "cuchillos de bushcraft y de monte",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Bushcraft y monte» dentro de Cuchillos. Ataca «cuchillos de bushcraft y de monte» y enlaza las guías satélite del subtema."
+ },
+ "/cuchillos/cocina": {
+  "kw": "tipos de cuchillos de cocina",
+  "intent": "Navegacional / categoría",
+  "def": "Subhub de categoría: mapa de «cuchillos de cocina» (tipos, criterios que se repiten y normas) que deriva a la guía de elección y al directorio de modelos. Compite por «tipos de cuchillos de cocina» y no por la pregunta de la guía ni por la compra."
+ },
+ "/cuchillos/navajas": {
+  "kw": "navajas y multiusos para el campo",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Navajas» dentro de Cuchillos. Ataca «navajas y multiusos para el campo» y enlaza las guías satélite del subtema."
+ },
+ "/cuchillos/normativa": {
+  "kw": "normativa de cuchillos y navajas en España",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Normativa» dentro de Cuchillos. Ataca «normativa de cuchillos y navajas en España» y enlaza las guías satélite del subtema."
+ },
+ "/cuchillos/supervivencia": {
+  "kw": "cuchillos de supervivencia",
+  "intent": "Navegacional / categoría",
+  "def": "Subhub de categoría: mapa de «cuchillos de supervivencia» (tipos, criterios que se repiten y normas) que deriva a la guía de elección y al directorio de modelos. Compite por «cuchillos de supervivencia» y no por la pregunta de la guía ni por la compra."
+ },
+ "/equipamiento-acampada/hamacas-y-vivac": {
+  "kw": "hamacas, tarps y vivac",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Hamacas y vivac» dentro de Equipo de acampada. Ataca «hamacas, tarps y vivac» y enlaza las guías satélite del subtema."
+ },
+ "/equipamiento-acampada/hornillos": {
+  "kw": "hornillos y cocina de acampada",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Hornillos» dentro de Equipo de acampada. Ataca «hornillos y cocina de acampada» y enlaza las guías satélite del subtema."
+ },
+ "/equipamiento-acampada/sacos-de-dormir": {
+  "kw": "tipos de sacos de dormir",
+  "intent": "Navegacional / categoría",
+  "def": "Subhub de categoría: mapa de «sacos de dormir» (tipos, criterios que se repiten y normas) que deriva a la guía de elección y al directorio de modelos. Compite por «tipos de sacos de dormir» y no por la pregunta de la guía ni por la compra."
+ },
+ "/equipamiento-acampada/tiendas-de-campana": {
+  "kw": "tipos de tiendas de campaña",
+  "intent": "Navegacional / categoría",
+  "def": "Subhub de categoría: mapa de «tiendas de campaña» (tipos, criterios que se repiten y normas) que deriva a la guía de elección y al directorio de modelos. Compite por «tipos de tiendas de campaña» y no por la pregunta de la guía ni por la compra."
+ },
+ "/equipamiento-bushcraft/agua": {
+  "kw": "agua en la montaña",
+  "intent": "Navegacional / categoría",
+  "def": "Subhub del tema «Agua»: reparte entre cuánta agua llevar, fuentes, tratamiento y filtros portátiles. Compite por «agua en la montaña» como categoría y deriva a la guía y al directorio de filtros."
+ },
+ "/equipamiento-bushcraft/hachas-y-sierras": {
+  "kw": "hachas y sierras para bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Hachas y sierras» dentro de Equipo de bushcraft. Ataca «hachas y sierras para bushcraft» y enlaza las guías satélite del subtema."
+ },
+ "/equipamiento-bushcraft/material-de-fuego": {
+  "kw": "material de fuego para bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Subhub de categoría: ferrocerio, cerillas de tormenta, mecheros y yesca, con la regla de los tres métodos y la comprobación legal previa. Compite por «material de fuego para bushcraft»."
+ },
+ "/equipamiento-bushcraft/mochilas": {
+  "kw": "mochilas de montaña y bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «Mochilas» dentro de Equipo de bushcraft. Ataca «mochilas de montaña y bushcraft» y enlaza las guías satélite del subtema."
+ },
+ "/cuchillos/aceros-y-afilado/directorio": {
+  "kw": "piedras de afilar y afiladores",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de aceros y afilado: productos para comparar. Ataca la búsqueda comercial «piedras de afilar y afiladores»."
+ },
+ "/cuchillos/bushcraft-y-monte/directorio": {
+  "kw": "cuchillos de bushcraft",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de bushcraft y monte: productos para comparar. Ataca la búsqueda comercial «cuchillos de bushcraft»."
+ },
+ "/cuchillos/cocina/directorio": {
+  "kw": "comprar cuchillos de cocina",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de la categoría: compara modelos concretos (para quién encaja, qué comprobar) con enlaces de afiliación. Compite por «comprar cuchillos de cocina», con intención de compra, no por la guía."
+ },
+ "/cuchillos/navajas/directorio": {
+  "kw": "navajas y multiusos para senderismo",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de navajas: productos para comparar. Ataca la búsqueda comercial «navajas y multiusos para senderismo»."
+ },
+ "/cuchillos/supervivencia/directorio": {
+  "kw": "comprar cuchillo de supervivencia",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de la categoría: compara modelos concretos (para quién encaja, qué comprobar) con enlaces de afiliación. Compite por «comprar cuchillo de supervivencia», con intención de compra, no por la guía."
+ },
+ "/equipamiento-acampada/hamacas-y-vivac/directorio": {
+  "kw": "comprar hamaca de camping",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos: hamaca, tarp y funda de vivac, con lo que suele faltar para dormir colgado. Compite por «comprar hamaca de camping», con intención de compra."
+ },
+ "/equipamiento-acampada/hornillos/directorio": {
+  "kw": "hornillos de camping",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de hornillos: productos para comparar. Ataca la búsqueda comercial «hornillos de camping»."
+ },
+ "/equipamiento-acampada/sacos-de-dormir/directorio": {
+  "kw": "comprar saco de dormir",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de la categoría: compara modelos concretos (para quién encaja, qué comprobar) con enlaces de afiliación. Compite por «comprar saco de dormir», con intención de compra, no por la guía."
+ },
+ "/equipamiento-acampada/tiendas-de-campana/directorio": {
+  "kw": "comprar tienda de campaña",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de la categoría: compara modelos concretos (para quién encaja, qué comprobar) con enlaces de afiliación. Compite por «comprar tienda de campaña», con intención de compra, no por la guía."
+ },
+ "/equipamiento-bushcraft/agua/directorio": {
+  "kw": "filtros de agua portátiles",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de agua: productos para comparar. Ataca la búsqueda comercial «filtros de agua portátiles»."
+ },
+ "/equipamiento-bushcraft/hachas-y-sierras/directorio": {
+  "kw": "hachas y sierras plegables",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de hachas y sierras: productos para comparar. Ataca la búsqueda comercial «hachas y sierras plegables»."
+ },
+ "/equipamiento-bushcraft/material-de-fuego/directorio": {
+  "kw": "comprar ferrocerio y cerillas de tormenta",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos: ferrocerio y cerillas de tormenta como respaldo del mechero. Compite por «comprar ferrocerio y cerillas de tormenta», con intención de compra."
+ },
+ "/equipamiento-bushcraft/mochilas/directorio": {
+  "kw": "mochilas de montaña",
+  "intent": "Comercial (investigación de compra)",
+  "def": "Directorio de modelos de mochilas: productos para comparar. Ataca la búsqueda comercial «mochilas de montaña»."
+ },
+ "/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego": {
+  "kw": "cómo hacer fuego en el campo (cuando está permitido)",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego en el campo (cuando está permitido)». 5508 palabras, 6 preguntas frecuentes, 4 vídeos, 3 fuentes citadas."
+ },
+ "/consejos-bushcraft/fuego-y-refugio/como-montar-un-tarp": {
+  "kw": "cómo montar un tarp",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Fuego y refugio» (Consejos). Responde a «cómo montar un tarp». 5444 palabras, 4 preguntas frecuentes, 5 vídeos, 1 fuentes citadas."
+ },
+ "/consejos-bushcraft/fuego-y-refugio/hacer-fuego-sin-mechero": {
+  "kw": "cómo hacer fuego sin mechero",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego sin mechero». 5473 palabras, 5 preguntas frecuentes, 2 vídeos, 3 fuentes citadas."
+ },
+ "/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada": {
+  "kw": "nudos de acampada",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acampada». 5367 palabras, 4 preguntas frecuentes, 5 vídeos, 1 fuentes citadas."
+ },
+ "/consejos-bushcraft/fuego-y-refugio/pedernal-ferrocerio": {
+  "kw": "pedernal (ferrocerio)",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Fuego y refugio» (Consejos). Responde a «pedernal (ferrocerio)». 5421 palabras, 4 preguntas frecuentes, 3 vídeos, 2 fuentes citadas."
+ },
+ "/consejos-bushcraft/iniciacion/bushcraft-para-principiantes": {
+  "kw": "bushcraft para principiantes",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para principiantes». 5400 palabras, 5 preguntas frecuentes, 4 vídeos, 3 fuentes citadas."
+ },
+ "/consejos-bushcraft/iniciacion/que-es-el-bushcraft": {
+  "kw": "qué es el bushcraft y en qué se diferencia",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Iniciación» (Consejos). Responde a «qué es el bushcraft y en qué se diferencia». 5540 palabras, 5 preguntas frecuentes, 2 vídeos, 1 fuentes citadas."
+ },
+ "/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana": {
+  "kw": "botiquín y seguridad en montaña",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y seguridad en montaña». 5390 palabras, 4 preguntas frecuentes, 3 vídeos, 5 fuentes citadas."
+ },
+ "/consejos-bushcraft/seguridad/kit-de-supervivencia": {
+  "kw": "kit de supervivencia para el monte",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Seguridad» (Consejos). Responde a «kit de supervivencia para el monte». 5406 palabras, 5 preguntas frecuentes, 3 vídeos, 2 fuentes citadas."
+ },
+ "/cuchillos/aceros-y-afilado/acero-damasco": {
+  "kw": "cuchillos de acero damasco",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Aceros y afilado» (Cuchillos). Responde a «cuchillos de acero damasco». 5554 palabras, 5 preguntas frecuentes, 3 vídeos, 3 fuentes citadas."
+ },
+ "/cuchillos/aceros-y-afilado/como-afilar-un-cuchillo": {
+  "kw": "cómo afilar un cuchillo con piedra",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Aceros y afilado» (Cuchillos). Responde a «cómo afilar un cuchillo con piedra». 5665 palabras, 7 preguntas frecuentes, 5 vídeos, 5 fuentes citadas."
+ },
+ "/cuchillos/aceros-y-afilado/piedras-de-afilar": {
+  "kw": "piedras de afilar",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Aceros y afilado» (Cuchillos). Responde a «piedras de afilar». 5393 palabras, 4 preguntas frecuentes, 3 vídeos, 3 fuentes citadas."
+ },
+ "/cuchillos/bushcraft-y-monte/aceros-para-cuchillos": {
+  "kw": "aceros para cuchillos de monte",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «aceros para cuchillos de monte». 5365 palabras, 5 preguntas frecuentes, 3 vídeos, 3 fuentes citadas."
+ },
+ "/cuchillos/bushcraft-y-monte/cuchillo-bushcraft-como-elegirlo": {
+  "kw": "cuchillo bushcraft",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo bushcraft». 5565 palabras, 6 preguntas frecuentes, 3 vídeos, 3 fuentes citadas."
+ },
+ "/cuchillos/bushcraft-y-monte/cuchillo-de-monte": {
+  "kw": "cuchillo de monte",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo de monte». 5365 palabras, 4 preguntas frecuentes, 2 vídeos, 1 fuentes citadas."
+ },
+ "/cuchillos/cocina/cuchillo-jamonero": {
+  "kw": "cuchillo jamonero",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Cocina» (Cuchillos). Responde a «cuchillo jamonero». 5531 palabras, 6 preguntas frecuentes, 3 vídeos, 1 fuentes citadas."
+ },
+ "/cuchillos/cocina/cuchillo-japones": {
+  "kw": "cuchillo japonés",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Cocina» (Cuchillos). Responde a «cuchillo japonés». 5367 palabras, 5 preguntas frecuentes, 2 vídeos, 2 fuentes citadas."
+ },
+ "/cuchillos/cocina/cuchillos-de-cocina": {
+  "kw": "qué cuchillos de cocina necesito",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Guía pilar de la categoría. Responde a «qué cuchillos de cocina necesito» con criterios detallados, tablas y preguntas frecuentes; es la página informativa, no la de compra."
+ },
+ "/cuchillos/navajas/navaja-para-senderismo": {
+  "kw": "navaja para senderismo",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Navajas» (Cuchillos). Responde a «navaja para senderismo». 5407 palabras, 5 preguntas frecuentes, 2 vídeos, 2 fuentes citadas."
+ },
+ "/cuchillos/normativa/cuchillos-y-navajas-que-dice-la-ley": {
+  "kw": "cuchillos y navajas en España",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Normativa» (Cuchillos). Responde a «cuchillos y navajas en España». 5882 palabras, 6 preguntas frecuentes, 5 vídeos, 4 fuentes citadas."
+ },
+ "/cuchillos/supervivencia/cuchillo-de-supervivencia": {
+  "kw": "qué debe tener un cuchillo de supervivencia",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Guía pilar de la categoría. Responde a «qué debe tener un cuchillo de supervivencia» con criterios detallados, tablas y preguntas frecuentes; es la página informativa, no la de compra."
+ },
+ "/equipamiento-acampada/hamacas-y-vivac/hamaca-de-camping": {
+  "kw": "hamaca de camping",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Satélite del subtema «Hamacas y vivac» (Equipo de acampada). Responde a «hamaca de camping». 5331 palabras, 5 preguntas frecuentes, 3 vídeos, 1 fuentes citadas."
+ },
+ "/equipamiento-acampada/hamacas-y-vivac/vivac-para-principiantes": {
+  "kw": "vivac para principiantes",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Hamacas y vivac» (Equipo de acampada). Responde a «vivac para principiantes». 5394 palabras, 5 preguntas frecuentes, 3 vídeos, 3 fuentes citadas."
+ },
+ "/equipamiento-acampada/hornillos/hornillo-de-camping": {
+  "kw": "hornillo de camping",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Hornillos» (Equipo de acampada). Responde a «hornillo de camping». 5363 palabras, 6 preguntas frecuentes, 4 vídeos, 1 fuentes citadas."
+ },
+ "/equipamiento-acampada/sacos-de-dormir/saco-de-dormir-temperaturas": {
+  "kw": "temperatura de confort de un saco de dormir",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Guía pilar de la categoría. Responde a «temperatura de confort de un saco de dormir» con criterios detallados, tablas y preguntas frecuentes; es la página informativa, no la de compra."
+ },
+ "/equipamiento-acampada/tiendas-de-campana/tienda-de-campana-como-elegirla": {
+  "kw": "cómo elegir una tienda de campaña",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Guía pilar de la categoría. Responde a «cómo elegir una tienda de campaña» con criterios detallados, tablas y preguntas frecuentes; es la página informativa, no la de compra."
+ },
+ "/equipamiento-bushcraft/agua/agua-en-la-montana": {
+  "kw": "cuánta agua llevar a la montaña",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Guía pilar del agua. Responde a «cuánta agua llevar a la montaña» y a cómo potabilizarla (filtro, desinfección, hervido), con deshidratación y planificación de ruta."
+ },
+ "/equipamiento-bushcraft/hachas-y-sierras/hacha-bushcraft": {
+  "kw": "hacha para bushcraft o sierra plegable",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Hachas y sierras» (Equipo de bushcraft). Responde a «hacha para bushcraft o sierra plegable». 5385 palabras, 5 preguntas frecuentes, 3 vídeos, 2 fuentes citadas."
+ },
+ "/equipamiento-bushcraft/mochilas/lista-mochila-de-montana": {
+  "kw": "lista para la mochila de montaña (un día y con noche fuera)",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar del subtema «Mochilas» (Equipo de bushcraft). Responde a «lista para la mochila de montaña (un día y con noche fuera)». 5432 palabras, 4 preguntas frecuentes, 5 vídeos, 2 fuentes citadas."
+ },
+ "/herramientas/angulo-de-afilado": {
+  "kw": "calculadora ángulo de afilado",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «calculadora ángulo de afilado». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/herramientas/comprobador-de-navaja": {
+  "kw": "comprobador de navajas",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «comprobador de navajas». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/herramientas/peso-de-mochila": {
+  "kw": "peso de mochila",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «peso de mochila». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/herramientas/selector-de-cuchillo": {
+  "kw": "selector de cuchillo",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «selector de cuchillo». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/ebooks/bushcraft-desde-cero": {
+  "kw": "bushcraft desde cero (ebook)",
+  "intent": "Transaccional (producto digital)",
+  "def": "Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y convierte visitas de guías en venta."
+ },
+ "/ebooks/manual-de-afilado": {
+  "kw": "manual de afilado de cuchillos (ebook)",
+  "intent": "Transaccional (producto digital)",
+  "def": "Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y convierte visitas de guías en venta."
+ },
+ "/afiliados": {
+  "kw": "afiliación",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/aviso-legal": {
+  "kw": "aviso legal",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/cookies": {
+  "kw": "política de cookies",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/privacidad": {
+  "kw": "privacidad",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/sobre": {
+  "kw": "sobre la web",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/404": {
+  "kw": "página no encontrada · Page not found",
+  "intent": "Navegacional / legal",
+  "def": "Página de utilidad fuera del índice de Google (buscador interno o 404). Correcta como noindex."
+ },
+ "/buscar": {
+  "kw": "buscar en el sitio",
+  "intent": "Navegacional / legal",
+  "def": "Página de utilidad fuera del índice de Google (buscador interno o 404). Correcta como noindex."
+ },
+ "/en": {
+  "kw": "bushcraft españa (marca)",
+  "intent": "Navegacional / categoría",
+  "def": "Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por la marca, no por términos genéricos."
+ },
+ "/en/guides": {
+  "kw": "bushcraft guides",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de todas las guías. Reparte autoridad entre temas y sirve de punto de entrada para «guías de bushcraft»."
+ },
+ "/en/tools": {
+  "kw": "bushcraft tools",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de herramientas interactivas (calculadoras y comprobadores). Ataca «herramientas bushcraft» con enlaces a cada herramienta."
+ },
+ "/en/downloads": {
+  "kw": "free bushcraft downloads",
+  "intent": "Navegacional / categoría",
+  "def": "Índice de PDF gratuitos para imprimir. Ataca búsquedas de descarga gratuita y captura registros de afilado y listas."
+ },
+ "/en/bushcraft-tips": {
+  "kw": "bushcraft tips",
+  "intent": "Navegacional / categoría",
+  "def": "Hub del tema «Tips». Agrupa sus subtemas y ataca el término general «bushcraft tips»."
+ },
+ "/en/knives": {
+  "kw": "knives guides",
+  "intent": "Navegacional / categoría",
+  "def": "Hub del tema «Knives». Agrupa sus subtemas y ataca el término general «knives guides»."
+ },
+ "/en/bushcraft-tips/getting-started": {
+  "kw": "getting started with bushcraft",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «getting-started» dentro de Tips. Ataca «getting started with bushcraft» y enlaza las guías satélite del subtema."
+ },
+ "/en/knives/bushcraft": {
+  "kw": "bushcraft knives",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «bushcraft» dentro de Knives. Ataca «bushcraft knives» y enlaza las guías satélite del subtema."
+ },
+ "/en/knives/sharpening": {
+  "kw": "steel and sharpening",
+  "intent": "Navegacional / categoría",
+  "def": "Subtema «sharpening» dentro de Knives. Ataca «steel and sharpening» y enlaza las guías satélite del subtema."
+ },
+ "/en/bushcraft-tips/getting-started/bushcraft-for-beginners": {
+  "kw": "bushcraft for beginners",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar guide (English) for «Iniciación». Targets «bushcraft for beginners». 5343 words, 5 FAQs, 4 videos, 3 sources."
+ },
+ "/en/knives/bushcraft/how-to-choose-a-bushcraft-knife": {
+  "kw": "how to choose a bushcraft knife without overpaying",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar guide (English) for «Bushcraft y monte». Targets «how to choose a bushcraft knife without overpaying». 5576 words, 6 FAQs, 3 videos, 3 sources."
+ },
+ "/en/knives/sharpening/how-to-sharpen-a-knife": {
+  "kw": "how to sharpen a knife on a stone",
+  "intent": "Informacional (cómo / qué)",
+  "def": "Pilar guide (English) for «Aceros y afilado». Targets «how to sharpen a knife on a stone». 5671 words, 7 FAQs, 5 videos, 5 sources."
+ },
+ "/en/tools/knife-selector": {
+  "kw": "knife selector",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «knife selector». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/en/tools/pack-weight": {
+  "kw": "pack weight and checklist",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «pack weight and checklist». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/en/tools/sharpening-angle": {
+  "kw": "sharpening angle calculator",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «sharpening angle calculator». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/en/tools/spanish-knife-law-checker": {
+  "kw": "spanish knife law checker",
+  "intent": "Funcional (herramienta)",
+  "def": "Herramienta interactiva que responde a «spanish knife law checker». Atrae búsquedas de uso directo y enlaza la guía relacionada."
+ },
+ "/en/about": {
+  "kw": "about",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/en/affiliates": {
+  "kw": "affiliate disclosure",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/en/cookies": {
+  "kw": "cookie policy",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/en/legal-notice": {
+  "kw": "legal notice",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/en/privacy": {
+  "kw": "privacy",
+  "intent": "Navegacional / legal",
+  "def": "Página legal o informativa obligatoria. No compite por tráfico; sirve para confianza y cumplimiento."
+ },
+ "/en/search": {
+  "kw": "search the site",
+  "intent": "Navegacional / legal",
+  "def": "Página de utilidad fuera del índice de Google (buscador interno o 404). Correcta como noindex."
+ }
+}

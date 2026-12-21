@@ -1,4 +1,6 @@
 ---
+import Editorial from "../components/Editorial.astro";
+import { faqLd } from "../lib/pages";
 import { guideHref, dirHref, fichaHref } from "../lib/urls";
 import { fichasOf } from "../../content/fichas";
 import Cover from "../components/Cover.astro";
@@ -37,7 +39,7 @@ const es = locale === "es";
 const follow = cluster.subs.filter((x) => x.id !== subId);
 ---
 
-<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list]}>
+<Base page={page} locale={locale} jsonld={[crumbsLd(crumbs), list, ...faqLd(page)]}>
   <Crumbs items={crumbs} />
   <section class="grid intro">
     <h1 class="display">{text.title}</h1>
@@ -48,6 +50,7 @@ const follow = cluster.subs.filter((x) => x.id !== subId);
     {cluster.subs.map((s) => <p class="tick"><a class="category" href={s.path} aria-current={s.id === subId ? "page" : undefined}>{s.text.name}</a></p>)}
   </nav>
   <Cards items={items} />
+  <Editorial page={page} />
   {es && subId && fichasOf(clusterId as any, subId).length > 0 && <Strip heading="Fichas de modelos" items={fichasOf(clusterId as any, subId).map((f) => ({ href: fichaHref(f), label: f.brand, title: f.name, text: f.cmp.key.join(": ") }))} />}
   {dirs.length > 0 && <Strip heading={es ? "Directorios de material" : "Directories"} items={dirs.map((d) => ({ href: dirHref(d), label: `${d.items.length} modelos`, title: d.title, text: d.intro }))} />}
   {tools.length > 0 && <Strip heading={t.home.tools} items={tools.map((tool) => ({ href: path(locale, "tools", TOOLS[tool][locale].slug), label: cluster.text.name, title: TOOLS[tool][locale].title }))} />}

@@ -9,6 +9,8 @@ import { FICHAS } from "../../content/fichas";
 import { EBOOKS } from "../../content/ebooks";
 import { INFO, type InfoId } from "../../content/pages";
 import { SITE } from "../config/site";
+import { editorialFor } from "../../content/editorial";
+import { META } from "../../content/seo-meta";
 
 /** Registro único de páginas públicas: de aquí salen las rutas, sitemap, hreflang, cambio de idioma y llms.txt. */
 export interface PageRef { key: string; locale: Locale; path: string; title: string; description: string; updated: string }
@@ -51,7 +53,7 @@ export async function allPages(): Promise<PageRef[]> {
       ...(Object.keys(INFO) as InfoId[]).map((id) => ref(`info:${id}`, path(locale, id), INFO[id][locale].title, INFO[id][locale].body[0])),
     ];
   }));
-  return perLocale.flat().map((pg) => (DESC[`${pg.locale}:${pg.key}`] ? { ...pg, description: DESC[`${pg.locale}:${pg.key}`] } : pg));
+  return perLocale.flat().map((pg) => (META[`${pg.locale}:${pg.key}`] ?? DESC[`${pg.locale}:${pg.key}`] ? { ...pg, description: META[`${pg.locale}:${pg.key}`] ?? DESC[`${pg.locale}:${pg.key}`] } : pg));
 }
 
 /** Descripciones propias (120-160 caracteres) para páginas cuyo texto por defecto es corto o repite el de la portada. */
@@ -87,3 +89,9 @@ export const crumbsLd = (items: { name: string; path: string }[]) => ({
 /** Migas simples de una página de primer nivel: Inicio > esta página. */
 export const topCrumbs = (page: PageRef) => [{ name: SITE.name, path: locale0(page) }, { name: page.title, path: page.path }];
 const locale0 = (page: PageRef) => (page.locale === "es" ? "/" : `/${page.locale}`);
+
+/** JSON-LD FAQPage con las preguntas de la capa editorial de la página (si las tiene). */
+export function faqLd(page: PageRef) {
+  const faq = editorialFor(page.locale, page.key)?.faq;
+  return faq && faq.length ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*/g, "") } })) }] : [];
+}

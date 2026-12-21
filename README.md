@@ -13,7 +13,7 @@ Este README resume **cómo está hecha** la web. No describe su contenido editor
 | [docs/SCRIPTS-Y-CALIDAD.md](docs/SCRIPTS-Y-CALIDAD.md) | Scripts de `/scripts`, tests, puerta de calidad `check:site`, build |
 | [docs/FLUJO-DE-TRABAJO.md](docs/FLUJO-DE-TRABAJO.md) | Cómo se despliega y cómo se trabaja, incluidas las trampas de entorno |
 | [docs/GUIA-NUEVA-WEB.md](docs/GUIA-NUEVA-WEB.md) | Guía genérica y reutilizable para construir una web nueva con este flujo y sus correcciones |
-| [docs/INVENTARIO-SEO.md](docs/INVENTARIO-SEO.md) | Inventario SEO de todas las URLs (keyword, intención, puntos a mejorar); versión filtrable en `docs/inventario-seo.xlsx` y `.csv`. Se actualiza en el mismo commit al crear guías o subtemas |
+| [docs/INVENTARIO-SEO.md](docs/INVENTARIO-SEO.md) | Inventario SEO de todas las URLs (keyword, intención, puntos a mejorar); versión filtrable en `docs/inventario-seo.xlsx` y `.csv`. Se regenera con `npm run inventario` (script `scripts/inventario-seo.py`) en el mismo commit al crear guías, fichas o subtemas, o al cambiar títulos y metas |
 | [docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md](docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md) | Regla de actualización y lista de comprobación |
 
 ## Stack
@@ -45,6 +45,8 @@ npm run validate   # type-check + tests + build + check:site
 astro.config.mjs        Configuración de Astro, adaptador, fuentes, alias (@, @content)
 vercel.json             Cabeceras de seguridad y caché, y las redirecciones 301 permanentes
 content/                Datos y contenido: clusters, productos, ebooks, guías MDX, figuras, vídeos
+  editorial/            Texto propio de hubs, subhubs, directorios, herramientas, ebooks e índices (ES y EN)
+  seo-meta.ts           Metadescripciones propias (120–160 caracteres)
   guides/{es,en}/*.mdx  Una guía por archivo; el frontmatter se valida en src/content.config.ts
 src/config/             site.ts (identidad) y monetization.ts (afiliación)
 src/i18n/               routes.ts (segmentos de URL por idioma) y dict.ts (textos de interfaz)
@@ -52,8 +54,8 @@ src/lib/                pages.ts (registro de páginas), urls.ts, checkout.ts, s
 src/pages/              [...path].astro (ruta única), sitemap, robots, llms.txt, índice de búsqueda, /api
 src/views/              Una vista por tipo de página (Guide, Hub, Directory, Ebook…)
 src/components/         Piezas reutilizables y herramientas React (components/tools)
-scripts/                Utilidades de línea de comandos (ver docs/SCRIPTS-Y-CALIDAD.md)
-tests/core.test.ts      Pruebas de lógica pura
+scripts/                Utilidades de línea de comandos (ver docs/SCRIPTS-Y-CALIDAD.md), incluido el generador del inventario SEO
+tests/                  core.test.ts (lógica pura), fichas.test.ts y seo-editorial.test.ts (capa editorial y metas)
 supabase/migrations/    Esquema SQL para métricas y suscriptores
 public/                 Estáticos: imágenes, PDF de descargas y muestras, archivos de verificación
 ```
