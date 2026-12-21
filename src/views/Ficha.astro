@@ -1,0 +1,137 @@
+---
+import { guideHref, dirHref, fichaHref } from "../lib/urls";
+import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import Strip from "../components/Strip.astro";
+import { SITE } from "../config/site";
+import { path } from "../i18n/routes";
+import { dict } from "../i18n/dict";
+import { getGuides } from "../lib/content";
+import { absolute, crumbsLd, tree, type PageRef } from "../lib/pages";
+import { findFicha } from "../../content/fichas";
+import { DIRECTORIES } from "../../content/products";
+import { TOOLS } from "../../content/tools";
+import { amazonUrl, affiliateActive } from "../lib/affiliate";
+
+interface Props { page: PageRef; id: string }
+const { page, id } = Astro.props;
+const locale = "es" as const;
+const f = findFicha(id)!;
+const hub = (await tree(locale)).find((c) => c.id === f.cluster)!;
+const sub = hub.subs.find((s) => s.id === f.sub)!;
+const crumbs = [{ name: SITE.name, path: path(locale) }, { name: hub.text.name, path: hub.path }, { name: sub.text.name, path: sub.path }, { name: `${f.brand} ${f.name}`, path: page.path }];
+const all = await getGuides(locale);
+const guides = f.guides.map((k) => all.find((g) => g.key === k)).filter((g) => g !== undefined);
+const directory = DIRECTORIES.find((d) => d.cluster === f.cluster && d.sub === f.sub);
+const tool = f.tool ? TOOLS[f.tool][locale] : null;
+const legal = all.find((g) => g.key === "law");
+const alts = f.alternatives.map((a) => ({ ...a, ficha: findFicha(a.slug)! })).filter((a) => a.ficha);
+const rows = [f, ...alts.map((a) => a.ficha)];
+const showWeight = rows.some((r) => r.cmp.grams !== undefined);
+const grams = (n?: number) => (n === undefined ? "No publicado" : `${n.toLocaleString("es-ES")} g`);
+const fullName = `${f.brand} ${f.name}`;
+const jsonld = [
+  crumbsLd(crumbs),
+  {
+    "@context": "https://schema.org", "@type": "Product", name: fullName, description: f.description, brand: { "@type": "Brand", name: f.brand },
+    ...(f.mpn && /^[A-Z0-9.\-]+$/i.test(f.mpn) ? { mpn: f.mpn } : {}),
+    additionalProperty: f.specs.map(([name, value]) => ({ "@type": "PropertyValue", name, value })),
+    url: absolute(page.path),
+  },
+];
+const toc = f.sections.map((s, i) => ({ id: `s${i + 1}`, h: s.h }));
+---
+
+<Base page={page} locale={locale} jsonld={jsonld}>
+  <Crumbs items={crumbs} />
+  <article>
+    <header class="grid head">
+      <p class="tick cat"><a class="category" href={sub.path}>{hub.text.name} · {sub.text.name}</a></p>
+      <h1 class="display">{fullName}: ficha técnica</h1>
+      <p class="tick date">Datos del fabricante consultados el <time datetime={f.source.checked}>{f.source.checked}</time></p>
+    </header>
+    <div class="grid body">
+      <aside class="side">
+        <nav aria-label="Índice">
+          <p class="tick tick-inset">En esta ficha</p>
+          <ul class="plain">
+            <li><a href="#respuesta">Respuesta corta</a></li>
+            <li><a href="#datos">Datos verificados</a></li>
+            {toc.map((t) => <li><a href={`#${t.id}`}>{t.h}</a></li>)}
+            <li><a href="#calculos">Cálculos propios</a></li>
+            <li><a href="#comparativa">Comparativa</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+            <li><a href="#limites">Límites</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <div class="content">
+        <div class="prose">
+          <p class="panel status"><strong>Ficha técnica verificada.</strong> No hemos probado este producto: los datos proceden de la web del fabricante, que enlazamos con la fecha de consulta. Sin precios ni valoraciones.</p>
+          <h2 id="respuesta">Respuesta corta</h2>
+          <p class="lede">{f.answer}</p>
+          <div class="two">
+            <div><h3>Encaja si…</h3><ul>{f.forWho.map((x) => <li>{x}</li>)}</ul></div>
+            <div><h3>No encaja si…</h3><ul>{f.notFor.map((x) => <li>{x}</li>)}</ul></div>
+          </div>
+          <h2 id="datos">Datos verificados</h2>
+          <table class="specs">
+            <caption>Especificaciones publicadas por el fabricante</caption>
+            <tbody>{f.specs.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+          </table>
+          <p class="small muted">Fuente: <a href={f.source.url} target="_blank" rel="noopener">{f.source.label}</a>, consultada el {f.source.checked}.</p>
+          {f.missing.length > 0 && (<><h3>Lo que el fabricante no publica</h3><ul>{f.missing.map((x) => <li>{x}</li>)}</ul></>)}
+          {f.sections.map((s, i) => (<section><h2 id={`s${i + 1}`}>{s.h}</h2>{s.p.map((t) => <p>{t}</p>)}</section>))}
+          <h2 id="calculos">Cálculos propios</h2>
+          <p class="small muted">Operaciones con los datos de arriba; no son mediciones.</p>
+          <table class="specs">
+            <tbody>{f.calc.map((c) => <tr><th scope="row">{c.label}</th><td><strong>{c.value}</strong><br /><span class="small muted">{c.how}</span></td></tr>)}</tbody>
+          </table>
+          <h2 id="comparativa">Comparativa con alternativas</h2>
+          <table class="cmp">
+            <thead><tr><th>Modelo</th>{showWeight && <th>Peso</th>}<th>Dato clave</th></tr></thead>
+            <tbody>
+              {rows.map((r, i) => (<tr><th scope="row">{i === 0 ? <strong>{r.brand} {r.name}</strong> : <a href={fichaHref(r)}>{r.brand} {r.name}</a>}</th>{showWeight && <td>{grams(r.cmp.grams)}</td>}<td>{r.cmp.key[0]}: {r.cmp.key[1]}</td></tr>))}
+            </tbody>
+          </table>
+          <ul>{alts.map((a) => <li><a href={fichaHref(a.ficha)}>{a.ficha.brand} {a.ficha.name}</a>: {a.why}</li>)}</ul>
+          {f.faq && f.faq.length > 0 && (<><h2 id="preguntas">Preguntas frecuentes</h2>{f.faq.map((x) => <><h3>{x.q}</h3><p>{x.a}</p></>)}</>)}
+          <h2 id="limites">Límites de esta ficha</h2>
+          <ul>{f.limits.map((x) => <li>{x}</li>)}</ul>
+          {f.legal && legal && <p class="small">Cuchillos y navajas: llevarlos depende de la norma, del lugar y del motivo. No afirmamos que este modelo sea legal en cualquier circunstancia; lee la <a href={guideHref(legal)}>guía de normativa</a> y usa la herramienta de comprobación.</p>}
+        </div>
+        <div class="panel row tools">
+          <a class="button" href={amazonUrl(f.query, "equipo")} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group="equipo">Buscar {f.brand} {f.name} en Amazon</a>
+          {tool && <a class="button ghost" href={path(locale, "tools", tool.slug)}>{tool.title}</a>}
+          {directory && <a class="button ghost" href={dirHref(directory)}>{directory.title}</a>}
+        </div>
+        {affiliateActive() && <p class="small muted">{dict("es").affiliate.on} El enlace abre una búsqueda del modelo: no comprobamos disponibilidad ni precio.</p>}
+      </div>
+    </div>
+  </article>
+  {guides.length > 0 && <Strip heading="Guías para entenderlo mejor" items={guides.map((g) => ({ href: guideHref(g!), label: sub.text.name, title: g!.title }))} />}
+  {alts.length > 0 && <Strip heading="Otras fichas del tema" items={alts.map((a) => ({ href: fichaHref(a.ficha), label: a.ficha.brand, title: a.ficha.name, text: a.why }))} />}
+</Base>
+
+<style>
+  .head { padding: 24px 0 0; }
+  .head > * { grid-column: 2 / 5; }
+  .cat { margin: 0 0 14px; }
+  h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 600; line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance; }
+  .date { margin: 32px 0 0; }
+  .body { padding-top: 48px; align-items: start; }
+  .side { grid-column: 1; font-size: 0.98rem; }
+  .side p { margin: 0 0 12px; }
+  .side li { margin: 0 0 8px; line-height: 1.35; }
+  .side a { text-decoration: none; color: var(--muted); }
+  .side a:hover { color: var(--ink); }
+  .content { grid-column: 2 / 5; }
+  .status { margin: 0 0 24px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line, rgba(128,128,128,.3)); }
+  .specs th { width: 30%; color: var(--muted); font-weight: 600; }
+  .cmp thead th { font-variant-caps: all-small-caps; letter-spacing: 0.06em; }
+  .tools { margin: 40px 0 16px; }
+  @media (max-width: 860px) { .side { margin-bottom: 32px; } .head { padding-top: 16px; } .two { grid-template-columns: 1fr; } }
+</style>

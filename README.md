@@ -60,6 +60,7 @@ public/                 Estáticos: imágenes, PDF de descargas y muestras, arch
 ## Variables de entorno
 
 Los nombres están en `.env.example`. **Los valores reales nunca se guardan en el repositorio**: van en el panel de Vercel. Consulta [docs/SERVICIOS-E-INFRAESTRUCTURA.md](docs/SERVICIOS-E-INFRAESTRUCTURA.md) para saber qué hace cada una.
+| Fichas de modelo (SEO programático) | `content/fichas/` (ver `docs/FICHAS-MODELO.md`) |
 
 ## Regla permanente de documentación
 

@@ -1,5 +1,6 @@
 ---
-import { guideHref, dirHref } from "../lib/urls";
+import { guideHref, dirHref, fichaHref } from "../lib/urls";
+import { fichasOf } from "../../content/fichas";
 import { render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Cover from "../components/Cover.astro";
@@ -104,6 +105,7 @@ const toc = headings.filter((h) => h.depth === 2);
       </div>
     </div>
   </article>
+  {locale === "es" && fichasOf(guide.cluster, guide.sub).length > 0 && <Strip heading="Fichas de modelos de este tema" items={fichasOf(guide.cluster, guide.sub).map((f) => ({ href: fichaHref(f), label: f.brand, title: f.name, text: f.cmp.key.join(": ") }))} />}
   {related.length > 0 && <Strip heading={t.guide.related} items={related.map((g) => ({ href: guideHref(g!), label: clusterName(g!.cluster, locale), title: g!.title }))} />}
 </Base>
 

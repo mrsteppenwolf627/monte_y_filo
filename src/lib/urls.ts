@@ -17,3 +17,4 @@ const segments = (locale: Locale, cluster: ClusterId, sub: string) => {
 
 export const guideHref = (g: { locale: Locale; cluster: ClusterId; sub: string; slug: string }) => path(g.locale, undefined, `${segments(g.locale, g.cluster, g.sub)}/${g.slug}`);
 export const dirHref = (d: { cluster: ClusterId; sub: string }) => path("es", undefined, `${segments("es", d.cluster, d.sub)}/directorio`);
+export const fichaHref = (f: { cluster: ClusterId; sub: string; slug: string }) => path("es", undefined, `${segments("es", f.cluster, f.sub)}/${f.slug}`);

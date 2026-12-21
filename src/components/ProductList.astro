@@ -5,6 +5,8 @@ import IA from "../../content/product-images-ia.json";
 import { amazonUrl, affiliateActive, type AffiliateGroup } from "../lib/affiliate";
 import { dict } from "../i18n/dict";
 import type { Product } from "../../content/products";
+import { fichaForProduct } from "../../content/fichas";
+import { fichaHref } from "../lib/urls";
 interface Props { items: Product[]; group: AffiliateGroup }
 const { items, group } = Astro.props;
 const iaImages: Record<string, { src: string; width: number; height: number }> = IA;
@@ -36,6 +38,7 @@ const photos: Record<string, { src: string; width: number; height: number; autho
     {p.maker?.verification === "pending" && <p class="alert small">Dato provisional: pendiente de contrastar con la ficha oficial.</p>}
     <div class="row">
       <a class="button" href={amazonUrl(p.query, group, p.asin)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group={group}>Ver en Amazon</a>
+      {fichaForProduct(p.id) && <a class="small" href={fichaHref(fichaForProduct(p.id)!)}>Ficha técnica completa →</a>}
       {p.maker && <a class="small" href={p.maker.url} target="_blank" rel="noopener">Web del fabricante (consultada {p.maker.checked})</a>}
     </div>
   </article>

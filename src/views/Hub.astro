@@ -1,5 +1,6 @@
 ---
-import { guideHref, dirHref } from "../lib/urls";
+import { guideHref, dirHref, fichaHref } from "../lib/urls";
+import { fichasOf } from "../../content/fichas";
 import Cover from "../components/Cover.astro";
 import { imageFor } from "../../content/images";
 // Página de clúster o de subclúster: baja a sus artículos, a sus directorios y a sus hermanos.
@@ -47,6 +48,7 @@ const follow = cluster.subs.filter((x) => x.id !== subId);
     {cluster.subs.map((s) => <p class="tick"><a class="category" href={s.path} aria-current={s.id === subId ? "page" : undefined}>{s.text.name}</a></p>)}
   </nav>
   <Cards items={items} />
+  {es && subId && fichasOf(clusterId as any, subId).length > 0 && <Strip heading="Fichas de modelos" items={fichasOf(clusterId as any, subId).map((f) => ({ href: fichaHref(f), label: f.brand, title: f.name, text: f.cmp.key.join(": ") }))} />}
   {dirs.length > 0 && <Strip heading={es ? "Directorios de material" : "Directories"} items={dirs.map((d) => ({ href: dirHref(d), label: `${d.items.length} modelos`, title: d.title, text: d.intro }))} />}
   {tools.length > 0 && <Strip heading={t.home.tools} items={tools.map((tool) => ({ href: path(locale, "tools", TOOLS[tool][locale].slug), label: cluster.text.name, title: TOOLS[tool][locale].title }))} />}
   {follow.length > 0 && <Strip heading={es ? "Sigue por aquí" : "Keep exploring"} items={follow.map((x) => ({ href: x.path, label: cluster.text.name, title: x.text.name, text: x.text.intro }))} />}
