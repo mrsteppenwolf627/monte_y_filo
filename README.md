@@ -1,56 +1,72 @@
-# Bushcraft España (nombre definitivo; dominio previsto: bushcraftespana.com)
+# Bushcraft España
 
-Web sobre bushcraft, cuchillería y material de montaña. Fase actual: **solo local**, nada publicado.
+Web estática en español (con inglés en `/en`) sobre bushcraft, cuchillería y material de montaña. Producción: <https://bushcraftespana.com>.
 
-- Plan: [PLAN.md](PLAN.md)
-- Avance y pendientes: [PROGRESO.md](PROGRESO.md)
+Este README resume **cómo está hecha** la web. No describe su contenido editorial. El detalle está en [`/docs`](docs/).
+
+| Documento | Contenido |
+|---|---|
+| [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md) | Stack, estructura de carpetas, registro de páginas, colecciones de contenido, vistas, API |
+| [docs/URLS-Y-SEO.md](docs/URLS-Y-SEO.md) | Arquitectura de URLs jerárquica, redirecciones 301, sitemap, hreflang, JSON-LD, robots, llms.txt, GEO |
+| [docs/SERVICIOS-E-INFRAESTRUCTURA.md](docs/SERVICIOS-E-INFRAESTRUCTURA.md) | Vercel, DNS, GSC, GA4, IndexNow, Stripe, Supabase, Gemini, Amazon Afiliados, KDP |
+| [docs/SCRIPTS-Y-CALIDAD.md](docs/SCRIPTS-Y-CALIDAD.md) | Scripts de `/scripts`, tests, puerta de calidad `check:site`, build |
+| [docs/FLUJO-DE-TRABAJO.md](docs/FLUJO-DE-TRABAJO.md) | Cómo se despliega y cómo se trabaja, incluidas las trampas de entorno |
+| [docs/GUIA-NUEVA-WEB.md](docs/GUIA-NUEVA-WEB.md) | Guía genérica y reutilizable para construir una web nueva con este flujo y sus correcciones |
+| [docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md](docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md) | Regla de actualización y lista de comprobación |
+
+## Stack
+
+- **Astro 7** en modo `static`, con React 19 solo para las herramientas interactivas, MDX para las guías y Zod para validar el frontmatter.
+- **Plantilla base**: [nohead-io/starter-portfolio-astro](https://github.com/nohead-io/starter-portfolio-astro) (MIT, ver `LICENSE-plantilla-nohead.txt`).
+- **Hosting**: Vercel (adaptador `@astrojs/vercel`). En local se usa `@astrojs/node`. Solo `/api/*` se ejecuta en servidor.
+- **Cobros**: Stripe Checkout por `fetch`, sin SDK. **Entrega de PDF**: almacenamiento privado (Supabase Storage).
+- **Imágenes**: WebP generado con `sharp`. Las ilustraciones se crean con Gemini y se procesan con scripts propios.
+- **Pruebas**: Vitest. **Tipos**: `astro check` con TypeScript 6.
+- **Node** ≥ 22.23.4 (se recomienda 24).
 
 ## Arrancar
 
-Hecha con Astro sobre la plantilla [nohead-io/starter-portfolio-astro](https://github.com/nohead-io/starter-portfolio-astro) (MIT, aviso en `LICENSE-plantilla-nohead.txt`). Requiere Node 24 (mínimo 22.23.4). La versión anterior en Next.js está en la rama `version-next`.
-
 ```powershell
 npm install
+npm run dev        # http://localhost:3000 (inglés en /en)
 ```
+
+Comprobación completa antes de publicar:
 
 ```powershell
-npm run dev
+npm run validate   # type-check + tests + build + check:site
 ```
 
-Abre http://localhost:3000 (inglés en /en).
+## Mapa del repositorio
 
-Comprobación completa (tipos, tests, build y revisión de SEO y enlaces):
-
-```powershell
-npm run validate
+```
+astro.config.mjs        Configuración de Astro, adaptador, fuentes, alias (@, @content)
+vercel.json             Cabeceras de seguridad y caché, y las redirecciones 301 permanentes
+content/                Datos y contenido: clusters, productos, ebooks, guías MDX, figuras, vídeos
+  guides/{es,en}/*.mdx  Una guía por archivo; el frontmatter se valida en src/content.config.ts
+src/config/             site.ts (identidad) y monetization.ts (afiliación)
+src/i18n/               routes.ts (segmentos de URL por idioma) y dict.ts (textos de interfaz)
+src/lib/                pages.ts (registro de páginas), urls.ts, checkout.ts, store.ts, affiliate.ts…
+src/pages/              [...path].astro (ruta única), sitemap, robots, llms.txt, índice de búsqueda, /api
+src/views/              Una vista por tipo de página (Guide, Hub, Directory, Ebook…)
+src/components/         Piezas reutilizables y herramientas React (components/tools)
+scripts/                Utilidades de línea de comandos (ver docs/SCRIPTS-Y-CALIDAD.md)
+tests/core.test.ts      Pruebas de lógica pura
+supabase/migrations/    Esquema SQL para métricas y suscriptores
+public/                 Estáticos: imágenes, PDF de descargas y muestras, archivos de verificación
 ```
 
-## Dónde cambiar cada cosa
+## Variables de entorno
 
-| Quiero cambiar | Archivo |
-|---|---|
-| Colores, tipografías, anchos, modo oscuro | `src/styles/global.css` (variables del principio) |
-| Estilo de botones, campos y texto de guías | `src/styles/global.css` |
-| Nombre, lema y dominio | `src/config/site.ts` |
-| Textos de la interfaz | `src/i18n/dict.ts` |
-| Cabecera y pie | `src/layouts/Base.astro` |
-| Portada | `src/views/Home.astro` |
-| Cada tipo de página | `src/views/` |
-| Tarjetas, portadas y bandas | `src/components/` |
-| Guías | `content/guides/es` y `content/guides/en` (un `.mdx` por guía; el nombre del archivo es la URL) |
-| Temas | `content/clusters.ts` |
-| Fichas de material (directorios) | `content/products.ts` |
+Los nombres están en `.env.example`. **Los valores reales nunca se guardan en el repositorio**: van en el panel de Vercel. Consulta [docs/SERVICIOS-E-INFRAESTRUCTURA.md](docs/SERVICIOS-E-INFRAESTRUCTURA.md) para saber qué hace cada una.
 | Fichas de modelo (SEO programático) | `content/fichas/` (ver `docs/FICHAS-MODELO.md`) |
-| PDF descargables | `content/downloads.ts` y después `npm run printables` |
-| Sobre, legales, privacidad | `content/pages.ts` |
-| Afiliación | `src/config/monetization.ts` o `PUBLIC_AMAZON_TAG` |
 
-El nombre de la web también está en `scripts/printables.mjs` (pie de los PDF).
+## Regla permanente de documentación
 
-Para que una guía tenga versión en inglés, crea el `.mdx` en `en/` con el mismo `key`.
+Cada cambio relevante (arquitectura, URLs, servicios, scripts, flujo) actualiza este README y `/docs` **en el mismo commit**. Al final de cada día se hace una revisión de cierre. El procedimiento está en [docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md](docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md).
 
-## Datos en local
+Otras reglas del proyecto que afectan al código:
 
-Los clics, descargas y correos se guardan en `.data/` (no se versiona). Con `SUPABASE_URL` y
-`SUPABASE_SERVICE_ROLE_KEY` irían a Supabase (`supabase/migrations/`), que todavía no está creado.
-Ver `.env.example`.
+- Commit y push en cada cambio grande y al terminar cada tarea.
+- Las guías no pueden quedarse cortas: mínimo 5.000 palabras (`node scripts/check-length.mjs`).
+- Los enlaces internos de guías se generan con `guideHref`/`dirHref` (`src/lib/urls.ts`), nunca a mano.
