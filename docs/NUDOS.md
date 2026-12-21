@@ -21,6 +21,7 @@ Estado (2026-12-21): **prototipo del as de guía** (lote 0). Solo existe la pág
 - Controles: paso anterior/siguiente, reproducir/pausa, volver al inicio, velocidad (0,5×, 1×, 2×), espejo (para zurdos: refleja la escena en X), giro y zoom con `OrbitControls`, atajos de teclado (←, →, espacio). Con `prefers-reduced-motion` no hay animación ni reproducción automática.
 - Se renderiza **bajo demanda** (solo mientras hay animación o el usuario mueve la cámara), con `devicePixelRatio` limitado a 2.
 - Sin WebGL, o si Three.js no carga, se muestran los SVG de cada paso. El HTML (texto de los pasos, listas, fuentes) es estático y no depende del visor.
+- **Paso final (7, `final: true`)**: muestra el nudo hecho con la cuerda completa y resalta en verde los tramos que se tensan al apretar (el cabo firme y el ojo, definidos en `TENSION.tramos` por waypoint de inicio y fin) con una flecha 3D en cada uno (`TENSION.flechas`). `tramosTension` (`src/lib/nudos/validar.ts`) convierte los tramos en rangos de longitud de arco; el visor funde el color y escala las flechas con una transición suave, y el SVG estático del paso 7 lleva el mismo resaltado. El visor **no simula** el apretado: solo indica qué cabos se tiran.
 - La lista «Paso a paso» marca el paso activo (`data-activo`) mientras se usa el visor.
 - El resto de la web no carga Three.js: solo esta página lo importa, y solo cuando el visor es visible.
 

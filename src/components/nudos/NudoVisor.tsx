@@ -11,7 +11,9 @@ interface Props {
   perSeg: number;
   /** Índice del punto de control donde acaba cada paso. */
   stopIdx: number[];
-  steps: { title: string; text: string; cam: { target: V3; dist: number } }[];
+  steps: { title: string; text: string; cam: { target: V3; dist: number }; final?: boolean }[];
+  /** Paso final: tramos (longitud de ruta) y flechas de lo que se tensa al apretar. */
+  tension: { tramos: { desde: number; hasta: number }[]; flechas: { en: V3; dir: V3 }[] };
   radius: number;
   staticSrc: string[];
   locale?: "es" | "en";
@@ -24,7 +26,7 @@ const T = {
 
 const N = 240, SIDES = 12, TIP_LEN = 4.5;
 
-export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, staticSrc, locale = "es" }: Props) {
+export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, tension, radius, staticSrc, locale = "es" }: Props) {
   const t = T[locale];
   const host = useRef<HTMLDivElement>(null);
   const api = useRef<{ goto: (i: number, instant?: boolean) => void; setMirror: (m: boolean) => void; setPlaying: (p: boolean) => void; setSpeed: (v: number) => void } | null>(null);
@@ -76,7 +78,7 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
 
       const css = getComputedStyle(el);
       const col = (v: string, d: string) => new THREE.Color(css.getPropertyValue(v).trim() || d);
-      const tipCol = col("--signal", "#c85a32");
+      const tipCol = col("--signal", "#c85a32"), tenCol = new THREE.Color("#1f7a4d");
       const ropeCol = col("--ink", "#1c1e1b").lerp(col("--card", "#eae5d9"), 0.38); // gris cálido, legible sobre el fondo en claro y oscuro
 
       const scene = new THREE.Scene();
@@ -103,6 +105,20 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
       const mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; root.add(mesh);
       const cap = new THREE.Mesh(new THREE.SphereGeometry(radius, 16, 12), new THREE.MeshStandardMaterial({ color: tipCol, roughness: 0.82 }));
       cap.frustumCulled = false; root.add(cap);
+      // Flechas del paso final: hacia dónde se tira de cada cabo
+      const flechas = new THREE.Group(); flechas.visible = false; root.add(flechas);
+      const arrowMat = new THREE.MeshStandardMaterial({ color: tenCol, roughness: 0.6 });
+      const arrowGeos: InstanceType<typeof THREE.BufferGeometry>[] = [];
+      tension.flechas.forEach((fl) => {
+        const g = new THREE.Group();
+        const shaft = new THREE.CylinderGeometry(0.2, 0.2, 2, 12); shaft.translate(0, 1, 0);
+        const head = new THREE.ConeGeometry(0.62, 1.5, 16); head.translate(0, 2.75, 0);
+        arrowGeos.push(shaft, head);
+        g.add(new THREE.Mesh(shaft, arrowMat), new THREE.Mesh(head, arrowMat));
+        g.position.set(fl.en[0], fl.en[1], fl.en[2]);
+        g.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(fl.dir[0], fl.dir[1], fl.dir[2]).normalize());
+        flechas.add(g);
+      });
 
       const total = route.cum[route.cum.length - 1];
       const rad = radius;
@@ -110,7 +126,7 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
       const norm = (a: V3): V3 => { const l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
       const cross = (a: V3, b: V3): V3 => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 
-      function build(s: number) {
+      function build(s: number, hl = 0) {
         const p = estadoCuerda(route.pts, route.cum, s, N);
         const len = s + (s < total - 1e-6 ? 0.8 : 0);
         let nrm: V3 = [0, 0, 1];
@@ -124,6 +140,8 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
           const bn = cross(tg, nrm);
           const u = (len * i) / (N - 1);
           const k = Math.min(1, Math.max(0, (u - (len - TIP_LEN)) / 1.5)); // 0 cuerda, 1 punta
+          const tk = hl > 0 && tension.tramos.some((t) => u >= t.desde && u <= t.hasta) ? hl : 0;
+          const base = ropeCol.clone().lerp(tenCol, tk);
           for (let j = 0; j <= SIDES; j++) {
             const ang = (j / SIDES) * Math.PI * 2;
             const c = Math.cos(ang), sn = Math.sin(ang);
@@ -132,11 +150,12 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
             pos[o] = p[i][0] + nx * rad; pos[o + 1] = p[i][1] + ny * rad; pos[o + 2] = p[i][2] + nz * rad;
             nor[o] = nx; nor[o + 1] = ny; nor[o + 2] = nz;
             const sh = 0.88 + 0.12 * Math.sin(u * 5.2 + ang * 2); // torsión de la cuerda
-            colr[o] = (ropeCol.r * (1 - k) + tipCol.r * k) * sh;
-            colr[o + 1] = (ropeCol.g * (1 - k) + tipCol.g * k) * sh;
-            colr[o + 2] = (ropeCol.b * (1 - k) + tipCol.b * k) * sh;
+            colr[o] = (base.r * (1 - k) + tipCol.r * k) * sh;
+            colr[o + 1] = (base.g * (1 - k) + tipCol.g * k) * sh;
+            colr[o + 2] = (base.b * (1 - k) + tipCol.b * k) * sh;
           }
         }
+        flechas.visible = hl > 0.02; flechas.scale.setScalar(Math.max(0.01, hl));
         cap.position.set(p[N - 1][0], p[N - 1][1], p[N - 1][2]);
         cap.visible = true;
         (geo.attributes.position as InstanceType<typeof THREE.BufferAttribute>).needsUpdate = true;
@@ -145,7 +164,7 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
       }
 
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const anim = { s: stops[0], target: stops[0], speed: 1, wait: 0, camT: [0, 0, 0] as V3, camD: 18, camTween: false, last: 0, running: false };
+      const anim = { s: stops[0], target: stops[0], hl: 0, hlT: 0, speed: 1, wait: 0, camT: [0, 0, 0] as V3, camD: 18, camTween: false, last: 0, running: false };
       const setCam = (i: number, instant: boolean) => {
         anim.camT = steps[i].cam.target; anim.camD = steps[i].cam.dist; anim.camTween = !instant;
         if (instant) applyCam(1);
@@ -163,15 +182,19 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
         anim.running = false;
         const dt = Math.min(0.05, (now - anim.last) / 1000 || 0.016); anim.last = now;
         let active = false;
+        if (Math.abs(anim.hl - anim.hlT) > 1e-3) {
+          anim.hl += Math.sign(anim.hlT - anim.hl) * Math.min(Math.abs(anim.hlT - anim.hl), dt * 2.2 * anim.speed);
+          build(anim.s, anim.hl); active = true;
+        }
         if (Math.abs(anim.s - anim.target) > 1e-3) {
           const diff = anim.target - anim.s, rate = 12 * anim.speed * (0.3 + 0.7 * Math.min(1, Math.abs(diff) / 5));
           anim.s += Math.sign(diff) * Math.min(Math.abs(diff), rate * dt);
-          build(anim.s); active = true;
+          build(anim.s, anim.hl); active = true;
         } else if (playingRef.current) {
           anim.wait += dt;
           if (anim.wait > 1.1 / anim.speed) {
             anim.wait = 0;
-            if (stepRef.current < steps.length - 1) { const nx = stepRef.current + 1; setStep(nx); anim.target = stops[nx]; setCam(nx, false); }
+            if (stepRef.current < steps.length - 1) { const nx = stepRef.current + 1; setStep(nx); anim.target = stops[nx]; anim.hlT = steps[nx].final ? 1 : 0; setCam(nx, false); }
             else setPlaying(false);
           }
           active = playingRef.current;
@@ -193,20 +216,20 @@ export default function NudoVisor({ waypoints, perSeg, stopIdx, steps, radius, s
       canvas.addEventListener("webglcontextlost", onCtx);
 
       api.current = {
-        goto: (i, instant) => { anim.target = stops[i]; anim.wait = 0; setCam(i, !!instant || reduce); if (instant || reduce) { anim.s = stops[i]; build(anim.s); render(); } else kick(); },
+        goto: (i, instant) => { anim.target = stops[i]; anim.hlT = steps[i].final ? 1 : 0; anim.wait = 0; setCam(i, !!instant || reduce); if (instant || reduce) { anim.s = stops[i]; anim.hl = anim.hlT; build(anim.s, anim.hl); render(); } else kick(); },
         setMirror: (m) => { root.scale.x = m ? -1 : 1; render(); },
         setPlaying: (p) => { if (p) { anim.wait = 0; if (reduce) return; kick(); } },
         setSpeed: (sp) => { anim.speed = sp; },
       };
-      anim.s = stops[0]; build(anim.s); setCam(0, true); resize();
+      anim.s = stops[0]; build(anim.s, 0); setCam(0, true); resize();
       setState("ready");
       cleanup = () => {
         cancelAnimationFrame(raf); ro.disconnect(); controls.dispose(); canvas.removeEventListener("webglcontextlost", onCtx);
-        geo.dispose(); mat.dispose(); cap.geometry.dispose(); (cap.material as InstanceType<typeof THREE.Material>).dispose(); renderer.dispose(); canvas.remove(); api.current = null;
+        geo.dispose(); mat.dispose(); arrowGeos.forEach((g) => g.dispose()); arrowMat.dispose(); cap.geometry.dispose(); (cap.material as InstanceType<typeof THREE.Material>).dispose(); renderer.dispose(); canvas.remove(); api.current = null;
       };
     })();
     return () => { disposed = true; cleanup(); };
-  }, [route, stops, steps, radius]);
+  }, [route, stops, steps, radius, tension]);
 
   useEffect(() => { api.current?.setMirror(mirror); }, [mirror]);
   useEffect(() => { api.current?.setSpeed(speed); }, [speed]);

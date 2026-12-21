@@ -280,7 +280,7 @@ Lista de todas las URLs públicas, con la keyword que ataca cada una, su intenci
 | ID | URL | Keyword principal | Intención | Palabras | Título (car.) | Definición SEO | Puntos a mejorar |
 |---|---|---|---|---|---|---|---|
 | 125 | `/buscar` | buscar en el sitio | Navegacional / legal | 17 | 37 | Página de utilidad fuera del índice de Google (buscador interno o 404). Correcta como noindex. | noindex a propósito (utilidad) |
-| 126 | `/prototipo/nudos/as-de-guia` | as de guía | Informacional (cómo / qué) | 882 | 47 | Página «As de guía». | noindex a propósito (utilidad) |
+| 126 | `/prototipo/nudos/as-de-guia` | as de guía | Informacional (cómo / qué) | 929 | 47 | Página «As de guía». | noindex a propósito (utilidad) |
 
 ## Utilidad (noindex) · EN
 

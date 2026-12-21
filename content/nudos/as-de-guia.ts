@@ -51,6 +51,21 @@ export const WAYPOINTS: { id: string; p: V3 }[] = [
   { id: "chicote", p: [-1.5, -2.3, -1.1] },
 ];
 
+/**
+ * Qué se tensa al apretar (paso final). Los tramos van de un punto de la ruta a otro; las flechas indican
+ * el sentido en que se tira de cada cabo.
+ */
+export const TENSION = {
+  tramos: [
+    { id: "firme", desde: "carga", hasta: "arbol" },
+    { id: "ojo", desde: "cruce", hasta: "bajo-seno" },
+  ],
+  flechas: [
+    { id: "firme", en: [0, 8.2, 0] as V3, dir: [0, 1, 0] as V3 },
+    { id: "ojo", en: [2.4, -8.0, -1.2] as V3, dir: [0.45, -0.89, 0] as V3 },
+  ],
+} as const;
+
 export interface Paso {
   id: string;
   /** Punto de la ruta en el que termina el paso (la punta de trabajo llega aquí). */
@@ -59,6 +74,8 @@ export interface Paso {
   text: string;
   /** Encuadre: punto al que mira la cámara y distancia. */
   cam: { target: V3; dist: number };
+  /** Paso final: el nudo terminado, con el resaltado de qué cabos se tensan al apretar. */
+  final?: boolean;
 }
 
 export const PASOS: Paso[] = [
@@ -100,9 +117,17 @@ export const PASOS: Paso[] = [
   {
     id: "baja",
     to: "chicote",
-    title: "Baja por el seno y aprieta",
-    text: "Baja la punta de trabajo por el mismo seno por el que subió, de delante hacia atrás. Después sujeta la punta, tira del firme y del ojo a la vez y comprueba que el nudo queda compacto y que sobra una punta libre.",
+    title: "Baja por el seno",
+    text: "Baja la punta de trabajo por el mismo seno por el que subió, de delante hacia atrás. La punta queda detrás, dentro del seno, y el nudo está hecho pero todavía flojo.",
     cam: { target: [-1, -0.5, 0], dist: 22 },
+  },
+  {
+    id: "aprieta",
+    to: "chicote",
+    final: true,
+    title: "Nudo hecho: dónde se aprieta",
+    text: "Así queda el nudo antes de apretar. Sujeta la punta (naranja) y tira a la vez de los dos cabos marcados en verde: el firme, hacia arriba, y el ojo, hacia el lado contrario. Al tirar se cierran el seno y la vuelta que rodea el firme. Comprueba que el nudo queda compacto y que sobra una punta libre.",
+    cam: { target: [0.5, 0.2, 0], dist: 38 },
   },
 ];
 

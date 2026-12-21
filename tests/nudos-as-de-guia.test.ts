@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { PASOS, RADIUS, WAYPOINTS } from "../content/nudos/as-de-guia";
 import { alexander } from "../src/lib/nudos/geometria";
-import { cierre, construirRuta, validar } from "../src/lib/nudos/validar";
+import { cierre, construirRuta, tramosTension, validar } from "../src/lib/nudos/validar";
 import type { V3 } from "../src/lib/nudos/geometria";
 
 describe("as de guía: la trayectoria de la cuerda es un as de guía", () => {
@@ -37,10 +37,21 @@ describe("as de guía: la trayectoria de la cuerda es un as de guía", () => {
     expect(informe.diametro).toBeCloseTo(RADIUS * 2);
   });
 
-  it("los pasos avanzan por la ruta y acaban en la punta", () => {
+  it("los pasos avanzan por la ruta y acaban en la punta; solo el último es el paso final", () => {
     const r = construirRuta();
-    expect(r.stops.every((s, i) => i === 0 || s > r.stops[i - 1])).toBe(true);
+    expect(r.stops.every((s, i) => i === 0 || s >= r.stops[i - 1])).toBe(true);
     expect(r.stops.at(-1)).toBeCloseTo(r.total);
-    expect(PASOS.length).toBe(6);
+    expect(PASOS.length).toBe(7);
+    expect(PASOS.filter((p) => p.final).map((p) => p.id)).toEqual(["aprieta"]);
+    expect(PASOS.at(-1)!.final).toBe(true);
+    expect(r.stops.at(-1)).toBeCloseTo(r.stops.at(-2)!); // el nudo ya estaba hecho: el último paso solo resalta
+  });
+
+  it("el paso final resalta el firme y el ojo, que son tramos válidos de la cuerda", () => {
+    const r = construirRuta();
+    const t = tramosTension(r);
+    expect(t.map((x) => x.id)).toEqual(["firme", "ojo"]);
+    for (const x of t) { expect(x.hasta).toBeGreaterThan(x.desde); expect(x.hasta).toBeLessThanOrEqual(r.total); }
+    expect(t[0].desde).toBe(0); // el firme empieza en el cabo de carga
   });
 });

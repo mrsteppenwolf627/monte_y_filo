@@ -1,4 +1,4 @@
-import { WAYPOINTS, PASOS, RADIUS } from "../../../content/nudos/as-de-guia";
+import { WAYPOINTS, PASOS, RADIUS, TENSION } from "../../../content/nudos/as-de-guia";
 import { alexander, arc, catmullRom, claridadMinima, cruces, estadoCuerda, type V3 } from "./geometria";
 
 /** Muestras por tramo entre puntos de control (la ruta que se dibuja y se valida). */
@@ -49,4 +49,14 @@ export function validar(waypoints = WAYPOINTS, pasos = PASOS): Informe {
     estados++;
   }
   return { cruces: lista, alexander: alexander(closed), claridadMinima: worst, diametro: RADIUS * 2, estados, longitud: route.total };
+}
+
+/** Tramos de cuerda (en longitud de ruta) que se resaltan como «se tensan» en el paso final. */
+export function tramosTension(ruta: Ruta, waypoints = WAYPOINTS): { id: string; desde: number; hasta: number }[] {
+  const at = (id: string) => {
+    const i = waypoints.findIndex((w) => w.id === id);
+    if (i < 0) throw new Error(`Tensión: punto de ruta inexistente ${id}`);
+    return ruta.cum[i * PER_SEG];
+  };
+  return TENSION.tramos.map((t) => ({ id: t.id, desde: at(t.desde), hasta: at(t.hasta) }));
 }

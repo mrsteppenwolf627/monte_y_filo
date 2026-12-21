@@ -3,8 +3,8 @@
 import Base from "../../../layouts/Base.astro";
 import Crumbs from "../../../components/Crumbs.astro";
 import NudoVisor from "../../../components/nudos/NudoVisor.tsx";
-import { FICHA, PASOS, RADIUS, WAYPOINTS } from "../../../../content/nudos/as-de-guia";
-import { PER_SEG, validar } from "../../../lib/nudos/validar";
+import { FICHA, PASOS, RADIUS, TENSION, WAYPOINTS } from "../../../../content/nudos/as-de-guia";
+import { PER_SEG, construirRuta, tramosTension, validar } from "../../../lib/nudos/validar";
 import { absolute, crumbsLd, type PageRef } from "../../../lib/pages";
 import { SITE } from "../../../config/site";
 import { path } from "../../../i18n/routes";
@@ -18,6 +18,7 @@ const page: PageRef = {
   updated: "2026-12-21",
 };
 const informe = validar();
+const tension = { tramos: tramosTension(construirRuta()), flechas: TENSION.flechas.map((f) => ({ en: f.en, dir: f.dir })) };
 const crumbs = [{ name: SITE.name, path: path("es") }, { name: "Nudos (prototipo)", path: page.path }];
 const stepSrc = PASOS.map((_, i) => `/prototipo/nudos/as-de-guia/paso-${i + 1}.svg`);
 const howto = {
@@ -44,7 +45,7 @@ const tipo = informe.alexander.join(", ");
 
   <div class="grid">
     <div class="visor-caja">
-      <NudoVisor client:visible waypoints={WAYPOINTS.map((w) => w.p)} perSeg={PER_SEG} stopIdx={PASOS.map((p) => WAYPOINTS.findIndex((w) => w.id === p.to))} steps={PASOS.map(({ title, text, cam }) => ({ title, text, cam }))} radius={RADIUS} staticSrc={stepSrc} />
+      <NudoVisor client:visible waypoints={WAYPOINTS.map((w) => w.p)} perSeg={PER_SEG} stopIdx={PASOS.map((p) => WAYPOINTS.findIndex((w) => w.id === p.to))} steps={PASOS.map(({ title, text, cam, final }) => ({ title, text, cam, final }))} tension={tension} radius={RADIUS} staticSrc={stepSrc} />
     </div>
   </div>
 
