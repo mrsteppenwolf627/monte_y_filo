@@ -37,6 +37,9 @@ export const IMG = {
   "herramienta-angulo": i("herramienta-angulo", "Cuchillo de hoja fija sobre una piedra de afilar mojada con una cuña de madera y un calibre de ángulo"),
   "herramienta-mochila": i("herramienta-mochila", "Mochila abierta en un pinar con saco, cazo, frontal, cuerda y botella ordenados y una báscula colgada de una rama"),
   "herramienta-selector": i("herramienta-selector", "Tres cuchillos de campo de distinto tipo sobre una lona verde oliva: hoja fija, plegable y hoja corta con funda"),
+  "ficha-morakniv-companion": i("ficha-morakniv-companion", "Cuchillo Morakniv Companion de empuñadura azul marino y topes verde oliva sobre un tocón con virutas de madera"),
+  "ficha-dd-tarp-3x3": i("ficha-dd-tarp-3x3", "Tarp DD 3x3 verde oliva montado en A entre dos pinos"),
+  "ficha-eno-doublenest": i("ficha-eno-doublenest", "Hamaca ENO DoubleNest azul y naranja colgada entre dos pinos con correas"),
   piedras: i("piedras", "Tres piedras de afilar y un asentador de cuero sobre una mesa"),
 } satisfies Record<string, Img>;
 type Name = keyof typeof IMG;
@@ -53,6 +56,7 @@ const MAP: Record<string, Name> = {
   "guide:bivouac": "vivac",
   "hub:cuchillos": "monte", "hub:equipamiento-bushcraft": "mochila", "hub:equipamiento-acampada": "tienda", "hub:consejos-bushcraft": "bosque",
   "home": "campamento",
+  "ficha:morakniv-companion": "ficha-morakniv-companion", "ficha:dd-tarp-3x3": "ficha-dd-tarp-3x3", "ficha:eno-doublenest": "ficha-eno-doublenest",
   "tool:knife-checker": "herramienta-navajas", "tool:sharpening-angle": "herramienta-angulo", "tool:pack-weight": "herramienta-mochila", "tool:knife-selector": "herramienta-selector",
   "ebook:manual-de-afilado": "piedras", "ebook:bushcraft-desde-cero": "campamento",
   "dir:cuchillos-de-bushcraft": "talla", "dir:cuchillos-de-supervivencia": "batoning", "dir:navajas": "navaja", "dir:cuchillos-de-cocina": "cocina",

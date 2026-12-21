@@ -39,227 +39,227 @@
     {
       "source": "/en/guides/bushcraft-for-beginners",
       "destination": "/en/bushcraft-tips/getting-started/bushcraft-for-beginners",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/guides/how-to-choose-a-bushcraft-knife",
       "destination": "/en/knives/bushcraft/how-to-choose-a-bushcraft-knife",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/guides/how-to-sharpen-a-knife",
       "destination": "/en/knives/sharpening/how-to-sharpen-a-knife",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/cuchillos-de-bushcraft",
       "destination": "/cuchillos/bushcraft-y-monte/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/cuchillos-de-cocina",
       "destination": "/cuchillos/cocina/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/cuchillos-de-supervivencia",
       "destination": "/cuchillos/supervivencia/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/filtros-de-agua",
       "destination": "/equipamiento-bushcraft/agua/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/hachas-y-sierras",
       "destination": "/equipamiento-bushcraft/hachas-y-sierras/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/hamacas-y-tarps",
       "destination": "/equipamiento-acampada/hamacas-y-vivac/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/hornillos-camping",
       "destination": "/equipamiento-acampada/hornillos/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/material-de-fuego",
       "destination": "/equipamiento-bushcraft/material-de-fuego/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/mochilas-de-montana",
       "destination": "/equipamiento-bushcraft/mochilas/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/navajas",
       "destination": "/cuchillos/navajas/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/piedras-y-afiladores",
       "destination": "/cuchillos/aceros-y-afilado/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/sacos-de-dormir",
       "destination": "/equipamiento-acampada/sacos-de-dormir/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/equipo/tiendas-de-campana",
       "destination": "/equipamiento-acampada/tiendas-de-campana/directorio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/acero-damasco",
       "destination": "/cuchillos/aceros-y-afilado/acero-damasco",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/aceros-para-cuchillos",
       "destination": "/cuchillos/bushcraft-y-monte/aceros-para-cuchillos",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/agua-en-la-montana",
       "destination": "/equipamiento-bushcraft/agua/agua-en-la-montana",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/botiquin-y-seguridad-en-montana",
       "destination": "/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/bushcraft-para-principiantes",
       "destination": "/consejos-bushcraft/iniciacion/bushcraft-para-principiantes",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/como-afilar-un-cuchillo",
       "destination": "/cuchillos/aceros-y-afilado/como-afilar-un-cuchillo",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/como-hacer-fuego",
       "destination": "/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/como-montar-un-tarp",
       "destination": "/consejos-bushcraft/fuego-y-refugio/como-montar-un-tarp",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillo-bushcraft-como-elegirlo",
       "destination": "/cuchillos/bushcraft-y-monte/cuchillo-bushcraft-como-elegirlo",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillo-de-monte",
       "destination": "/cuchillos/bushcraft-y-monte/cuchillo-de-monte",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillo-de-supervivencia",
       "destination": "/cuchillos/supervivencia/cuchillo-de-supervivencia",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillo-jamonero",
       "destination": "/cuchillos/cocina/cuchillo-jamonero",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillo-japones",
       "destination": "/cuchillos/cocina/cuchillo-japones",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillos-de-cocina",
       "destination": "/cuchillos/cocina/cuchillos-de-cocina",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/cuchillos-y-navajas-que-dice-la-ley",
       "destination": "/cuchillos/normativa/cuchillos-y-navajas-que-dice-la-ley",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/hacer-fuego-sin-mechero",
       "destination": "/consejos-bushcraft/fuego-y-refugio/hacer-fuego-sin-mechero",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/hacha-bushcraft",
       "destination": "/equipamiento-bushcraft/hachas-y-sierras/hacha-bushcraft",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/hamaca-de-camping",
       "destination": "/equipamiento-acampada/hamacas-y-vivac/hamaca-de-camping",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/hornillo-de-camping",
       "destination": "/equipamiento-acampada/hornillos/hornillo-de-camping",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/kit-de-supervivencia",
       "destination": "/consejos-bushcraft/seguridad/kit-de-supervivencia",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/lista-mochila-de-montana",
       "destination": "/equipamiento-bushcraft/mochilas/lista-mochila-de-montana",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/navaja-para-senderismo",
       "destination": "/cuchillos/navajas/navaja-para-senderismo",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/nudos-basicos-de-acampada",
       "destination": "/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/pedernal-ferrocerio",
       "destination": "/consejos-bushcraft/fuego-y-refugio/pedernal-ferrocerio",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/piedras-de-afilar",
       "destination": "/cuchillos/aceros-y-afilado/piedras-de-afilar",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/que-es-el-bushcraft",
       "destination": "/consejos-bushcraft/iniciacion/que-es-el-bushcraft",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/saco-de-dormir-temperaturas",
       "destination": "/equipamiento-acampada/sacos-de-dormir/saco-de-dormir-temperaturas",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/tienda-de-campana-como-elegirla",
       "destination": "/equipamiento-acampada/tiendas-de-campana/tienda-de-campana-como-elegirla",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guias/vivac-para-principiantes",
       "destination": "/equipamiento-acampada/hamacas-y-vivac/vivac-para-principiantes",
-      "permanent": true
+      "statusCode": 301
     }
   ]
 }

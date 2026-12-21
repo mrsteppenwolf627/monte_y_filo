@@ -44,3 +44,7 @@ Se compilaron `main` y la rama del rediseño y se compararon las 128 páginas HT
 Regresión detectada y corregida: la portada pasó de enlazar 6 guías pilar a 4; las 2 restantes vuelven como bloque «Más lectura». La cabecera ya no repite «Empezar aquí» y «Equipo», que siguen enlazados desde el menú Temas, el pie y las páginas de tema. El h2 «Avisos de nuevas guías y listas» ya no se emite mientras el boletín esté desactivado (`PUBLIC_NEWSLETTER`).
 
 Las 4 tarjetas de Herramientas (`/herramientas`, `/en/tools`) llevan ya foto generada con Gemini (`public/img/herramienta-*.webp` y variantes `-640`), enlazadas en `content/images.ts` con la clave `tool:<id>`. Esa imagen es también la `og:image` de cada herramienta.
+
+## Imágenes de las fichas de modelo
+
+Las fichas (`/cuchillos/.../<modelo>`) muestran una imagen de cabecera si `content/images.ts` tiene la clave `ficha:<slug>` (con su archivo `public/img/ficha-<slug>.webp` y la variante `-640`). Son ilustraciones generadas con Gemini a partir de la descripción del modelo y llevan el aviso «no es una fotografía del fabricante». A 2026-12-21 tienen imagen 3 de 23 fichas (Morakniv Companion, DD Tarp 3x3, ENO DoubleNest); el resto sigue sin imagen porque Gemini dejó de generar imágenes en la cuenta durante la sesión.
