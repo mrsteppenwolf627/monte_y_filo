@@ -98,6 +98,7 @@ Tablas `daily_metrics` (contadores por día, métrica, grupo y página) y `leads
 
 ## Imágenes
 
+- Estilo y composición de la portada: ver [SISTEMA-VISUAL.md](SISTEMA-VISUAL.md). `Promo.astro` es el sello editorial («Cómo trabajamos», «Afiliación») que cierra todas las páginas.
 - WebP en `public/img` (portadas) y `public/img/guias` (figuras dentro de guías), máximo 1344 px de ancho.
 - Variantes de 640 px (`nombre-640.webp`) generadas por `scripts/responsive.mjs` y servidas con `srcset`.
 - Las medidas reales se guardan en `figures.dims.json` para evitar saltos de maquetación (CLS) con `width`/`height`.
