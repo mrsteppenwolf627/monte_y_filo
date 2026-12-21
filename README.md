@@ -12,6 +12,7 @@ Este README resume **cómo está hecha** la web. No describe su contenido editor
 | [docs/SCRIPTS-Y-CALIDAD.md](docs/SCRIPTS-Y-CALIDAD.md) | Scripts de `/scripts`, tests, puerta de calidad `check:site`, build |
 | [docs/FLUJO-DE-TRABAJO.md](docs/FLUJO-DE-TRABAJO.md) | Cómo se despliega y cómo se trabaja, incluidas las trampas de entorno |
 | [docs/GUIA-NUEVA-WEB.md](docs/GUIA-NUEVA-WEB.md) | Guía genérica y reutilizable para construir una web nueva con este flujo y sus correcciones |
+| [docs/INVENTARIO-SEO.md](docs/INVENTARIO-SEO.md) | Inventario SEO de todas las URLs (keyword, intención, puntos a mejorar); versión filtrable en `docs/inventario-seo.xlsx` y `.csv`. Se actualiza en el mismo commit al crear guías o subtemas |
 | [docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md](docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md) | Regla de actualización y lista de comprobación |
 
 ## Stack
