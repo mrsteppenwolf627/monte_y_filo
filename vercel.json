@@ -37,6 +37,12 @@
   ],
   "redirects": [
     {
+      "source": "/:path((?!api/|google[0-9a-f]+\\.html$).*)",
+      "has": [{ "type": "host", "value": "monte-y-filo\\.vercel\\.app" }],
+      "destination": "https://bushcraftespana.com/:path",
+      "statusCode": 301
+    },
+    {
       "source": "/en/guides/bushcraft-for-beginners",
       "destination": "/en/bushcraft-tips/getting-started/bushcraft-for-beginners",
       "statusCode": 301

@@ -25,6 +25,7 @@ La primera versión usaba `/guias/<slug>` y `/equipo/<slug>`: una estructura pla
 - Toda URL que haya podido indexarse se redirige con 301 antes de borrarse.
 - Se redirige directamente al destino final, sin cadenas.
 - Los enlaces internos se actualizan al destino nuevo (no dependen de la redirección).
+- Dominio único: la primera regla de `vercel.json` envía con 301 `monte-y-filo.vercel.app/<ruta>` a `bushcraftespana.com/<ruta>`. Solo se aplica a ese host exacto, así que las previsualizaciones de los PR no cambian. Quedan fuera `/api/` (Stripe no sigue redirecciones en sus avisos) y `google*.html` (verificación de Search Console).
 
 ## Metadatos por página (`src/layouts/Base.astro`)
 
