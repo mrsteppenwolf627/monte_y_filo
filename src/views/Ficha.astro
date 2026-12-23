@@ -33,13 +33,14 @@ const showWeight = rows.some((r) => r.cmp.grams !== undefined);
 const grams = (n?: number) => (n === undefined ? "No publicado" : `${n.toLocaleString("es-ES")} g`);
 const fullName = `${f.brand} ${f.name}`;
 const cover = imageFor(`ficha:${f.slug}`);
+// TechArticle y no Product: Google exige offers, review o aggregateRating en Product, y la ficha no vende ni valora el modelo.
 const jsonld = [
   crumbsLd(crumbs),
   {
-    "@context": "https://schema.org", "@type": "Product", name: fullName, description: f.description, brand: { "@type": "Brand", name: f.brand },
-    ...(f.mpn && /^[A-Z0-9.\-]+$/i.test(f.mpn) ? { mpn: f.mpn } : {}),
-    additionalProperty: f.specs.map(([name, value]) => ({ "@type": "PropertyValue", name, value })),
-    url: absolute(page.path),
+    "@context": "https://schema.org", "@type": "TechArticle", headline: f.title, description: f.description, dateModified: page.updated,
+    ...(cover ? { image: [absolute(cover.src)] } : {}), inLanguage: locale, mainEntityOfPage: absolute(page.path),
+    author: { "@type": "Organization", name: SITE.author }, publisher: { "@type": "Organization", name: SITE.name },
+    about: { "@type": "Thing", name: fullName }, citation: f.source.url,
   },
 ];
 const toc = f.sections.map((s, i) => ({ id: `s${i + 1}`, h: s.h }));

@@ -36,7 +36,7 @@ La primera versión usaba `/guias/<slug>` y `/equipo/<slug>`: una estructura pla
 
 ## Datos estructurados (JSON-LD)
 
-`Organization` y `WebSite` en portada, `BreadcrumbList` en todas las páginas con migas, `Article` en guías, `CollectionPage`/`ItemList` en hubs y directorios, `FAQPage` donde hay preguntas y respuestas, `WebApplication` en herramientas, `Offer` en ebooks.
+`Organization` y `WebSite` en portada, `BreadcrumbList` en todas las páginas con migas, `Article` en guías, `TechArticle` en fichas de modelo (nunca `Product` sin `offers`, `review` o `aggregateRating`; lo vigila `check:site`), `CollectionPage`/`ItemList` en hubs y directorios, `FAQPage` donde hay preguntas y respuestas, `WebApplication` en herramientas, `Offer` en ebooks.
 
 ## Sitemap, robots y llms.txt (generados, no a mano)
 

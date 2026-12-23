@@ -45,6 +45,7 @@ Trabaja sobre `dist/client` ya construido, sin levantar servidor. Falla (código
 - `hreflang` que apunta a una página inexistente;
 - una página sin un único `<h1>`;
 - enlaces internos rotos o a archivos inexistentes;
+- JSON-LD no válido, preguntas de `FAQPage` que no están visibles, o `Product` sin `offers`, `review` ni `aggregateRating`;
 - páginas huérfanas (ningún enlace interno las alcanza).
 
 Es la red de seguridad de cualquier cambio de arquitectura de URLs.

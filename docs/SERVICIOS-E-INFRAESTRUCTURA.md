@@ -43,7 +43,7 @@ El ID de medición `G-…` es público y está en `astro.config.mjs` como valor 
 
 ## IndexNow
 
-La clave es pública por diseño: el archivo `public/<32 hex>.txt` la demuestra. `npm run indexnow` lee el sitemap en producción y envía todas las URL. Se ejecuta tras publicar contenido nuevo.
+La clave es pública por diseño: el archivo `public/<32 hex>.txt` la demuestra. No hay variable de entorno: el script toma la clave del nombre de ese archivo. `npm run indexnow` lee el sitemap en producción y envía todas las URL. Se ejecuta tras publicar contenido nuevo.
 
 ## Stripe (venta de ebooks)
 

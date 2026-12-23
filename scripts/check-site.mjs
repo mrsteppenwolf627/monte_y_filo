@@ -49,6 +49,7 @@ for (const [url, html] of pages) {
     try {
       const data = JSON.parse(m[1]);
       if (data["@context"] !== "https://schema.org" || !data["@type"]) errors.push(`${url}: JSON-LD sin @context o @type`);
+      if (data["@type"] === "Product" && !data.offers && !data.review && !data.aggregateRating) errors.push(`${url}: Product sin offers, review ni aggregateRating (error de fragmentos de producto en Search Console)`);
       if (data["@type"] === "FAQPage") for (const q of data.mainEntity) if (!html.includes(`>${q.name.replace(/"/g, "&quot;")}<`)) errors.push(`${url}: pregunta marcada pero no visible: ${q.name}`);
     } catch {
       errors.push(`${url}: JSON-LD no válido`);
