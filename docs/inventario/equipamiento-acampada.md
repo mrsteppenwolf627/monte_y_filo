@@ -692,28 +692,28 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - **Tipo:** Directorio de modelos · ES · Equipo de acampada › Tiendas de campaña · index · actualizada 2026-12-17
 - **Intención:** Comercial (investigación de compra)
 - **Puntos a mejorar:** Sin incidencias automáticas. Revisar posición real en GSC antes de decidir cambios.
-- **Observaciones:** La keyword principal «comprar tienda de campaña» no está completa en: meta, URL, inicio. La keyword principal no aparece como frase exacta en el texto. 2 imágenes sin srcset. 1 imágenes de más de 250 KB.
+- **Observaciones:** La keyword principal «comprar tienda de campaña» no está completa en: meta, URL, inicio. La keyword principal no aparece como frase exacta en el texto. 3 imágenes sin srcset. 1 imágenes de más de 250 KB.
 
 **Keywords**
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | comprar tienda de campaña | principal | 0 | 0.0 | T | T | - | - | - | T | - | T |
-| doble techo | detectada en el texto | 6 | 1.88 | - | - | E | - | - | - | - | - |
-| columna de agua | detectada en el texto | 5 | 2.35 | - | - | E | - | - | E | - | - |
-| tienda | detectada en el texto | 13 | 2.04 | E | E | - | - | - | E | - | E |
-| plazas | detectada en el texto | 4 | 0.63 | - | - | - | - | E | - | - | E |
-| justas | detectada en el texto | 3 | 0.47 | - | - | - | - | E | - | - | E |
-| mochileo | detectada en el texto | 3 | 0.47 | - | - | - | - | - | E | - | - |
-| condensación | detectada en el texto | 4 | 0.63 | - | - | - | - | - | - | - | - |
-| coche | detectada en el texto | 3 | 0.47 | - | - | - | - | - | E | - | - |
-| dentro | detectada en el texto | 4 | 0.63 | - | - | - | - | E | E | - | - |
-| existe | detectada en el texto | 3 | 0.47 | - | - | - | - | - | - | - | - |
-| camping | detectada en el texto | 3 | 0.47 | - | - | - | - | - | E | - | - |
-| personas | detectada en el texto | 3 | 0.47 | - | - | - | - | - | - | - | - |
-| suelo | detectada en el texto | 3 | 0.47 | - | - | - | - | - | - | - | - |
-| amazon | detectada en el texto | 5 | 0.78 | - | - | - | - | - | - | - | - |
-| lista | detectada en el texto | 5 | 0.78 | - | - | - | - | - | E | - | - |
+| doble techo | detectada en el texto | 6 | 1.82 | - | - | E | - | - | - | - | - |
+| columna de agua | detectada en el texto | 5 | 2.27 | - | - | E | - | - | E | - | - |
+| tienda | detectada en el texto | 13 | 1.97 | E | E | - | - | - | E | - | E |
+| plazas | detectada en el texto | 4 | 0.61 | - | - | - | - | E | - | - | E |
+| justas | detectada en el texto | 3 | 0.45 | - | - | - | - | E | - | - | E |
+| mochileo | detectada en el texto | 3 | 0.45 | - | - | - | - | - | E | - | - |
+| condensación | detectada en el texto | 4 | 0.61 | - | - | - | - | - | - | - | - |
+| coche | detectada en el texto | 3 | 0.45 | - | - | - | - | - | E | - | - |
+| dentro | detectada en el texto | 4 | 0.61 | - | - | - | - | E | E | - | - |
+| existe | detectada en el texto | 3 | 0.45 | - | - | - | - | - | - | - | - |
+| camping | detectada en el texto | 3 | 0.45 | - | - | - | - | - | E | - | - |
+| personas | detectada en el texto | 3 | 0.45 | - | - | - | - | - | - | - | - |
+| suelo | detectada en el texto | 3 | 0.45 | - | - | - | - | - | - | - | - |
+| amazon | detectada en el texto | 5 | 0.76 | - | - | - | - | - | - | - | - |
+| lista | detectada en el texto | 5 | 0.76 | - | - | - | - | - | E | - | - |
 
 - Preguntas que responde (4): ¿Cuánto debe pesar una tienda de mochileo? · ¿Qué columna de agua es suficiente? · ¿Se puede cocinar dentro de la tienda? · Cómo trabajamos esta lista
 
@@ -723,11 +723,11 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - Meta (144): Tiendas de campaña para comparar: qué es cada modelo, para quién encaja y qué comprobar (peso, doble techo, columna de agua) antes de comprarla.
 - H1: Comprar una tienda de campaña: modelos para comparar
 - Migas: Bushcraft España › Equipo de acampada › Tiendas de campaña › Comprar una tienda de campaña: modelos para comparar
-- Contenido: 638 palabras, 13 párrafos (media de 25 palabras, 0 de más de 100), 0 tablas, 3 listas.
+- Contenido: 660 palabras, 13 párrafos (media de 25 palabras, 0 de más de 100), 0 tablas, 3 listas.
 - Recursos: FAQ 3
 - Encabezados (palabras bajo cada uno):
   - H2 Naturehike Cloud Up 2 (48)
-  - H2 Coleman Coastline 3 (24)
+  - H2 Coleman Coastline 3 (46)
   - H2 Ferrino Lightent 2 (42)
   - H2 Comprar una tienda de campaña: seis comprobaciones (112)
   - H2 Camping con coche o con mochila (49)
@@ -739,9 +739,10 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
     - H3 ¿Qué columna de agua es suficiente? (23)
     - H3 ¿Se puede cocinar dentro de la tienda? (12)
   - H2 Guías relacionadas (11)
-- Imágenes (3):
+- Imágenes (4):
   - `/img/bosque.webp` 1344×756, 318 KB, srcset, eager, prioridad high. Alt: «Sendero entre pinos en un bosque mediterráneo con luz de tarde»
   - `/img/productos-ia/naturehike-cloud-up-2.webp` 1200×900, 203 KB, lazy. Alt: «Naturehike Cloud Up 2: imagen creada con IA»
+  - `/img/productos-ia/coleman-coastline-3.webp` 1152×864, 191 KB, lazy. Alt: «Coleman Coastline 3: imagen creada con IA»
   - `/img/productos-ia/ferrino-lightent-2.webp` 1200×900, 189 KB, lazy. Alt: «Ferrino Lightent 2: imagen creada con IA»
 
 **Enlazado**
@@ -761,14 +762,19 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/tiendas-de-campana/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/bosque.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 227 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 230 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
 - Respuesta inicial (14 palabras): «Las plazas indicadas suelen ir justas: cuenta una más si quieres guardar equipo dentro.»
-- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 4. Datos con unidad: 4 (6.3 por cada 1.000 palabras).
+- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 4. Datos con unidad: 4 (6.1 por cada 1.000 palabras).
 - Fuentes externas: 0 dominios.
 - Fecha visible: no. En llms.txt: sí. Rastreadores de IA permitidos en robots.txt: 10.
+
+**Historial**
+
+- 2026-12-23 · palabras: «638» → «660»
+- 2026-12-23 · imágenes: «3» → «4 · añadidos: /img/productos-ia/coleman-coastline-3.webp»
 
 ## Guía · ES
 

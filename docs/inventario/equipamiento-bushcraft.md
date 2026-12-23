@@ -519,25 +519,25 @@ Directorio de modelos de hachas y sierras: productos para comparar. Ataca la bú
 - **Tipo:** Directorio de modelos · ES · Equipo de bushcraft › Hachas y sierras · index · actualizada 2026-12-17
 - **Intención:** Comercial (investigación de compra)
 - **Puntos a mejorar:** Sin incidencias automáticas. Revisar posición real en GSC antes de decidir cambios.
-- **Observaciones:** La keyword principal «hachas y sierras plegables» no está completa en: URL, inicio, H2-H4. 3 imágenes sin srcset.
+- **Observaciones:** La keyword principal «hachas y sierras plegables» no está completa en: URL, inicio, H2-H4. 4 imágenes sin srcset.
 
 **Keywords**
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| hachas y sierras plegables | principal | 1 | 0.67 | E | E | E | - | - | - | - | E |
-| hacha | detectada en el texto | 18 | 3.01 | - | - | - | - | E | E | E | E |
-| hacha o sierra | detectada en el texto | 3 | 1.51 | - | - | - | - | - | E | - | - |
-| hacha pequeña | detectada en el texto | 4 | 1.34 | - | - | - | - | - | E | - | - |
-| pequeña | detectada en el texto | 6 | 1.0 | - | - | - | - | - | E | - | - |
-| leña | detectada en el texto | 4 | 0.67 | - | - | - | - | E | E | - | E |
-| amazon | detectada en el texto | 6 | 1.0 | - | - | - | - | - | - | - | - |
-| quién | detectada en el texto | 5 | 0.84 | - | - | E | - | - | - | - | - |
-| mango | detectada en el texto | 5 | 0.84 | - | - | - | - | - | - | - | - |
-| comprueba | detectada en el texto | 4 | 0.67 | - | - | - | - | - | - | - | - |
-| madera | detectada en el texto | 3 | 0.5 | - | - | - | - | - | - | - | - |
-| funda | detectada en el texto | 4 | 0.67 | - | - | - | - | - | - | - | - |
-| hoja | detectada en el texto | 3 | 0.5 | - | - | - | - | - | - | - | - |
+| hachas y sierras plegables | principal | 1 | 0.65 | E | E | E | - | - | - | - | E |
+| hacha | detectada en el texto | 18 | 2.9 | - | - | - | - | E | E | E | E |
+| hacha o sierra | detectada en el texto | 3 | 1.45 | - | - | - | - | - | E | - | - |
+| hacha pequeña | detectada en el texto | 4 | 1.29 | - | - | - | - | - | E | - | - |
+| pequeña | detectada en el texto | 6 | 0.97 | - | - | - | - | - | E | - | - |
+| leña | detectada en el texto | 4 | 0.65 | - | - | - | - | E | E | - | E |
+| amazon | detectada en el texto | 6 | 0.97 | - | - | - | - | - | - | - | - |
+| quién | detectada en el texto | 5 | 0.81 | - | - | E | - | - | - | - | - |
+| mango | detectada en el texto | 5 | 0.81 | - | - | - | - | - | - | - | - |
+| comprueba | detectada en el texto | 4 | 0.65 | - | - | - | - | - | - | - | - |
+| madera | detectada en el texto | 3 | 0.48 | - | - | - | - | - | - | - | - |
+| funda | detectada en el texto | 4 | 0.65 | - | - | - | - | - | - | - | - |
+| hoja | detectada en el texto | 3 | 0.48 | - | - | - | - | - | - | - | - |
 
 - Preguntas que responde (5): ¿Hacha o sierra para un fin de semana? · ¿Qué hace falta para usar un hacha con seguridad? · ¿Se puede cortar leña en cualquier sitio? · Qué mirar según la herramienta · Cómo trabajamos esta lista
 
@@ -547,12 +547,12 @@ Directorio de modelos de hachas y sierras: productos para comparar. Ataca la bú
 - Meta (142): Hachas y sierras plegables para bushcraft explicadas una a una: para quién encaja cada herramienta, qué comprobar y cómo usarla con seguridad.
 - H1: Hachas y sierras plegables
 - Migas: Bushcraft España › Equipo de bushcraft › Hachas y sierras › Hachas y sierras plegables
-- Contenido: 606 palabras, 12 párrafos (media de 24 palabras, 0 de más de 100), 0 tablas, 3 listas.
+- Contenido: 628 palabras, 12 párrafos (media de 24 palabras, 0 de más de 100), 0 tablas, 3 listas.
 - Recursos: FAQ 3
 - Encabezados (palabras bajo cada uno):
   - H2 Bahco Laplander (46)
   - H2 Silky Pocketboy (44)
-  - H2 Fiskars X5 (20)
+  - H2 Fiskars X5 (42)
   - H2 Gränsfors hacha Wildlife (53)
   - H2 Hacha, hacha pequeña o sierra plegable (55)
   - H2 Qué mirar según la herramienta (66)
@@ -564,10 +564,11 @@ Directorio de modelos de hachas y sierras: productos para comparar. Ataca la bú
     - H3 ¿Se puede cortar leña en cualquier sitio? (8)
   - H2 Fichas de modelos (11)
   - H2 Guías relacionadas (11)
-- Imágenes (4):
+- Imágenes (5):
   - `/img/hachas.webp` 1344×756, 208 KB, srcset, eager, prioridad high. Alt: «Sierra plegable y hacha de mano sobre un tocón en el bosque»
   - `/img/productos-ia/bahco-laplander.webp` 1200×900, 64 KB, lazy. Alt: «Bahco Laplander: imagen creada con IA»
   - `/img/productos-ia/silky-pocketboy.webp` 1200×900, 59 KB, lazy. Alt: «Silky Pocketboy: imagen creada con IA»
+  - `/img/productos-ia/fiskars-x5.webp` 1152×864, 193 KB, lazy. Alt: «Fiskars X5: imagen creada con IA»
   - `/img/productos-ia/gransfors-wildlife.webp` 1200×900, 107 KB, lazy. Alt: «Gränsfors hacha Wildlife: imagen creada con IA»
 
 **Enlazado**
@@ -587,14 +588,19 @@ Directorio de modelos de hachas y sierras: productos para comparar. Ataca la bú
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/hachas-y-sierras/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/hachas.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 248 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 251 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
 - Respuesta inicial (17 palabras): «Para ramas y leña fina, una sierra plegable suele bastar y es más segura que un hacha.»
-- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 5. Datos con unidad: 1 (1.7 por cada 1.000 palabras).
+- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 5. Datos con unidad: 1 (1.6 por cada 1.000 palabras).
 - Fuentes externas: 0 dominios.
 - Fecha visible: no. En llms.txt: sí. Rastreadores de IA permitidos en robots.txt: 10.
+
+**Historial**
+
+- 2026-12-23 · palabras: «606» → «628»
+- 2026-12-23 · imágenes: «4» → «5 · añadidos: /img/productos-ia/fiskars-x5.webp»
 
 <a id="u39"></a>
 
