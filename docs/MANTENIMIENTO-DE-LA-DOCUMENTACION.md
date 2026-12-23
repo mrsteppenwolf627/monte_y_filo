@@ -15,7 +15,8 @@ La documentación técnica forma parte del producto. Debe reflejar siempre el es
 - Cambio de stack, versión mayor de dependencias, adaptador o despliegue.
 - Nueva trampa de entorno o lección aprendida (va también a `GUIA-NUEVA-WEB.md`).
 - Cambio en reglas de proyecto.
-- Nuevas páginas, fichas, títulos, metas o textos editoriales: regenerar el inventario SEO (`npm run build` y `npm run inventario`) en el mismo commit.
+- Nuevas páginas, fichas, títulos, metas o textos editoriales: regenerar el inventario SEO (`npm run build` y `npm run inventario`) en el mismo commit. La regeneración añade los cambios al historial (`docs/inventario-seo.historial.csv`), que se incluye en ese commit.
+- Nueva exportación de Search Console: añadirla a `private/seo/gsc.json` y regenerar la versión completa del inventario.
 
 ## Revisión de cierre diario (lista)
 
