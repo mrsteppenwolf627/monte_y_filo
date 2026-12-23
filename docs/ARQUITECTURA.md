@@ -86,7 +86,7 @@ Todas con `prerender = false`.
 
 Lógica compartida:
 
-- `src/lib/checkout.ts`: Stripe por `fetch`; `purchasesEnabled()` exige `PURCHASES_ENABLED=true` **y** una `STRIPE_SECRET_KEY` que empiece por `sk_`. El precio de cada ebook se lee de `STRIPE_PRICE_<ID_EN_MAYÚSCULAS>`. `verifyStripeSignature` implementa el esquema v1 con tolerancia de 5 minutos y comparación en tiempo constante.
+- `src/lib/checkout.ts`: Stripe por `fetch`; `purchasesEnabled()` exige `PURCHASES_ENABLED=true` **y** una `STRIPE_SECRET_KEY` que empiece por `sk_` o `rk_` (claves restringidas con permisos personalizados). El precio de cada ebook se lee de `STRIPE_PRICE_<ID_EN_MAYÚSCULAS>`. `verifyStripeSignature` implementa el esquema v1 con tolerancia de 5 minutos y comparación en tiempo constante.
 - `src/lib/store.ts`: con `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` escribe en Supabase por REST; sin ellas escribe JSON en `.data/` en local y **no guarda nada en Vercel** (no hay disco; GA4 cubre la medición).
 - `src/lib/validation.ts`: esquemas Zod de las entradas.
 

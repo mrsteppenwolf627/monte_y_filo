@@ -128,6 +128,8 @@ README potente en la raíz y `/docs` con arquitectura, URLs y SEO, servicios, sc
 | Datos de otra web mezclados en un mismo proyecto de Supabase | Proyecto y cuenta propios por web | Un proyecto por web |
 | Variable `PUBLIC_*` sin efecto | Se lee al compilar; hace falta redeploy | Redesplegar tras cambiar variables públicas |
 | Clave secreta de Stripe no operativa tras ponerla | Redeploy y cuenta de Stripe correcta | Verificar cuenta y redeploy |
+| `purchasesEnabled()` exigía `sk_` y Stripe emite claves restringidas `rk_`: `/api/checkout` respondía 503 | `checkout.ts` acepta `sk_` y `rk_` | Admitir ambos prefijos y probar el endpoint tras activar la venta |
+| Google indexó la dirección de Vercel además del dominio propio | Regla 301 por host en `vercel.json` (excluye `/api/` y `google*.html`) con test en `tests/dominio.test.ts` | Redirigir el dominio de Vercel al propio desde el primer despliegue |
 | Fuentes bloqueadas en el build de la nube | No es un error de la web | Distinguir fallos de entorno de fallos reales |
 | CRLF de Windows generando diffs falsos | `core.autocrlf=input` en herramientas Linux | Fijar fin de línea en el repo (`.gitattributes`) |
 | Trabajo perdido en entornos efímeros | Commit y push al terminar cada bloque | Nada vive solo en un contenedor |
