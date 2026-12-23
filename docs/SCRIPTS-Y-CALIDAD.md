@@ -51,7 +51,7 @@
 El repositorio es público: los datos comerciales y de Search Console no se escriben en `docs/`. La versión completa solo se genera si existe `private/seo/keywords.json`. Archivos de entrada privados:
 
 - `private/seo/keywords.json`: volumen y dificultad por keyword, investigación por URL y autocompletado, con su fecha.
-- `private/seo/gsc.json`: `indexacion` (estado por URL) y `mediciones`, una lista a la que se añade una entrada por exportación y no se sustituye ninguna: `{fecha, periodo, paginas: {url: {clics, impresiones, ctr, posicion}}, consultas: [{url, consulta, clics, impresiones, posicion}]}`.
+- `private/seo/gsc.json`: `indexacion` (estado por URL) y `mediciones`, una lista a la que se añade una entrada por exportación y no se sustituye ninguna: `{fecha, periodo, paginas: {url: {clics, impresiones, ctr, posicion}}, consultas: [{url, consulta, clics, impresiones, posicion}]}`. En `consultas`, `url` vacía significa total del sitio. `otras_urls` recoge las URLs antiguas que Google aún muestra, con `redirige_a`.
 
 En Windows, `python3` puede ser el acceso directo a Microsoft Store y `npm run inventario` falla. En ese caso se ejecuta con la ruta del intérprete: `<ruta>/python.exe -I scripts/inventario-seo.py --check`.
 
