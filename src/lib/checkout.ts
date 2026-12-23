@@ -9,7 +9,7 @@ import { EBOOKS } from "../../content/ebooks";
 const env = (k: string): string => (typeof process !== "undefined" ? process.env[k] ?? "" : "");
 
 /** True solo si el propietario ha activado la venta y hay clave secreta. */
-export const purchasesEnabled = (): boolean => env("PURCHASES_ENABLED") === "true" && env("STRIPE_SECRET_KEY").startsWith("sk_");
+export const purchasesEnabled = (): boolean => env("PURCHASES_ENABLED") === "true" && /^(sk|rk)_/.test(env("STRIPE_SECRET_KEY"));
 
 /** El precio de cada ebook vive en Stripe; aquí solo se lee su identificador desde el entorno. */
 export const priceIdFor = (ebookId: string): string => env(`STRIPE_PRICE_${ebookId.toUpperCase().replace(/-/g, "_")}`);
