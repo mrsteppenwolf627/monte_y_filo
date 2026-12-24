@@ -1,6 +1,6 @@
 # Inventario SEO: ingles
 
-Análisis individual de 22 URLs (2026-12-23). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
+Análisis individual de 22 URLs (2026-12-24). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
 
 ## Portada · EN
 
@@ -79,7 +79,7 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - Hreflang: es: https://bushcraftespana.com ; en: https://bushcraftespana.com/en (recíproco).
 - Schema: WebSite (name, url, inLanguage); Organization (name, url, email, description).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 258 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 256 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -165,7 +165,7 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - Hreflang: es: https://bushcraftespana.com/guias ; en: https://bushcraftespana.com/en/guides (recíproco).
 - Schema: BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 175 elementos, 3 scripts.
+- Peso del HTML: 16 KB, 173 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -251,7 +251,7 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - Hreflang: es: https://bushcraftespana.com/herramientas ; en: https://bushcraftespana.com/en/tools (recíproco).
 - Schema: BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 162 elementos, 3 scripts.
+- Peso del HTML: 15 KB, 160 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -335,7 +335,7 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - Hreflang: es: https://bushcraftespana.com/descargas ; en: https://bushcraftespana.com/en/downloads (recíproco).
 - Schema: BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 19 KB, 179 elementos, 3 scripts.
+- Peso del HTML: 15 KB, 177 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -421,7 +421,7 @@ Hub del tema «Knives». Agrupa sus subtemas y ataca el término general «knive
 - Hreflang: es: https://bushcraftespana.com/cuchillos ; en: https://bushcraftespana.com/en/knives (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/monte.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 22 KB, 196 elementos, 3 scripts.
+- Peso del HTML: 17 KB, 194 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -505,7 +505,7 @@ Hub del tema «Tips». Agrupa sus subtemas y ataca el término general «bushcra
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft ; en: https://bushcraftespana.com/en/bushcraft-tips (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/bosque.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 168 elementos, 3 scripts.
+- Peso del HTML: 15 KB, 166 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -592,7 +592,7 @@ Subtema «bushcraft» dentro de Knives. Ataca «bushcraft knives» y enlaza las 
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte ; en: https://bushcraftespana.com/en/knives/bushcraft (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 180 elementos, 3 scripts.
+- Peso del HTML: 16 KB, 178 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -677,7 +677,7 @@ Subtema «sharpening» dentro de Knives. Ataca «steel and sharpening» y enlaza
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado ; en: https://bushcraftespana.com/en/knives/sharpening (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 183 elementos, 3 scripts.
+- Peso del HTML: 16 KB, 181 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -763,7 +763,7 @@ Subtema «getting-started» dentro de Tips. Ataca «getting started with bushcra
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/iniciacion ; en: https://bushcraftespana.com/en/bushcraft-tips/getting-started (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 166 elementos, 3 scripts.
+- Peso del HTML: 15 KB, 164 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -918,7 +918,7 @@ Pilar guide (English) for «Bushcraft y monte». Targets «how to choose a bushc
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/cuchillo-bushcraft-como-elegirlo ; en: https://bushcraftespana.com/en/knives/bushcraft/how-to-choose-a-bushcraft-knife (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-cuchillos.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 63 KB, 751 elementos, 4 scripts.
+- Peso del HTML: 59 KB, 749 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1070,7 +1070,7 @@ Pilar guide (English) for «Aceros y afilado». Targets «how to sharpen a knife
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/como-afilar-un-cuchillo ; en: https://bushcraftespana.com/en/knives/sharpening/how-to-sharpen-a-knife (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/afilado.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 61 KB, 709 elementos, 4 scripts.
+- Peso del HTML: 56 KB, 707 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1245,7 +1245,7 @@ Pilar guide (English) for «Iniciación». Targets «bushcraft for beginners». 
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/iniciacion/bushcraft-para-principiantes ; en: https://bushcraftespana.com/en/bushcraft-tips/getting-started/bushcraft-for-beginners (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/talla.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 65 KB, 918 elementos, 4 scripts.
+- Peso del HTML: 60 KB, 916 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1333,7 +1333,7 @@ Herramienta interactiva que responde a «knife selector». Atrae búsquedas de u
 - Hreflang: es: https://bushcraftespana.com/herramientas/selector-de-cuchillo ; en: https://bushcraftespana.com/en/tools/knife-selector (recíproco).
 - Schema: WebApplication (name, description, url, applicationCategory, operatingSystem, offers); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/herramienta-selector.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 165 elementos, 5 scripts.
+- Peso del HTML: 19 KB, 163 elementos, 5 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1409,7 +1409,7 @@ Herramienta interactiva que responde a «pack weight and checklist». Atrae bús
 - Hreflang: es: https://bushcraftespana.com/herramientas/peso-de-mochila ; en: https://bushcraftespana.com/en/tools/pack-weight (recíproco).
 - Schema: WebApplication (name, description, url, applicationCategory, operatingSystem, offers); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/herramienta-mochila.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 207 elementos, 5 scripts.
+- Peso del HTML: 22 KB, 205 elementos, 5 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1487,7 +1487,7 @@ Herramienta interactiva que responde a «sharpening angle calculator». Atrae b�
 - Hreflang: es: https://bushcraftespana.com/herramientas/angulo-de-afilado ; en: https://bushcraftespana.com/en/tools/sharpening-angle (recíproco).
 - Schema: WebApplication (name, description, url, applicationCategory, operatingSystem, offers); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/herramienta-angulo.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 23 KB, 155 elementos, 5 scripts.
+- Peso del HTML: 19 KB, 153 elementos, 5 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1565,7 +1565,7 @@ Herramienta interactiva que responde a «spanish knife law checker». Atrae bús
 - Hreflang: es: https://bushcraftespana.com/herramientas/comprobador-de-navaja ; en: https://bushcraftespana.com/en/tools/spanish-knife-law-checker (recíproco).
 - Schema: WebApplication (name, description, url, applicationCategory, operatingSystem, offers); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/herramienta-navajas.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 160 elementos, 5 scripts.
+- Peso del HTML: 20 KB, 158 elementos, 5 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1635,7 +1635,7 @@ Página legal o informativa obligatoria. No compite por tráfico; sirve para con
 - Hreflang: es: https://bushcraftespana.com/sobre ; en: https://bushcraftespana.com/en/about (recíproco).
 - Schema: BreadcrumbList (itemListElement).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 14 KB, 121 elementos, 3 scripts.
+- Peso del HTML: 9 KB, 119 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1698,7 +1698,7 @@ Página legal o informativa obligatoria. No compite por tráfico; sirve para con
 - Hreflang: es: https://bushcraftespana.com/afiliados ; en: https://bushcraftespana.com/en/affiliates (recíproco).
 - Schema: BreadcrumbList (itemListElement).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 13 KB, 109 elementos, 3 scripts.
+- Peso del HTML: 9 KB, 107 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1786,7 +1786,7 @@ Página de utilidad fuera del índice de Google (buscador interno o 404). Correc
 - Hreflang: es: https://bushcraftespana.com/buscar ; en: https://bushcraftespana.com/en/search (recíproco).
 - Schema: ninguno.
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 13 KB, 96 elementos, 4 scripts.
+- Peso del HTML: 8 KB, 94 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 

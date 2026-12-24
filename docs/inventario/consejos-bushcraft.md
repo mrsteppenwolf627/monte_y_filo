@@ -1,6 +1,6 @@
 # Inventario SEO: consejos-bushcraft
 
-Análisis individual de 13 URLs (2026-12-23). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
+Análisis individual de 13 URLs (2026-12-24). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
 
 ## Hub de tema · ES
 
@@ -22,6 +22,7 @@ Hub del tema «Consejos». Agrupa sus subtemas y ataca el término general «con
 | consejos de bushcraft | principal | 2 | 0.62 | E | E | E | T | - | E | - | E |
 | fuego | detectada en el texto | 22 | 2.28 | - | - | E | - | E | E | E | - |
 | nudos | detectada en el texto | 9 | 0.93 | - | - | E | - | E | E | - | - |
+| bushcraft | detectada en el texto | 14 | 1.45 | E | E | E | E | E | E | - | E |
 | refugio | detectada en el texto | 9 | 0.93 | - | - | E | - | E | - | - | - |
 | guías | detectada en el texto | 5 | 0.52 | - | - | - | - | E | - | - | - |
 | practicar | detectada en el texto | 5 | 0.52 | - | - | - | - | E | - | - | - |
@@ -81,7 +82,7 @@ Hub del tema «Consejos». Agrupa sus subtemas y ataca el término general «con
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft ; en: https://bushcraftespana.com/en/bushcraft-tips (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/bosque.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 32 KB, 258 elementos, 3 scripts.
+- Peso del HTML: 27 KB, 256 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -165,7 +166,7 @@ Subtema «Fuego y refugio» dentro de Consejos. Ataca «fuego y refugio en bushc
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 27 KB, 227 elementos, 3 scripts.
+- Peso del HTML: 22 KB, 225 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -249,7 +250,7 @@ Subtema «Iniciación» dentro de Consejos. Ataca «iniciación al bushcraft» y
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/iniciacion ; en: https://bushcraftespana.com/en/bushcraft-tips/getting-started (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 223 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 221 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -276,6 +277,7 @@ Subtema «Seguridad» dentro de Consejos. Ataca «seguridad y supervivencia en e
 | seguridad y supervivencia en el monte | principal | 0 | 0.0 | - | - | T | - | T | - | - | - |
 | llamar al 112 | detectada en el texto | 4 | 2.0 | - | - | E | - | E | E | - | - |
 | contenedor | detectada en el texto | 6 | 1.0 | - | - | - | - | - | - | - | - |
+| kit de supervivencia | detectada en el texto | 5 | 2.5 | - | - | E | - | E | E | E | - |
 | secuencia | detectada en el texto | 3 | 0.5 | - | - | - | - | E | - | - | - |
 | accidente | detectada en el texto | 3 | 0.5 | - | - | - | - | - | - | - | - |
 | botiquín | detectada en el texto | 7 | 1.16 | - | - | E | - | E | - | E | - |
@@ -331,7 +333,7 @@ Subtema «Seguridad» dentro de Consejos. Ataca «seguridad y supervivencia en e
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/seguridad.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 216 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 214 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -362,6 +364,7 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 | brasas | detectada en el texto | 23 | 0.42 | - | - | - | - | - | E | E | - |
 | llama | detectada en el texto | 35 | 0.63 | - | - | - | - | - | E | - | - |
 | leña | detectada en el texto | 38 | 0.69 | - | - | E | - | E | E | - | - |
+| yesca | detectada en el texto | 37 | 0.67 | - | - | E | - | E | E | E | E |
 | encender | detectada en el texto | 33 | 0.6 | - | - | - | - | - | E | - | - |
 | madera | detectada en el texto | 40 | 0.72 | - | - | - | - | - | E | - | - |
 | astillas | detectada en el texto | 19 | 0.34 | - | - | E | - | E | E | - | - |
@@ -485,7 +488,7 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/fuego.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 70 KB, 889 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 887 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -645,7 +648,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «cómo montar 
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/como-montar-un-tarp.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/tarp.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 896 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 894 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -690,6 +693,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer f
 | eslabón | detectada en el texto | 20 | 0.37 | - | - | E | - | E | E | - | E |
 | pedernal | detectada en el texto | 27 | 0.5 | - | - | E | - | E | E | - | E |
 | pila y lana | detectada en el texto | 7 | 0.39 | - | - | - | - | - | E | - | - |
+| ferrocerio | detectada en el texto | 32 | 0.59 | - | - | E | - | E | E | E | E |
 | funciona con sol directo | detectada en el texto | 4 | 0.29 | - | - | - | - | - | - | - | - |
 | eslabón de acero | detectada en el texto | 5 | 0.28 | - | - | - | - | - | - | - | - |
 | pedernal y eslabón | detectada en el texto | 8 | 0.44 | - | - | E | - | E | E | - | E |
@@ -805,7 +809,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer f
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/hacer-fuego-sin-mechero.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-friccion.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 886 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 884 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -843,6 +847,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 | nudo | detectada en el texto | 109 | 2.02 | - | - | E | - | E | E | E | E |
 | chicote | detectada en el texto | 28 | 0.52 | - | - | - | - | - | - | - | - |
 | cuerda | detectada en el texto | 88 | 1.63 | - | - | E | - | E | E | E | E |
+| as de guía | detectada en el texto | 18 | 1.0 | - | - | E | - | E | E | E | E |
 | vuelta con dos cotes | detectada en el texto | 12 | 0.89 | - | - | E | - | E | E | - | - |
 | nudos | detectada en el texto | 49 | 0.91 | E | E | E | E | E | E | E | E |
 | pasa el chicote | detectada en el texto | 7 | 0.39 | - | - | - | - | - | - | - | - |
@@ -956,7 +961,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/nudos.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 67 KB, 882 elementos, 4 scripts.
+- Peso del HTML: 62 KB, 880 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -998,6 +1003,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «pedernal (fer
 | yesca | detectada en el texto | 69 | 1.28 | - | - | E | - | E | E | E | E |
 | rascador | detectada en el texto | 35 | 0.65 | - | - | - | - | - | E | - | - |
 | chispas | detectada en el texto | 50 | 0.93 | - | - | - | - | - | E | E | E |
+| ferrocerio | detectada en el texto | 53 | 0.98 | E | E | E | E | E | E | E | E |
 | fuego | detectada en el texto | 51 | 0.95 | - | - | - | E | - | E | - | E |
 | nido | detectada en el texto | 21 | 0.39 | - | - | - | - | - | E | E | - |
 | algodón con vaselina | detectada en el texto | 7 | 0.39 | - | - | - | - | - | E | - | - |
@@ -1106,7 +1112,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «pedernal (fer
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/pedernal-ferrocerio.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-ferro.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 889 elementos, 4 scripts.
+- Peso del HTML: 63 KB, 887 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1146,6 +1152,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 | cerca de casa | detectada en el texto | 9 | 0.5 | - | - | - | - | - | - | - | - |
 | fuego | detectada en el texto | 45 | 0.83 | - | - | - | - | - | E | E | - |
 | calcetines de repuesto | detectada en el texto | 5 | 0.28 | - | - | - | - | - | - | - | - |
+| bushcraft | detectada en el texto | 48 | 0.89 | E | E | E | E | E | E | E | E |
 | mapa | detectada en el texto | 13 | 0.24 | - | - | - | - | - | E | - | - |
 | ropa | detectada en el texto | 23 | 0.43 | - | - | - | - | - | E | - | - |
 | mucho el aprendizaje | detectada en el texto | 3 | 0.17 | - | - | - | - | - | - | - | - |
@@ -1286,7 +1293,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/iniciacion/bushcraft-para-principiantes ; en: https://bushcraftespana.com/en/bushcraft-tips/getting-started/bushcraft-for-beginners (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/talla.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 74 KB, 998 elementos, 4 scripts.
+- Peso del HTML: 69 KB, 996 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1421,7 +1428,7 @@ Satélite del subtema «Iniciación» (Consejos). Responde a «qué es el bushcr
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/iniciacion/que-es-el-bushcraft.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 70 KB, 780 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 778 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1575,7 +1582,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/seguridad.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 70 KB, 852 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 850 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1621,6 +1628,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «kit de supervivenci
 | bolsa de basura grande | detectada en el texto | 4 | 0.3 | - | - | - | - | - | - | - | - |
 | abrigo | detectada en el texto | 25 | 0.47 | - | - | - | - | - | E | - | - |
 | fuego | detectada en el texto | 37 | 0.69 | - | - | E | - | E | E | - | E |
+| kit de supervivencia | detectada en el texto | 12 | 0.67 | E | E | E | E | E | E | E | E |
 | emergencia | detectada en el texto | 28 | 0.52 | - | - | - | - | - | E | - | - |
 | bolsa | detectada en el texto | 24 | 0.45 | - | - | - | - | - | - | - | - |
 | pilas | detectada en el texto | 15 | 0.28 | - | - | - | - | - | - | - | - |
@@ -1736,7 +1744,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «kit de supervivenci
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/seguridad/kit-de-supervivencia.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/kit.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 71 KB, 977 elementos, 4 scripts.
+- Peso del HTML: 66 KB, 975 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
