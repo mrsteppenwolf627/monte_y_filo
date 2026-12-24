@@ -133,5 +133,15 @@
     "src": "/img/productos-ia/esterilla-thermarest.webp",
     "width": 1200,
     "height": 900
+  },
+  "fiskars-x5": {
+    "src": "/img/productos-ia/fiskars-x5.webp",
+    "width": 1152,
+    "height": 864
+  },
+  "coleman-coastline-3": {
+    "src": "/img/productos-ia/coleman-coastline-3.webp",
+    "width": 1152,
+    "height": 864
   }
 }

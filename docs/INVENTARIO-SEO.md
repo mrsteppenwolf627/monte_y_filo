@@ -23,7 +23,7 @@ Registro de todas las URLs públicas con su análisis individual: keywords, cons
 | Índice de ebooks | 1 | 728 | 3.0 |
 | Hub de tema | 6 | 978 | 15.0 |
 | Subhub | 20 | 656 | 8.0 |
-| Directorio de modelos | 13 | 667 | 7.8 |
+| Directorio de modelos | 13 | 671 | 7.8 |
 | Guía | 32 | 5490 | 19.9 |
 | Ficha de modelo | 23 | 1008 | 6.7 |
 | Herramienta | 8 | 580 | 9.1 |
@@ -79,9 +79,9 @@ Registro de todas las URLs públicas con su análisis individual: keywords, cons
 | [33](inventario/equipamiento-acampada.md#u33) | `/equipamiento-acampada/hamacas-y-vivac/directorio` | Directorio de modelos | comprar hamaca de camping | 642 | 8 | — |
 | [34](inventario/equipamiento-acampada.md#u34) | `/equipamiento-acampada/hornillos/directorio` | Directorio de modelos | hornillos de camping | 620 | 5 | — |
 | [35](inventario/equipamiento-acampada.md#u35) | `/equipamiento-acampada/sacos-de-dormir/directorio` | Directorio de modelos | comprar saco de dormir | 621 | 3 | — |
-| [36](inventario/equipamiento-acampada.md#u36) | `/equipamiento-acampada/tiendas-de-campana/directorio` | Directorio de modelos | comprar tienda de campaña | 638 | 3 | — |
+| [36](inventario/equipamiento-acampada.md#u36) | `/equipamiento-acampada/tiendas-de-campana/directorio` | Directorio de modelos | comprar tienda de campaña | 660 | 3 | — |
 | [37](inventario/equipamiento-bushcraft.md#u37) | `/equipamiento-bushcraft/agua/directorio` | Directorio de modelos | filtros de agua portátiles | 640 | 4 | — |
-| [38](inventario/equipamiento-bushcraft.md#u38) | `/equipamiento-bushcraft/hachas-y-sierras/directorio` | Directorio de modelos | hachas y sierras plegables | 606 | 6 | — |
+| [38](inventario/equipamiento-bushcraft.md#u38) | `/equipamiento-bushcraft/hachas-y-sierras/directorio` | Directorio de modelos | hachas y sierras plegables | 628 | 6 | — |
 | [39](inventario/equipamiento-bushcraft.md#u39) | `/equipamiento-bushcraft/material-de-fuego/directorio` | Directorio de modelos | comprar ferrocerio y cerillas de tormenta | 627 | 7 | — |
 | [40](inventario/equipamiento-bushcraft.md#u40) | `/equipamiento-bushcraft/mochilas/directorio` | Directorio de modelos | mochilas de montaña | 620 | 5 | — |
 | [41](inventario/consejos-bushcraft.md#u41) | `/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego` | Guía | cómo hacer fuego en el campo (cuando está permitido) | 5561 | 18 | — |
@@ -177,6 +177,7 @@ Cambios publicados en el repositorio, para cruzarlos con subidas y bajadas.
 
 | Fecha | Commit | Cambio |
 |---|---|---|
+| 2026-12-23 | `a2ca0fb` | Enlaces de Amazon de los dos libros y de afiliado en cinco guías |
 | 2026-12-23 | `9f66af5` | Inventario SEO y GEO completo por URL, con historial de cambios |
 | 2026-12-21 | `7585990` | Documentación: Lighthouse medido tras el PR #8 (#9) |
 | 2026-12-21 | `ea5f4c3` | Imágenes de las 23 fichas y documentación de verificación (#8) |

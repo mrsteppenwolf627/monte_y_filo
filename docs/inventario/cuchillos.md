@@ -1982,6 +1982,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 
 - 2026-12-23 · palabras: «5402» → «5458»
 - 2026-12-23 · enlaces de afiliado: «0» → «1»
+- 2026-12-23 · commit `a2ca0fb`: Enlaces de Amazon de los dos libros y de afiliado en cinco guías
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
 - 2026-12-18 · commit `1280380`: contenido: navaja, cuchillo de monte, acero damasco y cuchillos de cocina superan las 5.000 palabras

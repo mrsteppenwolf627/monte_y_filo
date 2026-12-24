@@ -498,6 +498,7 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 
 - 2026-12-23 · palabras: «5508» → «5561»
 - 2026-12-23 · enlaces de afiliado: «0» → «1»
+- 2026-12-23 · commit `a2ca0fb`: Enlaces de Amazon de los dos libros y de afiliado en cinco guías
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `3531a1b`: contenido(fuego): Ley de Montes art. 48 (riesgo muy alto/extremo) como fuente oficial
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
@@ -968,6 +969,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 
 - 2026-12-23 · palabras: «5367» → «5423»
 - 2026-12-23 · enlaces de afiliado: «0» → «1»
+- 2026-12-23 · commit `a2ca0fb`: Enlaces de Amazon de los dos libros y de afiliado en cinco guías
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `8593aca`: guías: 3 imágenes por guía (87 en total) generadas con Gemini, con marcas reales donde se tratan
 - 2026-12-18 · commit `5174439`: contenido: nudos, botiquin y jamonero ampliados a mas de 5.000 palabras
@@ -1297,6 +1299,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 
 - 2026-12-23 · palabras: «5400» → «5471»
 - 2026-12-23 · enlaces de afiliado: «0» → «3»
+- 2026-12-23 · commit `a2ca0fb`: Enlaces de Amazon de los dos libros y de afiliado en cinco guías
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
 - 2026-12-18 · commit `7bac06e`: contenido: agua, cuchillo bushcraft, aceros y bushcraft para principiantes superan las 5.000 palabras
@@ -1585,6 +1588,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 
 - 2026-12-23 · palabras: «5390» → «5451»
 - 2026-12-23 · enlaces de afiliado: «0» → «2»
+- 2026-12-23 · commit `a2ca0fb`: Enlaces de Amazon de los dos libros y de afiliado en cinco guías
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
 - 2026-12-18 · commit `5120b89`: ebooks: maquetación editorial con HTML y Chrome (Source Serif 4 + Inter), portada, índice, tablas y fuentes; fuentes oficiales de RCP en botiquín
