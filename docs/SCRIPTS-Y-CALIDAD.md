@@ -14,7 +14,7 @@
 | `npm run printables` | Genera los PDF imprimibles de `public/descargas` |
 | `npm run ebooks` | Genera ebooks completos y muestras en PDF (requiere Chrome) |
 | `npm run indexnow` | Envía el sitemap de producción a IndexNow |
-| `npm run inventario` | Regenera `docs/INVENTARIO-SEO.md`, `.csv` y `.xlsx` desde `dist/client` (requiere build previo, Python 3, `beautifulsoup4` y `openpyxl`) |
+| `npm run inventario` | Regenera el inventario SEO y GEO (ver [Inventario SEO](#inventario-seo)) desde `dist/client` (requiere build previo, Python 3, `beautifulsoup4` y `openpyxl`) |
 | `npm run inventario:check` | Igual, pero sale con error si queda alguna incidencia (fina, meta, título, canibalización) |
 
 ## Scripts de `/scripts`
@@ -34,6 +34,26 @@
 | `apply-figures.mjs` | Regenera `content/figures.ts` e inserta `<Fig/>` en las guías | Idempotente; solo usa imágenes existentes |
 | `videos.mjs` | `add ID…` y `check` de vídeos de YouTube con oEmbed | Guarda en `content/videos.json`; `check` falla si hay vídeos rotos |
 | `append-section.mjs`, `rewrite-guide.mjs` | Utilidades para ampliar o reescribir guías por trozos | Úsense con revisión del resultado |
+
+## Inventario SEO
+
+`scripts/inventario-seo.py` lee el HTML construido, los datos manuales y el historial de git. No se edita ninguna salida a mano.
+
+| Salida | Contenido |
+|---|---|
+| `docs/INVENTARIO-SEO.md` | Índice, resumen por tipo y estado de calidad |
+| `docs/inventario/*.md` | Análisis de cada URL, repartido por tema porque GitHub no muestra archivos de más de 512 KB |
+| `docs/inventario-seo.csv` y `.xlsx` | Resumen por URL y una hoja por dimensión (keywords, encabezados, enlaces, imágenes, schema, historial) |
+| `docs/inventario-seo.estado.json` | Fotografía de la última regeneración; sirve para detectar cambios. No se borra |
+| `docs/inventario-seo.historial.csv` | Registro acumulativo: fecha, URL, campo, valor anterior y nuevo |
+| `private/seo/inventario/` | Versión completa en un solo documento, con volúmenes, dificultad y Search Console. Ignorada por git |
+
+El repositorio es público: los datos comerciales y de Search Console no se escriben en `docs/`. La versión completa solo se genera si existe `private/seo/keywords.json`. Archivos de entrada privados:
+
+- `private/seo/keywords.json`: volumen y dificultad por keyword, investigación por URL y autocompletado, con su fecha.
+- `private/seo/gsc.json`: `indexacion` (estado por URL) y `mediciones`, una lista a la que se añade una entrada por exportación y no se sustituye ninguna: `{fecha, periodo, paginas: {url: {clics, impresiones, ctr, posicion}}, consultas: [{url, consulta, clics, impresiones, posicion}]}`.
+
+En Windows, `python3` puede ser el acceso directo a Microsoft Store y `npm run inventario` falla. En ese caso se ejecuta con la ruta del intérprete: `<ruta>/python.exe -I scripts/inventario-seo.py --check`.
 
 ## Puerta de calidad `check-site.mjs`
 
