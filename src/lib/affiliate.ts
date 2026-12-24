@@ -1,6 +1,6 @@
 import { MONETIZATION } from "../config/monetization";
 
-export type AffiliateGroup = "guias" | "equipo" | "herramientas";
+export type AffiliateGroup = "guias" | "equipo" | "herramientas" | "libros";
 
 /** Con ASIN va a la ficha; sin él, a la búsqueda del modelo. Nunca muestra precios. */
 export function amazonUrl(query: string, group: AffiliateGroup, asin?: string): string {

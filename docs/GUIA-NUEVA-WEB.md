@@ -120,7 +120,7 @@ README potente en la raíz y `/docs` con arquitectura, URLs y SEO, servicios, sc
 | Páginas hub, subhub, directorio, herramienta e índices finas (150–420 palabras) | Capa editorial propia (`content/editorial`) con ≥ 600 palabras por página, FAQ y JSON-LD; umbrales vigilados por el inventario | Dar contenido propio a hubs y directorios desde el principio; una página de listado no es contenido |
 | Misma keyword en subhub, guía y directorio (13 URLs) | Una keyword e intención distintas por tipo (categoría, pregunta, compra), con título, H1 y meta diferenciados | Asignar keyword e intención por URL antes de escribir y detectar duplicados con script |
 | 45 metas fuera de 120–160 y títulos > 60 | `content/seo-meta.ts` y marca solo si el título completo cabe en 60 | Probar rango de metas y títulos con un test desde el primer día |
-| Inventario SEO hecho a mano y desfasado | `scripts/inventario-seo.py` lo regenera desde el build, con fichas incluidas | Inventario generado, nunca editado a mano |
+| Inventario SEO hecho a mano y desfasado | `scripts/inventario-seo.py` lo regenera desde el build, con fichas incluidas | Inventario generado, nunca editado a mano; con estado e historial de cambios desde el primer día, para poder relacionar una subida o bajada con lo que cambió |
 | Guías inglesas sin equivalente y hreflang parcial | `key` común y hreflang generado | No publicar hreflang a medias |
 | Imágenes pesadas en móvil | Variantes de 640 px con `srcset` | Generar variantes responsive en el pipeline |
 | Cuota de indexación manual limitada | Registro y orden de prioridad | Planificar la indexación desde el día 1 |

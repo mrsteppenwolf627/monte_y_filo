@@ -11,6 +11,8 @@ import { path } from "../i18n/routes";
 import { getGuides } from "../lib/content";
 import { crumbsLd, type PageRef } from "../lib/pages";
 import { EBOOKS } from "../../content/ebooks";
+import { amazonUrl, affiliateActive } from "../lib/affiliate";
+import { dict } from "../i18n/dict";
 
 interface Props { page: PageRef; id: string }
 const { page, id } = Astro.props;
@@ -38,6 +40,11 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path:
       <ol>{chapters.map((g) => <li><a href={guideHref(g)}>{g.title}</a></li>)}</ol>
       <p>El ebook reúne estas guías, que puedes leer gratis en la web, en un PDF para leer sin conexión o imprimir.</p>
       <p><a class="button" href={`/muestras/${b.id}-muestra.pdf`} download data-track="download" data-group="ebooks">Descargar muestra gratis</a></p>
+      <h2>Libro en papel</h2>
+      <p>«{b.title}» también está publicado en Amazon como libro de tapa blanda, con Bushcraft España como autor. El precio y las condiciones de envío se consultan en la ficha.</p>
+      <p><a class="button" href={amazonUrl(b.amazon.query, "libros", b.amazon.asin)} target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-group="libros">Ver el libro en Amazon</a></p>
+      {affiliateActive() && <p class="small muted">{dict(locale).affiliate.on}</p>}
+      <h2>Ebook completo en PDF</h2>
       {buyEnabled ? (
         <>
           <p><button class="button" type="button" id="buy" data-ebook={b.id}>Comprar el ebook completo</button></p>
@@ -45,8 +52,8 @@ const crumbs = [{ name: SITE.name, path: path(locale) }, { name: "Ebooks", path:
         </>
       ) : (
         <>
-          <p><button class="button" type="button" disabled aria-disabled="true" title="La compra todavía no está disponible">Comprar el ebook completo (próximamente)</button></p>
-          <p class="alert">La compra todavía no está disponible. Mientras tanto, la muestra gratuita y las guías de la web son completas y gratuitas.</p>
+          <p><button class="button" type="button" disabled aria-disabled="true" title="La venta del PDF todavía no está disponible">Comprar el ebook completo (próximamente)</button></p>
+          <p class="alert">La venta del PDF en esta web todavía no está disponible. Mientras tanto, la muestra gratuita y las guías de la web son completas y gratuitas.</p>
         </>
       )}
     </div>

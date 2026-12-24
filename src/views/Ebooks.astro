@@ -7,6 +7,7 @@ import Cards from "../components/Cards.astro";
 import { path } from "../i18n/routes";
 import type { PageRef } from "../lib/pages";
 import { EBOOKS } from "../../content/ebooks";
+import ShopLinks from "../components/ShopLinks.astro";
 
 interface Props { page: PageRef }
 const { page } = Astro.props;
@@ -22,5 +23,6 @@ const crumbs = topCrumbs(page);
     <p>{page.description}</p>
   </section>
   <Cards items={EBOOKS.map((b, i) => ({ href: path(page.locale, "ebooks", b.id), title: b.title, text: b.description, folio: "Ebook PDF", shade: i * 2, cover: imageFor(`ebook:${b.id}`) }))} />
+  <ShopLinks links={EBOOKS.map((b) => ({ label: b.title, ...b.amazon }))} group="libros" locale={page.locale} text="Ver el libro en Amazon" />
   <Editorial page={page} />
 </Base>

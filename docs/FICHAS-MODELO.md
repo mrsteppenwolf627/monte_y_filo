@@ -9,7 +9,7 @@ Una página por modelo en `/<tema>/<subtema>/<slug>` (por ejemplo `/cuchillos/bu
 - Datos técnicos publicados por el fabricante, con URL de la fuente y fecha de consulta. Lo que el fabricante no publica va en «Lo que el fabricante no publica», nunca se rellena de memoria. Si una fuente se contradice, el dato no se publica.
 - Capa editorial propia (3-4 secciones), cálculos propios a partir de los datos, comparativa con alternativas, preguntas frecuentes, límites y aviso legal en cuchillos y navajas.
 - Etiqueta fija «Ficha técnica verificada. No hemos probado este producto». Solo una ficha con uso real podría afirmar experiencia propia (ninguna lo hace todavía).
-- Sin precios, sin valoraciones, sin `aggregateRating` ni `offers`. JSON-LD: `BreadcrumbList` y `Product` (nombre, marca, mpn si es alfanumérico, `additionalProperty`). Las preguntas frecuentes son texto visible, sin `FAQPage`.
+- Sin precios, sin valoraciones, sin `aggregateRating` ni `offers`. JSON-LD: `BreadcrumbList` y `TechArticle` (con el modelo en `about` y la fuente del fabricante en `citation`). **No se usa `Product`**: Google exige en él `offers`, `review` o `aggregateRating`, que la ficha no tiene, y Search Console lo marcaba como error de «Fragmentos de producto» en las 23 fichas (corregido el 2026-12-23). Los datos técnicos siguen en la tabla visible. Las preguntas frecuentes son texto visible, sin `FAQPage`.
 - Enlace de afiliado como búsqueda del modelo en amazon.es con la etiqueta de `src/config/monetization.ts`, con `rel="sponsored nofollow noopener"`.
 
 ## Dónde está cada cosa
