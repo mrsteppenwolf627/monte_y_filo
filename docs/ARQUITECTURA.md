@@ -96,7 +96,7 @@ Tablas `daily_metrics` (contadores por día, métrica, grupo y página) y `leads
 
 ## Afiliación (`src/lib/affiliate.ts`, `src/config/monetization.ts`)
 
-`amazonUrl(query, grupo, asin?)` construye el enlace: con ASIN va a la ficha, sin él a la búsqueda del modelo. Añade la etiqueta de afiliado (global o por grupo `guias`/`equipo`/`herramientas`/`libros`). No muestra precios. Un test comprueba que todo enlace lleva la etiqueta y que los ids de producto no se repiten.
+`amazonUrl(query, grupo, asin?)` construye el enlace: con ASIN va a la ficha, sin él a la búsqueda del modelo. Añade la etiqueta de afiliado (global o por grupo `guias`/`equipo`/`herramientas`/`libros`). No muestra precios. `ShopLinks` acepta un `asin` por enlace y un texto de botón propio (`text`). Los libros propios (`content/ebooks.ts`, campo `amazon`) se enlazan con el grupo `libros` desde `/ebooks` y desde cada ficha de ebook (sección «Libro en papel»). Un test comprueba que todo enlace lleva la etiqueta y que los ids de producto no se repiten.
 
 ## Imágenes
 
