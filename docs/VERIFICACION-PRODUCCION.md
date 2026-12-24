@@ -21,4 +21,6 @@ Las cuatro plantillas (portada, ficha, herramienta y guía) puntúan 100 en las 
 
 Las 45 redirecciones de `vercel.json` se probaron desde Chrome: las 45 acaban en su destino exacto, con 200 y en un solo salto. La cabecera real que devolvía Vercel con `"permanent": true` era **308**, no 301. Tras el PR #7 producción devuelve **301** (comprobado en `/guias/como-hacer-fuego`). Google trata ambos como permanentes, pero la documentación decía 301, así que `vercel.json` usa ahora `"statusCode": 301` en las 45.
 
+Repetido el 2026-12-23: las 45 (32 guías y 13 directorios, todas las URL `/guias/*`, `/en/guides/*` y `/equipo/*` que han existido en el historial) devuelven **301** directo al destino, con 200. Con barra final (`/guias/x/`) hay un salto previo: Vercel quita la barra con 308 y después aplica el 301. `/cuchillos/normativa` no es una URL antigua: es el subhub vigente, responde 200, tiene canonical propio y figura en el sitemap, por lo que no se redirige.
+
 Lección: en Vercel, `permanent: true` emite 308. Si se quiere 301 hay que declarar `statusCode: 301`.

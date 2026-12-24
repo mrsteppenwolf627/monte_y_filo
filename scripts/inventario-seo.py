@@ -96,7 +96,7 @@ def classify(p, soup, ld_types, noindex):
     if len(rest) == 3:
         if rest[2] == "directorio":
             return "Directorio de modelos"
-        return "Ficha de modelo" if "Product" in ld_types else "Guía"
+        return "Ficha de modelo" if "TechArticle" in ld_types else "Guía"
     return "Informativa"
 
 
