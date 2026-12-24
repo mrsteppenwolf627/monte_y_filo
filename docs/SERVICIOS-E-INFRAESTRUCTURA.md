@@ -51,7 +51,7 @@ Flujo: botón de compra → `POST /api/checkout` → sesión de Stripe Checkout 
 
 - Sin SDK: llamadas `fetch` a `api.stripe.com`.
 - Variables (solo en Vercel): `PURCHASES_ENABLED`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_<ID>`, `PUBLIC_PURCHASES_ENABLED` (muestra el botón; se lee al compilar, así que exige un nuevo despliegue).
-- **Estado de venta**: se controla únicamente con esas variables. Consulta el panel de Vercel para saber si está activa.
+- **Estado de venta**: se controla únicamente con esas variables. Consulta el panel de Vercel para saber si está activa. Desde el 2026-12-23 la venta está activa en producción con clave restringida `rk_` y la prueba de pago real se completó el 2026-12-24. `.env.example` mantiene `PURCHASES_ENABLED=false` para local.
 - Se aceptan claves secretas `sk_` y claves restringidas `rk_`; Stripe emite ahora esta última al crear una clave con permisos personalizados.
 - La clave secreta debe ser de la cuenta de Stripe correcta (la de la web, no otra cuenta del propietario).
 - El webhook valida la firma con `STRIPE_WEBHOOK_SECRET`.
