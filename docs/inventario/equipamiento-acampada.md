@@ -1,6 +1,6 @@
 # Inventario SEO: equipamiento-acampada
 
-Análisis individual de 18 URLs (2026-12-23). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
+Análisis individual de 18 URLs (2026-12-24). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
 
 ## Hub de tema · ES
 
@@ -83,7 +83,7 @@ Hub del tema «Equipo de acampada». Agrupa sus subtemas y ataca el término gen
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/tienda.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 267 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 265 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -164,7 +164,7 @@ Subtema «Hamacas y vivac» dentro de Equipo de acampada. Ataca «hamacas, tarps
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hamacas-y-vivac.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 243 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 241 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -248,7 +248,7 @@ Subtema «Hornillos» dentro de Equipo de acampada. Ataca «hornillos y cocina d
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hornillos.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 245 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 243 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -273,6 +273,7 @@ Subhub de categoría: mapa de «sacos de dormir» (tipos, criterios que se repit
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | tipos de sacos de dormir | principal | 0 | 0.0 | T | T | T | - | - | - | - | - |
+| sacos de dormir | detectada en el texto | 4 | 1.98 | E | E | E | E | E | - | E | E |
 | plumón | detectada en el texto | 7 | 1.16 | - | - | - | - | - | E | - | - |
 | saco | detectada en el texto | 12 | 1.98 | - | - | - | - | - | E | E | E |
 | confort | detectada en el texto | 7 | 1.16 | - | - | E | - | E | - | - | - |
@@ -331,7 +332,7 @@ Subhub de categoría: mapa de «sacos de dormir» (tipos, criterios que se repit
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/sacos-de-dormir.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 230 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 228 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -411,7 +412,7 @@ Subhub de categoría: mapa de «tiendas de campaña» (tipos, criterios que se r
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/tiendas-de-campana.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 229 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 227 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -442,6 +443,7 @@ Directorio de modelos: hamaca, tarp y funda de vivac, con lo que suele faltar pa
 | cintas anchas | detectada en el texto | 3 | 0.94 | - | - | - | - | - | - | - | - |
 | aislamiento inferior | detectada en el texto | 3 | 0.94 | - | - | - | - | - | - | - | - |
 | vivac | detectada en el texto | 13 | 2.05 | E | E | E | E | E | E | - | E |
+| tarp | detectada en el texto | 11 | 1.73 | - | - | - | - | - | E | E | - |
 | impermeable | detectada en el texto | 4 | 0.63 | - | - | - | - | - | E | - | - |
 | árboles | detectada en el texto | 3 | 0.47 | - | - | - | - | - | E | - | - |
 | dormir | detectada en el texto | 3 | 0.47 | - | - | E | - | E | - | - | E |
@@ -500,7 +502,7 @@ Directorio de modelos: hamaca, tarp y funda de vivac, con lo que suele faltar pa
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hamacas-y-vivac/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/hamaca.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 246 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 244 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -587,7 +589,7 @@ Directorio de modelos de hornillos: productos para comparar. Ataca la búsqueda 
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hornillos/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/hornillo.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 246 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 244 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -674,7 +676,7 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/sacos-de-dormir/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/tienda.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 228 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 226 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -762,7 +764,7 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/tiendas-de-campana/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/bosque.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 230 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 228 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -805,6 +807,7 @@ Satélite del subtema «Hamacas y vivac» (Equipo de acampada). Responde a «ham
 | dormir | detectada en el texto | 35 | 0.65 | - | - | - | - | - | E | E | - |
 | cintas anchas | detectada en el texto | 9 | 0.34 | - | - | - | - | - | - | - | - |
 | aislamiento | detectada en el texto | 23 | 0.43 | - | - | E | - | E | E | - | - |
+| colcha inferior | detectada en el texto | 8 | 0.3 | - | - | E | - | E | - | - | - |
 | ángulo de unos 30 | detectada en el texto | 4 | 0.3 | - | - | - | - | - | - | - | - |
 | respecto a la horizontal | detectada en el texto | 4 | 0.3 | - | - | - | - | - | - | - | - |
 | cuelga | detectada en el texto | 15 | 0.28 | - | - | - | - | - | E | - | - |
@@ -921,7 +924,7 @@ Satélite del subtema «Hamacas y vivac» (Equipo de acampada). Responde a «ham
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hamacas-y-vivac/hamaca-de-camping.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/hamaca.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 70 KB, 982 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 980 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1092,7 +1095,7 @@ Pilar del subtema «Hamacas y vivac» (Equipo de acampada). Responde a «vivac p
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hamacas-y-vivac/vivac-para-principiantes.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/vivac.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 73 KB, 1064 elementos, 4 scripts.
+- Peso del HTML: 69 KB, 1062 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1263,7 +1266,7 @@ Pilar del subtema «Hornillos» (Equipo de acampada). Responde a «hornillo de c
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hornillos/hornillo-de-camping.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/hornillo.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 72 KB, 997 elementos, 4 scripts.
+- Peso del HTML: 67 KB, 995 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1419,7 +1422,7 @@ Guía pilar de la categoría. Responde a «temperatura de confort de un saco de 
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/sacos-de-dormir/saco-de-dormir-temperaturas.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-sacos.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 892 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 890 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1461,6 +1464,7 @@ Guía pilar de la categoría. Responde a «cómo elegir una tienda de campaña»
 | cuatro estaciones | detectada en el texto | 8 | 0.3 | - | - | - | - | - | E | - | - |
 | ábside | detectada en el texto | 14 | 0.26 | - | - | - | - | - | - | - | - |
 | dentro de la tienda | detectada en el texto | 7 | 0.53 | - | - | - | - | - | E | - | - |
+| columna de agua | detectada en el texto | 10 | 0.57 | - | - | E | - | E | E | - | E |
 | costuras | detectada en el texto | 19 | 0.36 | - | - | - | - | - | - | - | - |
 | viento | detectada en el texto | 30 | 0.57 | - | - | - | - | - | E | - | - |
 | varillas | detectada en el texto | 19 | 0.36 | - | - | - | - | - | - | - | - |
@@ -1572,7 +1576,7 @@ Guía pilar de la categoría. Responde a «cómo elegir una tienda de campaña»
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/tiendas-de-campana/tienda-de-campana-como-elegirla.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-tiendas.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 912 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 910 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1669,9 +1673,9 @@ Ficha técnica verificada de «DD Hammocks DD Tarp 3x3»: datos del fabricante c
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hamacas-y-vivac/dd-tarp-3x3.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-dd-tarp-3x3.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 330 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 328 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1683,6 +1687,7 @@ Ficha técnica verificada de «DD Hammocks DD Tarp 3x3»: datos del fabricante c
 **Historial**
 
 - 2026-12-23 · palabras: «949» → «966»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u85"></a>
 
@@ -1762,9 +1767,9 @@ Ficha técnica verificada de «ENO (Eagles Nest Outfitters) DoubleNest»: datos 
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hamacas-y-vivac/eno-doublenest.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-eno-doublenest.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 332 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 330 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1776,6 +1781,7 @@ Ficha técnica verificada de «ENO (Eagles Nest Outfitters) DoubleNest»: datos 
 **Historial**
 
 - 2026-12-23 · palabras: «970» → «987»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u86"></a>
 
@@ -1855,9 +1861,9 @@ Ficha técnica verificada de «MSR PocketRocket 2»: datos del fabricante con fe
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hornillos/msr-pocketrocket-2.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-msr-pocketrocket-2.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 328 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 326 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1869,6 +1875,7 @@ Ficha técnica verificada de «MSR PocketRocket 2»: datos del fabricante con fe
 **Historial**
 
 - 2026-12-23 · palabras: «943» → «960»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u87"></a>
 
@@ -1947,9 +1954,9 @@ Ficha técnica verificada de «Trangia Stove 27-2 UL»: datos del fabricante con
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-acampada/hornillos/trangia-27-2-ul.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-trangia-27-2-ul.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 332 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 330 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1961,3 +1968,4 @@ Ficha técnica verificada de «Trangia Stove 27-2 UL»: datos del fabricante con
 **Historial**
 
 - 2026-12-23 · palabras: «942» → «959»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»

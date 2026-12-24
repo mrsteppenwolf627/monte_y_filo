@@ -2,7 +2,7 @@
 
 Registro de todas las URLs públicas con su análisis individual: keywords, construcción, enlazado, SEO técnico, GEO e historial de cambios.
 
-- Fuente: build del repo `monte_y_filo` (2026-12-23). 126 páginas (124 indexables; 104 en español y 22 en inglés).
+- Fuente: build del repo `monte_y_filo` (2026-12-24). 126 páginas (124 indexables; 104 en español y 22 en inglés).
 - Todo lo medible sale del HTML construido. La keyword principal se asigna en `scripts/inventario-seo.manual.json`.
 - Versión pública: los volúmenes, la dificultad y los datos de Search Console están solo en la versión completa (`private/seo/inventario/`), porque este repositorio es público.
 - Umbrales: título ≤ 60 caracteres; meta 120–160; hub, subhub, directorio, portada e índices ≥ 600 palabras; herramientas y ebooks ≥ 500; guías ≥ 5000; fichas ≥ 600.
@@ -177,6 +177,11 @@ Cambios publicados en el repositorio, para cruzarlos con subidas y bajadas.
 
 | Fecha | Commit | Cambio |
 |---|---|---|
+| 2026-12-23 | `67226bb` | docs: revisión de cierre 2026-12-23 |
+| 2026-12-23 | `ce89109` | seo: redirigir monte-y-filo.vercel.app a bushcraftespana.com con 301 (#16) |
+| 2026-12-23 | `916ce91` | seo: fichas de modelo como TechArticle en vez de Product, e IndexNow sin variable |
+| 2026-12-23 | `0f34d87` | fix(stripe): aceptar claves restringidas rk_ ademas de sk_ para activar la venta (#11) |
+| 2026-12-23 | `a9358c9` | Imagenes de producto de Fiskars X5 y Coleman Coastline 3 |
 | 2026-12-23 | `a2ca0fb` | Enlaces de Amazon de los dos libros y de afiliado en cinco guías |
 | 2026-12-23 | `9f66af5` | Inventario SEO y GEO completo por URL, con historial de cambios |
 | 2026-12-21 | `7585990` | Documentación: Lighthouse medido tras el PR #8 (#9) |

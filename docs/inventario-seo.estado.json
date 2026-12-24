@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "urls": {
   "/": {
    "título": "Bushcraft, cuchillos y montaña con criterio",
@@ -4986,7 +4986,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-spyderco-sharpmaker.webp"
@@ -5037,7 +5037,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-work-sharp-guided-field-sharpener.webp"
@@ -5088,7 +5088,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-morakniv-bushcraft-black.webp"
@@ -5142,7 +5142,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-morakniv-companion.webp"
@@ -5194,7 +5194,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-morakniv-garberg.webp"
@@ -5250,7 +5250,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-tojiro-dp-gyuto-210.webp"
@@ -5300,7 +5300,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-victorinox-fibrox-chef-20.webp"
@@ -5351,7 +5351,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-leatherman-wave-plus.webp"
@@ -5400,7 +5400,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-opinel-n8-carbono.webp"
@@ -5448,7 +5448,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-opinel-n8-inox.webp"
@@ -5499,7 +5499,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-victorinox-huntsman.webp"
@@ -5551,7 +5551,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-victorinox-spartan.webp"
@@ -5602,7 +5602,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-gerber-strongarm.webp"
@@ -5652,7 +5652,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-ka-bar-becker-bk2.webp"
@@ -5703,7 +5703,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-dd-tarp-3x3.webp"
@@ -5753,7 +5753,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-eno-doublenest.webp"
@@ -5801,7 +5801,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-msr-pocketrocket-2.webp"
@@ -5852,7 +5852,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-trangia-27-2-ul.webp"
@@ -5899,7 +5899,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-lifestraw-personal.webp"
@@ -5946,7 +5946,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-gransfors-bruk-small-forest-axe.webp"
@@ -5991,7 +5991,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-light-my-fire-swedish-firesteel-army.webp"
@@ -6035,7 +6035,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-deuter-futura-32.webp"
@@ -6084,7 +6084,7 @@
     "Guías para entenderlo mejor",
     "Otras fichas del tema"
    ],
-   "schema": "BreadcrumbList, Product",
+   "schema": "BreadcrumbList, TechArticle",
    "FAQ": 0,
    "imágenes": [
     "/img/ficha-osprey-atmos-ag-65.webp"

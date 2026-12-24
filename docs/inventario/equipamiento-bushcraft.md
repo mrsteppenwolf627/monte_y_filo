@@ -1,6 +1,6 @@
 # Inventario SEO: equipamiento-bushcraft
 
-Análisis individual de 17 URLs (2026-12-23). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
+Análisis individual de 17 URLs (2026-12-24). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
 
 ## Hub de tema · ES
 
@@ -81,7 +81,7 @@ Hub del tema «Equipo de bushcraft». Agrupa sus subtemas y ataca el término ge
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/mochila.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 272 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 270 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -164,7 +164,7 @@ Subhub del tema «Agua»: reparte entre cuánta agua llevar, fuentes, tratamient
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/agua.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 238 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 236 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -246,7 +246,7 @@ Subtema «Hachas y sierras» dentro de Equipo de bushcraft. Ataca «hachas y sie
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/hachas-y-sierras.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 230 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 228 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -273,6 +273,7 @@ Subhub de categoría: ferrocerio, cerillas de tormenta, mecheros y yesca, con la
 | material de fuego para bushcraft | principal | 0 | 0.0 | - | - | - | T | - | - | - | T |
 | material de fuego | detectada en el texto | 6 | 2.81 | E | E | E | E | E | E | - | E |
 | fuego | detectada en el texto | 18 | 2.81 | E | E | E | E | E | E | - | E |
+| ferrocerio | detectada en el texto | 12 | 1.88 | E | E | E | - | E | E | - | E |
 | cerillas | detectada en el texto | 7 | 1.09 | E | E | E | - | E | - | - | - |
 | varilla | detectada en el texto | 4 | 0.62 | - | - | - | - | - | - | - | - |
 | yesca | detectada en el texto | 6 | 0.94 | E | E | E | - | E | - | - | E |
@@ -327,7 +328,7 @@ Subhub de categoría: ferrocerio, cerillas de tormenta, mecheros y yesca, con la
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/material-de-fuego.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 241 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 239 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -411,7 +412,7 @@ Subtema «Mochilas» dentro de Equipo de bushcraft. Ataca «mochilas de montaña
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/mochilas.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 236 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 234 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -501,7 +502,7 @@ Directorio de modelos de agua: productos para comparar. Ataca la búsqueda comer
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/agua/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/agua.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 226 elementos, 3 scripts.
+- Peso del HTML: 19 KB, 224 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -526,6 +527,7 @@ Directorio de modelos de hachas y sierras: productos para comparar. Ataca la bú
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | hachas y sierras plegables | principal | 1 | 0.65 | E | E | E | - | - | - | - | E |
+| sierra plegable | detectada en el texto | 9 | 2.9 | - | - | - | - | E | E | E | E |
 | hacha | detectada en el texto | 18 | 2.9 | - | - | - | - | E | E | E | E |
 | hacha o sierra | detectada en el texto | 3 | 1.45 | - | - | - | - | - | E | - | - |
 | hacha pequeña | detectada en el texto | 4 | 1.29 | - | - | - | - | - | E | - | - |
@@ -588,7 +590,7 @@ Directorio de modelos de hachas y sierras: productos para comparar. Ataca la bú
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/hachas-y-sierras/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/hachas.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 251 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 249 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -618,8 +620,10 @@ Directorio de modelos: ferrocerio y cerillas de tormenta como respaldo del meche
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | comprar ferrocerio y cerillas de tormenta | principal | 2 | 1.93 | E | E | T | - | - | E | - | E |
+| cerillas de tormenta | detectada en el texto | 7 | 3.38 | E | E | E | - | - | E | E | E |
 | ferrocerio y cerillas | detectada en el texto | 3 | 1.45 | E | E | E | - | - | E | - | E |
 | cerillas | detectada en el texto | 12 | 1.93 | E | E | E | - | - | E | E | E |
+| ferrocerio | detectada en el texto | 12 | 1.93 | E | E | E | - | - | E | E | E |
 | encender | detectada en el texto | 6 | 0.96 | - | - | - | - | E | E | - | E |
 | mechero | detectada en el texto | 7 | 1.13 | - | - | - | - | - | - | - | - |
 | varilla | detectada en el texto | 4 | 0.64 | - | - | - | - | - | - | - | - |
@@ -679,7 +683,7 @@ Directorio de modelos: ferrocerio y cerillas de tormenta como respaldo del meche
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/material-de-fuego/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/fuego.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 24 KB, 223 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 221 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -766,7 +770,7 @@ Directorio de modelos de mochilas: productos para comparar. Ataca la búsqueda c
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/mochilas/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/mochila.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 242 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 240 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -804,6 +808,7 @@ Guía pilar del agua. Responde a «cuánta agua llevar a la montaña» y a cómo
 | productos químicos | detectada en el texto | 10 | 0.36 | - | - | - | - | - | - | - | - |
 | pastillas | detectada en el texto | 22 | 0.39 | - | - | - | - | - | E | - | E |
 | agua tratada | detectada en el texto | 8 | 0.29 | - | - | - | - | - | E | - | - |
+| hervir | detectada en el texto | 23 | 0.41 | - | - | E | - | E | E | - | - |
 | fuentes de la ruta | detectada en el texto | 4 | 0.29 | - | - | - | - | - | E | - | - |
 | litros por persona | detectada en el texto | 5 | 0.27 | - | - | - | - | - | - | - | - |
 | bacterias y protozoos | detectada en el texto | 5 | 0.27 | - | - | - | - | - | - | - | - |
@@ -927,7 +932,7 @@ Guía pilar del agua. Responde a «cuánta agua llevar a la montaña» y a cómo
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/agua/agua-en-la-montana.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/agua.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 785 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 783 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1096,7 +1101,7 @@ Pilar del subtema «Hachas y sierras» (Equipo de bushcraft). Responde a «hacha
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/hachas-y-sierras/hacha-bushcraft.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/hachas.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 908 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 906 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1142,6 +1147,7 @@ Pilar del subtema «Mochilas» (Equipo de bushcraft). Responde a «lista para la
 | reparte el peso | detectada en el texto | 4 | 0.22 | - | - | - | - | - | - | - | - |
 | abrigo | detectada en el texto | 20 | 0.37 | - | - | - | - | - | E | - | - |
 | litros | detectada en el texto | 14 | 0.26 | - | - | - | - | - | - | - | - |
+| diez esenciales | detectada en el texto | 9 | 0.33 | - | - | E | - | E | E | - | E |
 | comida | detectada en el texto | 25 | 0.46 | - | - | - | - | - | E | - | - |
 | peso | detectada en el texto | 35 | 0.65 | - | - | E | - | E | E | - | - |
 
@@ -1258,7 +1264,7 @@ Pilar del subtema «Mochilas» (Equipo de bushcraft). Responde a «lista para la
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/mochilas/lista-mochila-de-montana.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/mochila.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 73 KB, 1030 elementos, 4 scripts.
+- Peso del HTML: 68 KB, 1028 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1357,9 +1363,9 @@ Ficha técnica verificada de «LifeStraw Personal»: datos del fabricante con fe
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/agua/lifestraw-personal.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-lifestraw-personal.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 326 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 324 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1371,6 +1377,7 @@ Ficha técnica verificada de «LifeStraw Personal»: datos del fabricante con fe
 **Historial**
 
 - 2026-12-23 · palabras: «936» → «953»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u89"></a>
 
@@ -1449,9 +1456,9 @@ Ficha técnica verificada de «Gränsfors Bruk Small Forest Axe»: datos del fab
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/hachas-y-sierras/gransfors-bruk-small-forest-axe.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-gransfors-bruk-small-forest-axe.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 29 KB, 309 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 307 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1463,6 +1470,7 @@ Ficha técnica verificada de «Gränsfors Bruk Small Forest Axe»: datos del fab
 **Historial**
 
 - 2026-12-23 · palabras: «929» → «946»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u90"></a>
 
@@ -1542,9 +1550,9 @@ Ficha técnica verificada de «Light My Fire Swedish FireSteel Army 2in1»: dato
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/material-de-fuego/light-my-fire-swedish-firesteel-army.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-light-my-fire-swedish-firesteel-army.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 334 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 332 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1556,6 +1564,7 @@ Ficha técnica verificada de «Light My Fire Swedish FireSteel Army 2in1»: dato
 **Historial**
 
 - 2026-12-23 · palabras: «962» → «979»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u91"></a>
 
@@ -1634,9 +1643,9 @@ Ficha técnica verificada de «Deuter Futura 32»: datos del fabricante con fech
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/mochilas/deuter-futura-32.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-deuter-futura-32.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 331 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 329 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1648,6 +1657,7 @@ Ficha técnica verificada de «Deuter Futura 32»: datos del fabricante con fech
 **Historial**
 
 - 2026-12-23 · palabras: «974» → «991»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u92"></a>
 
@@ -1725,9 +1735,9 @@ Ficha técnica verificada de «Osprey Atmos AG 65»: datos del fabricante con fe
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/equipamiento-bushcraft/mochilas/osprey-atmos-ag-65.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-osprey-atmos-ag-65.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 328 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 326 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1739,3 +1749,4 @@ Ficha técnica verificada de «Osprey Atmos AG 65»: datos del fabricante con fe
 **Historial**
 
 - 2026-12-23 · palabras: «982» → «999»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»

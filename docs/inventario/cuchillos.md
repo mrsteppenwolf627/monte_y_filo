@@ -1,6 +1,6 @@
 # Inventario SEO: cuchillos
 
-Análisis individual de 38 URLs (2026-12-23). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
+Análisis individual de 38 URLs (2026-12-24). Índice, método y leyenda en [INVENTARIO-SEO.md](../INVENTARIO-SEO.md). Archivo generado; no editar a mano.
 
 ## Hub de tema · ES
 
@@ -90,7 +90,7 @@ Hub del tema «Cuchillos». Agrupa sus subtemas y ataca el término general «cu
 - Hreflang: es: https://bushcraftespana.com/cuchillos ; en: https://bushcraftespana.com/en/knives (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/monte.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 42 KB, 351 elementos, 3 scripts.
+- Peso del HTML: 37 KB, 349 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -176,7 +176,7 @@ Subtema «Aceros y afilado» dentro de Cuchillos. Ataca «aceros y afilado de cu
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado ; en: https://bushcraftespana.com/en/knives/sharpening (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 28 KB, 269 elementos, 3 scripts.
+- Peso del HTML: 23 KB, 267 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -202,6 +202,7 @@ Subtema «Bushcraft y monte» dentro de Cuchillos. Ataca «cuchillos de bushcraf
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | cuchillos de bushcraft y de monte | principal | 1 | 0.69 | E | E | - | T | - | - | - | T |
 | trabajar en el campamento | detectada en el texto | 3 | 1.37 | - | - | E | - | E | - | - | E |
+| cuchillo de monte | detectada en el texto | 5 | 1.72 | - | - | - | - | E | T | E | - |
 | cuchillo | detectada en el texto | 19 | 2.18 | - | - | - | - | E | E | E | - |
 | cuchillo de bushcraft | detectada en el texto | 4 | 1.37 | - | - | - | - | E | E | - | - |
 | monte | detectada en el texto | 13 | 1.49 | E | E | - | E | E | E | E | E |
@@ -261,7 +262,7 @@ Subtema «Bushcraft y monte» dentro de Cuchillos. Ataca «cuchillos de bushcraf
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte ; en: https://bushcraftespana.com/en/knives/bushcraft (recíproco).
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 29 KB, 274 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 272 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -286,6 +287,8 @@ Subhub de categoría: mapa de «cuchillos de cocina» (tipos, criterios que se r
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | tipos de cuchillos de cocina | principal | 0 | 0.0 | - | - | E | - | - | - | - | - |
+| cuchillos de cocina | detectada en el texto | 8 | 3.34 | E | E | E | T | - | E | - | T |
+| cuchillo japonés | detectada en el texto | 5 | 1.39 | - | - | - | - | - | E | - | - |
 | cuchillo | detectada en el texto | 18 | 2.5 | - | - | - | - | - | E | E | - |
 | puntilla | detectada en el texto | 5 | 0.7 | - | - | E | - | - | - | - | - |
 | familias | detectada en el texto | 3 | 0.42 | E | E | - | - | - | E | - | - |
@@ -344,7 +347,7 @@ Subhub de categoría: mapa de «cuchillos de cocina» (tipos, criterios que se r
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 28 KB, 271 elementos, 3 scripts.
+- Peso del HTML: 23 KB, 269 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -370,6 +373,7 @@ Subtema «Navajas» dentro de Cuchillos. Ataca «navajas y multiusos para el cam
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | navajas y multiusos para el campo | principal | 1 | 0.89 | E | E | - | - | - | - | - | - |
 | navaja | detectada en el texto | 16 | 2.38 | - | - | - | - | E | E | E | - |
+| navaja suiza | detectada en el texto | 4 | 1.19 | - | - | - | - | E | E | - | - |
 | opinel | detectada en el texto | 7 | 1.04 | - | - | - | - | E | E | - | - |
 | navajas | detectada en el texto | 9 | 1.34 | E | E | E | E | E | - | - | E |
 | multiherramienta | detectada en el texto | 4 | 0.6 | - | - | - | - | E | - | - | - |
@@ -421,7 +425,7 @@ Subtema «Navajas» dentro de Cuchillos. Ataca «navajas y multiusos para el cam
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 27 KB, 268 elementos, 3 scripts.
+- Peso del HTML: 22 KB, 266 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -503,7 +507,7 @@ Subtema «Normativa» dentro de Cuchillos. Ataca «normativa de cuchillos y nava
 - Hreflang: es: https://bushcraftespana.com/cuchillos/normativa.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 228 elementos, 3 scripts.
+- Peso del HTML: 20 KB, 226 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -582,7 +586,7 @@ Subhub de categoría: mapa de «cuchillos de supervivencia» (tipos, criterios q
 - Hreflang: es: https://bushcraftespana.com/cuchillos/supervivencia.
 - Schema: BreadcrumbList (itemListElement); CollectionPage (name, url, hasPart); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 251 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 249 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -670,7 +674,7 @@ Directorio de modelos de aceros y afilado: productos para comparar. Ataca la bú
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/piedras.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 25 KB, 245 elementos, 3 scripts.
+- Peso del HTML: 21 KB, 243 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -759,7 +763,7 @@ Directorio de modelos de bushcraft y monte: productos para comparar. Ataca la b�
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/talla.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 29 KB, 267 elementos, 3 scripts.
+- Peso del HTML: 24 KB, 265 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -784,6 +788,7 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | comprar cuchillos de cocina | principal | 2 | 1.2 | E | E | T | - | - | E | - | E |
+| cuchillos de cocina | detectada en el texto | 8 | 3.6 | E | E | E | T | - | E | - | E |
 | cuchillo de cocinero | detectada en el texto | 3 | 1.35 | - | - | - | - | - | E | - | - |
 | cuchillo | detectada en el texto | 21 | 3.15 | - | - | - | - | E | E | E | E |
 | cocinero | detectada en el texto | 5 | 0.75 | - | - | E | - | - | E | - | - |
@@ -844,7 +849,7 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/cocina.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 254 elementos, 3 scripts.
+- Peso del HTML: 22 KB, 252 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -932,7 +937,7 @@ Directorio de modelos de navajas: productos para comparar. Ataca la búsqueda co
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/navaja.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 28 KB, 268 elementos, 3 scripts.
+- Peso del HTML: 23 KB, 266 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1021,7 +1026,7 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 - Hreflang: es: https://bushcraftespana.com/cuchillos/supervivencia/directorio.
 - Schema: BreadcrumbList (itemListElement); ItemList (name, itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/batoning.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 26 KB, 243 elementos, 3 scripts.
+- Peso del HTML: 22 KB, 241 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1167,7 +1172,7 @@ Satélite del subtema «Aceros y afilado» (Cuchillos). Responde a «cuchillos d
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/acero-damasco.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/damasco.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 700 elementos, 4 scripts.
+- Peso del HTML: 63 KB, 698 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1201,6 +1206,7 @@ Pilar del subtema «Aceros y afilado» (Cuchillos). Responde a «cómo afilar un
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | cómo afilar un cuchillo con piedra | principal | 2 | 0.21 | E | E | T | - | T | - | - | E |
 | filo | detectada en el texto | 109 | 1.93 | - | - | E | - | E | E | E | - |
+| rebaba | detectada en el texto | 46 | 0.81 | - | - | E | - | E | E | - | E |
 | piedra | detectada en el texto | 73 | 1.29 | E | E | E | - | E | E | E | E |
 | ángulo | detectada en el texto | 54 | 0.95 | - | - | E | - | E | E | - | E |
 | afilar | detectada en el texto | 60 | 1.06 | E | E | E | E | E | E | E | E |
@@ -1320,7 +1326,7 @@ Pilar del subtema «Aceros y afilado» (Cuchillos). Responde a «cómo afilar un
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/como-afilar-un-cuchillo ; en: https://bushcraftespana.com/en/knives/sharpening/how-to-sharpen-a-knife (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/afilado.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 70 KB, 806 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 804 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1361,6 +1367,7 @@ Satélite del subtema «Aceros y afilado» (Cuchillos). Responde a «piedras de 
 | ángulo | detectada en el texto | 44 | 0.81 | - | - | - | - | - | E | - | - |
 | óxido de aluminio | detectada en el texto | 6 | 0.33 | - | - | - | - | - | E | - | - |
 | seco o con agua | detectada en el texto | 4 | 0.3 | - | - | - | - | - | - | - | - |
+| piedra de agua | detectada en el texto | 8 | 0.44 | - | - | - | - | - | E | - | - |
 | diamante | detectada en el texto | 27 | 0.5 | - | - | E | - | E | E | - | E |
 | afilar | detectada en el texto | 48 | 0.89 | E | E | E | E | E | E | E | E |
 | agua | detectada en el texto | 45 | 0.83 | - | - | E | - | E | E | - | E |
@@ -1482,7 +1489,7 @@ Satélite del subtema «Aceros y afilado» (Cuchillos). Responde a «piedras de 
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/piedras-de-afilar.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/piedras.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 70 KB, 906 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 904 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1649,7 +1656,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «aceros par
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/aceros-para-cuchillos.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/forja.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 854 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 852 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1689,6 +1696,7 @@ Pilar del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo bushc
 | sepas qué te falta | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | gasta más cuando sepas | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | control en trabajos finos | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
+| espiga completa | detectada en el texto | 16 | 0.57 | - | - | - | - | - | E | - | - |
 | lomo | detectada en el texto | 25 | 0.45 | - | - | - | - | - | E | - | - |
 | punta | detectada en el texto | 21 | 0.38 | - | - | - | - | - | E | - | - |
 | scandi o convexo | detectada en el texto | 5 | 0.27 | - | - | E | - | E | E | - | - |
@@ -1812,7 +1820,7 @@ Pilar del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo bushc
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/cuchillo-bushcraft-como-elegirlo ; en: https://bushcraftespana.com/en/knives/bushcraft/how-to-choose-a-bushcraft-knife (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-cuchillos.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 72 KB, 844 elementos, 4 scripts.
+- Peso del HTML: 68 KB, 842 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1856,6 +1864,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 | desollar | detectada en el texto | 8 | 0.15 | - | - | - | - | - | E | - | - |
 | caza mayor | detectada en el texto | 5 | 0.18 | - | - | - | - | - | E | - | - |
 | actividad | detectada en el texto | 22 | 0.4 | - | - | - | - | - | E | - | - |
+| cuchillo de remate | detectada en el texto | 6 | 0.33 | - | - | E | - | E | E | - | - |
 | trabajar la pieza | detectada en el texto | 3 | 0.17 | - | - | - | - | - | - | - | - |
 | cuchillo de setas | detectada en el texto | 3 | 0.17 | - | - | - | - | - | E | - | - |
 | blancas fuera del domicilio | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
@@ -1969,7 +1978,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/cuchillo-de-monte.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/monte.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 900 elementos, 4 scripts.
+- Peso del HTML: 65 KB, 898 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -2011,6 +2020,7 @@ Satélite del subtema «Cocina» (Cuchillos). Responde a «cuchillo jamonero». 
 | jamonero | detectada en el texto | 45 | 0.81 | E | E | E | E | E | E | E | E |
 | grasa | detectada en el texto | 33 | 0.6 | - | - | - | - | - | E | - | - |
 | pieza | detectada en el texto | 52 | 0.94 | - | - | E | - | E | E | - | - |
+| chaira | detectada en el texto | 29 | 0.52 | - | - | E | - | E | E | E | - |
 | soporte | detectada en el texto | 35 | 0.63 | - | - | - | - | - | E | E | - |
 | cuchillo | detectada en el texto | 85 | 1.54 | E | E | E | E | E | E | E | E |
 | loncha | detectada en el texto | 12 | 0.22 | - | - | - | - | - | E | - | - |
@@ -2123,7 +2133,7 @@ Satélite del subtema «Cocina» (Cuchillos). Responde a «cuchillo jamonero». 
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina/cuchillo-jamonero.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/jamon.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 798 elementos, 4 scripts.
+- Peso del HTML: 63 KB, 796 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -2159,8 +2169,10 @@ Satélite del subtema «Cocina» (Cuchillos). Responde a «cuchillo japonés». 
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | cuchillo japonés | principal | 11 | 0.41 | E | E | - | E | - | E | E | E |
 | doble bisel | detectada en el texto | 16 | 0.59 | - | - | - | - | - | E | - | - |
+| santoku | detectada en el texto | 24 | 0.45 | E | E | E | - | E | E | E | E |
 | cuchillos japoneses | detectada en el texto | 15 | 0.56 | - | - | E | - | E | E | - | E |
 | cuchillo | detectada en el texto | 65 | 1.21 | E | E | - | E | - | E | E | E |
+| gyuto | detectada en el texto | 23 | 0.43 | E | E | E | - | E | E | E | E |
 | filo | detectada en el texto | 45 | 0.84 | - | - | - | - | - | - | - | - |
 | japonés | detectada en el texto | 24 | 0.45 | E | E | - | E | - | E | E | E |
 | bisel | detectada en el texto | 34 | 0.63 | - | - | - | - | - | E | - | - |
@@ -2268,7 +2280,7 @@ Satélite del subtema «Cocina» (Cuchillos). Responde a «cuchillo japonés». 
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina/cuchillo-japones.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/santoku.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 961 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 959 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -2307,6 +2319,7 @@ Guía pilar de la categoría. Responde a «qué cuchillos de cocina necesito» c
 | filo | detectada en el texto | 56 | 1.03 | - | - | - | - | - | E | - | - |
 | cuchillo de pan | detectada en el texto | 8 | 0.44 | - | - | - | - | - | E | - | - |
 | cuchillos | detectada en el texto | 71 | 1.31 | E | E | E | E | E | E | E | E |
+| cuchillos de cocina | detectada en el texto | 13 | 0.72 | E | E | E | E | E | E | E | E |
 | filo en pocos cortes | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | puntilla | detectada en el texto | 13 | 0.24 | - | - | E | - | E | E | - | E |
 | afilar | detectada en el texto | 31 | 0.57 | - | - | - | - | - | E | - | - |
@@ -2440,7 +2453,7 @@ Guía pilar de la categoría. Responde a «qué cuchillos de cocina necesito» c
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina/cuchillos-de-cocina.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/cocina.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 817 elementos, 4 scripts.
+- Peso del HTML: 64 KB, 815 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -2475,9 +2488,11 @@ Satélite del subtema «Navajas» (Cuchillos). Responde a «navaja para senderis
 | navaja para senderismo | principal | 2 | 0.11 | E | E | E | E | E | T | - | E |
 | navaja | detectada en el texto | 120 | 2.21 | E | E | E | E | E | E | E | E |
 | hoja | detectada en el texto | 62 | 1.14 | - | - | - | - | - | E | - | - |
+| navaja suiza | detectada en el texto | 18 | 0.66 | - | - | E | - | E | E | E | - |
 | cierre | detectada en el texto | 30 | 0.55 | - | - | E | - | E | E | - | E |
 | navajas | detectada en el texto | 40 | 0.74 | - | - | - | E | - | E | - | E |
 | cierre de seguridad | detectada en el texto | 6 | 0.33 | - | - | E | - | E | E | - | - |
+| opinel | detectada en el texto | 25 | 0.46 | - | - | E | - | E | E | E | - |
 | guárdala en la mochila | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | navajas suizas | detectada en el texto | 6 | 0.22 | - | - | - | - | - | - | - | - |
 | mango | detectada en el texto | 28 | 0.52 | - | - | - | - | - | E | - | - |
@@ -2595,7 +2610,7 @@ Satélite del subtema «Navajas» (Cuchillos). Responde a «navaja para senderis
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/navaja-para-senderismo.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/navaja.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 71 KB, 909 elementos, 4 scripts.
+- Peso del HTML: 66 KB, 907 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -2749,7 +2764,7 @@ Pilar del subtema «Normativa» (Cuchillos). Responde a «cuchillos y navajas en
 - Hreflang: es: https://bushcraftespana.com/cuchillos/normativa/cuchillos-y-navajas-que-dice-la-ley.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/portada-ley.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 71 KB, 749 elementos, 4 scripts.
+- Peso del HTML: 66 KB, 747 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -2784,6 +2799,7 @@ Guía pilar de la categoría. Responde a «qué debe tener un cuchillo de superv
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | qué debe tener un cuchillo de supervivencia | principal | 1 | 0.12 | T | T | E | - | E | - | - | E |
+| cuchillo de supervivencia | detectada en el texto | 23 | 1.23 | E | E | E | E | E | E | - | E |
 | cuchillo | detectada en el texto | 110 | 1.96 | E | E | E | E | E | E | E | E |
 | hoja | detectada en el texto | 53 | 0.94 | - | - | E | - | E | E | - | E |
 | filo | detectada en el texto | 38 | 0.68 | - | - | E | - | E | E | - | - |
@@ -2905,7 +2921,7 @@ Guía pilar de la categoría. Responde a «qué debe tener un cuchillo de superv
 - Hreflang: es: https://bushcraftespana.com/cuchillos/supervivencia/cuchillo-de-supervivencia.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/batoning.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 72 KB, 854 elementos, 4 scripts.
+- Peso del HTML: 67 KB, 852 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3003,9 +3019,9 @@ Ficha técnica verificada de «Spyderco Tri-Angle Sharpmaker»: datos del fabric
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/spyderco-sharpmaker.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-spyderco-sharpmaker.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 324 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 322 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3017,6 +3033,7 @@ Ficha técnica verificada de «Spyderco Tri-Angle Sharpmaker»: datos del fabric
 **Historial**
 
 - 2026-12-23 · palabras: «974» → «991»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u71"></a>
 
@@ -3095,9 +3112,9 @@ Ficha técnica verificada de «Work Sharp Guided Field Sharpener»: datos del fa
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/aceros-y-afilado/work-sharp-guided-field-sharpener.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-work-sharp-guided-field-sharpener.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 329 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 327 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3109,6 +3126,7 @@ Ficha técnica verificada de «Work Sharp Guided Field Sharpener»: datos del fa
 **Historial**
 
 - 2026-12-23 · palabras: «969» → «986»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u72"></a>
 
@@ -3187,9 +3205,9 @@ Ficha técnica verificada de «Morakniv Bushcraft Black Blade (C)»: datos del f
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/morakniv-bushcraft-black.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-morakniv-bushcraft-black.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 33 KB, 352 elementos, 3 scripts.
+- Peso del HTML: 28 KB, 350 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3201,6 +3219,7 @@ Ficha técnica verificada de «Morakniv Bushcraft Black Blade (C)»: datos del f
 **Historial**
 
 - 2026-12-23 · palabras: «1089» → «1106»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u73"></a>
 
@@ -3279,9 +3298,9 @@ Ficha técnica verificada de «Morakniv Companion (C)»: datos del fabricante co
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/morakniv-companion.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-morakniv-companion.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 32 KB, 344 elementos, 3 scripts.
+- Peso del HTML: 27 KB, 342 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3293,6 +3312,7 @@ Ficha técnica verificada de «Morakniv Companion (C)»: datos del fabricante co
 **Historial**
 
 - 2026-12-23 · palabras: «1192» → «1209»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u74"></a>
 
@@ -3370,9 +3390,9 @@ Ficha técnica verificada de «Morakniv Garberg»: datos del fabricante con fech
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/morakniv-garberg.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-morakniv-garberg.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 33 KB, 350 elementos, 3 scripts.
+- Peso del HTML: 28 KB, 348 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3384,6 +3404,7 @@ Ficha técnica verificada de «Morakniv Garberg»: datos del fabricante con fech
 **Historial**
 
 - 2026-12-23 · palabras: «1173» → «1190»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u75"></a>
 
@@ -3462,9 +3483,9 @@ Ficha técnica verificada de «Tojiro DP Gyuto 210 mm»: datos del fabricante co
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina/tojiro-dp-gyuto-210.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-tojiro-dp-gyuto-210.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 332 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 330 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3476,6 +3497,7 @@ Ficha técnica verificada de «Tojiro DP Gyuto 210 mm»: datos del fabricante co
 **Historial**
 
 - 2026-12-23 · palabras: «979» → «996»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u76"></a>
 
@@ -3554,9 +3576,9 @@ Ficha técnica verificada de «Victorinox Fibrox cuchillo de chef 20 cm»: datos
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/cocina/victorinox-fibrox-chef-20.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-victorinox-fibrox-chef-20.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 330 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 328 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3568,6 +3590,7 @@ Ficha técnica verificada de «Victorinox Fibrox cuchillo de chef 20 cm»: datos
 **Historial**
 
 - 2026-12-23 · palabras: «951» → «968»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u77"></a>
 
@@ -3645,9 +3668,9 @@ Ficha técnica verificada de «Leatherman Wave+»: datos del fabricante con fech
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/leatherman-wave-plus.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-leatherman-wave-plus.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 332 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 330 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3659,6 +3682,7 @@ Ficha técnica verificada de «Leatherman Wave+»: datos del fabricante con fech
 **Historial**
 
 - 2026-12-23 · palabras: «946» → «963»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u78"></a>
 
@@ -3737,9 +3761,9 @@ Ficha técnica verificada de «Opinel N°08 Carbono»: datos del fabricante con 
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/opinel-n8-carbono.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-opinel-n8-carbono.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 328 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 326 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3751,6 +3775,7 @@ Ficha técnica verificada de «Opinel N°08 Carbono»: datos del fabricante con 
 **Historial**
 
 - 2026-12-23 · palabras: «958» → «975»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u79"></a>
 
@@ -3829,9 +3854,9 @@ Ficha técnica verificada de «Opinel N°08 Inox»: datos del fabricante con fec
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/opinel-n8-inox.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-opinel-n8-inox.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 327 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 325 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3843,6 +3868,7 @@ Ficha técnica verificada de «Opinel N°08 Inox»: datos del fabricante con fec
 **Historial**
 
 - 2026-12-23 · palabras: «1017» → «1034»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u80"></a>
 
@@ -3920,9 +3946,9 @@ Ficha técnica verificada de «Victorinox Huntsman»: datos del fabricante con f
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/victorinox-huntsman.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-victorinox-huntsman.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 337 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 335 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -3934,6 +3960,7 @@ Ficha técnica verificada de «Victorinox Huntsman»: datos del fabricante con f
 **Historial**
 
 - 2026-12-23 · palabras: «976» → «993»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u81"></a>
 
@@ -4012,9 +4039,9 @@ Ficha técnica verificada de «Victorinox Spartan»: datos del fabricante con fe
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/navajas/victorinox-spartan.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-victorinox-spartan.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 30 KB, 333 elementos, 3 scripts.
+- Peso del HTML: 25 KB, 331 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -4026,6 +4053,7 @@ Ficha técnica verificada de «Victorinox Spartan»: datos del fabricante con fe
 **Historial**
 
 - 2026-12-23 · palabras: «943» → «960»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u82"></a>
 
@@ -4104,9 +4132,9 @@ Ficha técnica verificada de «Gerber StrongArm (Coyote/Camp)»: datos del fabri
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/supervivencia/gerber-strongarm.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-gerber-strongarm.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 31 KB, 325 elementos, 3 scripts.
+- Peso del HTML: 26 KB, 323 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -4118,6 +4146,7 @@ Ficha técnica verificada de «Gerber StrongArm (Coyote/Camp)»: datos del fabri
 **Historial**
 
 - 2026-12-23 · palabras: «991» → «1008»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
 
 <a id="u83"></a>
 
@@ -4195,9 +4224,9 @@ Ficha técnica verificada de «KA-BAR Becker BK2 Companion»: datos del fabrican
 
 - Canonical: propia. Robots: `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1`.
 - Hreflang: es: https://bushcraftespana.com/cuchillos/supervivencia/ka-bar-becker-bk2.
-- Schema: BreadcrumbList (itemListElement); Product (name, description, brand, mpn, additionalProperty, url).
+- Schema: BreadcrumbList (itemListElement); TechArticle (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher, about, citation).
 - Open Graph: tipo `website`, imagen `/img/ficha-ka-bar-becker-bk2.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 32 KB, 347 elementos, 3 scripts.
+- Peso del HTML: 27 KB, 345 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -4209,3 +4238,4 @@ Ficha técnica verificada de «KA-BAR Becker BK2 Companion»: datos del fabrican
 **Historial**
 
 - 2026-12-23 · palabras: «1050» → «1067»
+- 2026-12-24 · schema: «BreadcrumbList, Product» → «BreadcrumbList, TechArticle»
