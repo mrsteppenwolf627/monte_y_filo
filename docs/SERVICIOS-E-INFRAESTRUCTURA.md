@@ -82,7 +82,7 @@ Etiqueta de seguimiento en `src/config/monetization.ts` (sobrescribible con `PUB
 
 ## KDP
 
-Los ebooks también se publican como libros en KDP desde la cuenta de KDP del propietario. Nada se sube sin aprobación expresa. Los PDF se generan con `npm run ebooks` (requiere Chrome instalado; ruta por defecto de Windows o `CHROME_PATH`).
+Los ebooks también se publican como libros en KDP desde la cuenta de KDP del propietario. Los dos están en línea en tapa blanda desde el 2026-12-20; su ASIN está en `content/ebooks.ts` (campo `amazon`) y de ahí salen los enlaces de `/ebooks` y de cada ebook. Nada se sube sin aprobación expresa. Los PDF se generan con `npm run ebooks` (requiere Chrome instalado; ruta por defecto de Windows o `CHROME_PATH`).
 
 ## Lo que no está en el repositorio
 

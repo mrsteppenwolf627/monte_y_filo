@@ -883,7 +883,7 @@ Directorio de modelos de navajas: productos para comparar. Ataca la búsqueda co
 | senderismo | detectada en el texto | 5 | 0.67 | E | E | E | - | - | E | - | E |
 | carbono | detectada en el texto | 7 | 0.93 | - | - | - | - | - | E | E | - |
 | ficha | detectada en el texto | 5 | 0.67 | - | - | - | - | - | E | - | - |
-| amazon | detectada en el texto | 5 | 0.67 | - | - | - | - | E | - | - | - |
+| acero | detectada en el texto | 4 | 0.53 | - | - | - | - | - | - | - | - |
 
 - Preguntas que responde (5): ¿Qué navaja es legal en España? · ¿Navaja suiza o multiherramienta? · ¿Cuántos centímetros de hoja bastan para senderismo? · Qué mirar en cada ficha · Cómo trabajamos esta lista
 
@@ -1846,16 +1846,16 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| cuchillo de monte | principal | 48 | 2.68 | E | E | E | E | E | E | E | E |
-| cuchillo | detectada en el texto | 143 | 2.66 | E | E | E | E | E | E | E | E |
-| caza | detectada en el texto | 32 | 0.6 | - | - | E | - | E | E | - | E |
+| cuchillo de monte | principal | 48 | 2.65 | E | E | E | E | E | E | E | E |
+| cuchillo | detectada en el texto | 143 | 2.63 | E | E | E | E | E | E | E | E |
+| caza | detectada en el texto | 32 | 0.59 | - | - | E | - | E | E | - | E |
 | punta en gota | detectada en el texto | 7 | 0.39 | - | - | - | - | - | - | - | - |
-| hoja | detectada en el texto | 47 | 0.87 | - | - | E | - | E | E | E | E |
+| hoja | detectada en el texto | 48 | 0.88 | - | - | E | - | E | E | E | E |
 | caza con licencia | detectada en el texto | 5 | 0.28 | - | - | - | - | - | - | - | - |
 | cuchillo de monte compacto | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | desollar | detectada en el texto | 8 | 0.15 | - | - | - | - | - | E | - | - |
-| caza mayor | detectada en el texto | 5 | 0.19 | - | - | - | - | - | E | - | - |
-| actividad | detectada en el texto | 22 | 0.41 | - | - | - | - | - | E | - | - |
+| caza mayor | detectada en el texto | 5 | 0.18 | - | - | - | - | - | E | - | - |
+| actividad | detectada en el texto | 22 | 0.4 | - | - | - | - | - | E | - | - |
 | trabajar la pieza | detectada en el texto | 3 | 0.17 | - | - | - | - | - | - | - | - |
 | cuchillo de setas | detectada en el texto | 3 | 0.17 | - | - | - | - | - | E | - | - |
 | blancas fuera del domicilio | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
@@ -1869,8 +1869,8 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 - Meta (157): Cuchillo de monte o de caza: para qué sirve, forma de hoja, longitud, cuchillo de remate, diferencias con el de bushcraft, fabricantes españoles y normas de…
 - H1: Cuchillo de monte: para qué sirve y en qué se diferencia
 - Migas: Bushcraft España › Cuchillos › Bushcraft y monte › Cuchillo de monte: para qué sirve y en qué se diferencia
-- Contenido: 5402 palabras, 69 párrafos (media de 37 palabras, 2 de más de 100), 3 tablas, 32 listas.
-- Recursos: FAQ 4; vídeos 2; fuentes 1; productos 0; herramienta: —; descarga: —
+- Contenido: 5458 palabras, 71 párrafos (media de 37 palabras, 2 de más de 100), 3 tablas, 32 listas.
+- Recursos: FAQ 4; vídeos 2; fuentes 1; productos 1; herramienta: —; descarga: —
 - Encabezados (palabras bajo cada uno):
   - H2 Qué se le pide a un cuchillo de monte (61)
   - H2 Formas de hoja habituales (101)
@@ -1936,7 +1936,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
   - H2 Una ruta de práctica para ganar soltura (94)
   - H2 Respeto por el entorno y por otras personas (120)
   - H2 Un cuchillo para cada etapa de la vida en el campo (210)
-  - H2 Cómo seguir (38)
+  - H2 Cómo seguir (71)
   - H2 Vídeos para profundizar (61)
   - H2 Preguntas frecuentes (0)
     - H3 ¿Qué diferencia hay entre un cuchillo de monte y uno de bushcraft? (43)
@@ -1961,6 +1961,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 - Textos de enlace que recibe: «Cuchillos Cuchillo de monte: para qué sirve y en qué se diferencia» ×14; «cuchillo de monte» ×4; «Bushcraft y monte Cuchillo de monte: para qué sirve y en qué se diferencia» ×3; «Cuchillo de monte: para qué sirve y en qué se diferencia Cuchillo de monte o de caza: para qué sirve, forma de hoja, lon» ×2; «Cuchillo de monte: para qué sirve y en qué se diferencia» ×1; «Cuchillo de monte con funda de cuero sobre musgo y corteza» ×1; «del cuchillo de monte» ×1; «guía del cuchillo de monte» ×1
 - Profundidad desde la portada: 2 clics con menú, 2 sin menú ni pie.
 - Redirecciones 301 que llegan: `/guias/cuchillo-de-monte`
+- Enlaces de afiliado: 1 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -1968,7 +1969,7 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 - Hreflang: es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/cuchillo-de-monte.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/monte.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 68 KB, 895 elementos, 4 scripts.
+- Peso del HTML: 69 KB, 900 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1979,6 +1980,8 @@ Satélite del subtema «Bushcraft y monte» (Cuchillos). Responde a «cuchillo d
 
 **Historial**
 
+- 2026-12-23 · palabras: «5402» → «5458»
+- 2026-12-23 · enlaces de afiliado: «0» → «1»
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
 - 2026-12-18 · commit `1280380`: contenido: navaja, cuchillo de monte, acero damasco y cuchillos de cocina superan las 5.000 palabras

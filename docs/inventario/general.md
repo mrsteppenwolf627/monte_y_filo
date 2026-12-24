@@ -486,30 +486,30 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - **Tipo:** Índice de ebooks · ES · index · actualizada 2026-12-17
 - **Intención:** Navegacional / categoría
 - **Puntos a mejorar:** Sin incidencias automáticas. Revisar posición real en GSC antes de decidir cambios.
-- **Observaciones:** La keyword principal «ebooks de cuchillos y bushcraft» no está completa en: meta, URL, inicio, H2-H4. Pocos enlaces internos desde contenido: 2 páginas de origen. No figura en llms.txt.
+- **Observaciones:** La keyword principal «ebooks de cuchillos y bushcraft» no está completa en: meta, URL, inicio, H2-H4. No figura en llms.txt.
 
 **Keywords**
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| ebooks de cuchillos y bushcraft | principal | 1 | 0.79 | E | E | - | - | - | - | - | - |
-| muestra gratuita | detectada en el texto | 7 | 2.22 | - | - | E | - | E | - | - | - |
-| afilado de cuchillos | detectada en el texto | 4 | 1.9 | - | - | E | - | E | - | - | - |
-| bushcraft desde cero | detectada en el texto | 4 | 1.9 | - | - | E | - | E | - | - | - |
-| formato | detectada en el texto | 6 | 0.95 | - | - | - | - | - | E | - | - |
-| ebook | detectada en el texto | 7 | 1.11 | - | - | - | - | - | E | - | - |
-| guías | detectada en el texto | 12 | 1.9 | - | - | - | - | - | E | - | - |
-| lectura | detectada en el texto | 4 | 0.63 | - | - | - | - | - | E | - | - |
-| conexión | detectada en el texto | 5 | 0.79 | - | - | - | - | - | - | - | - |
-| descargar | detectada en el texto | 4 | 0.63 | - | - | E | - | E | - | - | - |
-| orden | detectada en el texto | 5 | 0.79 | - | - | - | - | - | - | - | - |
-| gratis | detectada en el texto | 3 | 0.48 | - | - | - | - | - | E | - | - |
-| contenido | detectada en el texto | 4 | 0.63 | - | - | - | - | - | E | - | - |
-| distinto | detectada en el texto | 3 | 0.48 | - | - | - | - | - | E | - | - |
-| bushcraft | detectada en el texto | 8 | 1.27 | E | E | E | - | E | E | - | - |
-| leer | detectada en el texto | 3 | 0.48 | - | - | - | - | - | E | - | - |
+| ebooks de cuchillos y bushcraft | principal | 1 | 0.69 | E | E | - | - | - | - | - | - |
+| muestra gratuita | detectada en el texto | 7 | 1.94 | - | - | E | - | E | - | - | - |
+| afilado de cuchillos | detectada en el texto | 6 | 2.49 | - | - | E | - | E | - | - | - |
+| cuchillos y bushcraft | detectada en el texto | 3 | 1.24 | E | E | E | - | E | - | - | - |
+| bushcraft desde cero | detectada en el texto | 6 | 2.49 | - | - | E | - | E | - | - | - |
+| manual de afilado | detectada en el texto | 5 | 2.07 | - | - | - | - | - | - | - | - |
+| formato | detectada en el texto | 6 | 0.83 | - | - | - | - | - | E | - | - |
+| ebook | detectada en el texto | 7 | 0.97 | - | - | - | - | - | E | - | - |
+| guías | detectada en el texto | 12 | 1.66 | - | - | - | - | - | E | - | - |
+| lectura | detectada en el texto | 4 | 0.55 | - | - | - | - | - | E | - | - |
+| conexión | detectada en el texto | 5 | 0.69 | - | - | - | - | - | - | - | - |
+| descargar | detectada en el texto | 4 | 0.55 | - | - | E | - | E | - | - | - |
+| libro | detectada en el texto | 5 | 0.69 | - | - | - | - | - | - | - | - |
+| bushcraft | detectada en el texto | 11 | 1.52 | E | E | E | - | E | E | - | - |
+| orden | detectada en el texto | 5 | 0.69 | - | - | - | - | - | - | - | - |
+| gratis | detectada en el texto | 3 | 0.41 | - | - | - | - | - | E | - | - |
 
-- Preguntas que responde (9): ¿Los ebooks traen contenido distinto al de la web? · ¿Puedo probar antes de comprar? · ¿Las guías son gratis en la web? · Qué es un ebook de Bushcraft España · Qué ofrecen respecto a leer las guías en la web · Qué no son · Cómo funciona la compra · Cómo elegir entre los dos ebooks · Qué no encontrarás
+- Preguntas que responde (10): ¿Los ebooks traen contenido distinto al de la web? · ¿Están en Amazon? · ¿Puedo probar antes de comprar? · ¿Las guías son gratis en la web? · Qué es un ebook de Bushcraft España · Qué ofrecen respecto a leer las guías en la web · Qué no son · Cómo funciona la compra · Cómo elegir entre los dos ebooks · Qué no encontrarás
 
 **Construcción**
 
@@ -517,18 +517,19 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - Meta (145): Manuales en PDF sobre afilado de cuchillos y bushcraft desde cero, con muestra gratuita para descargar y valorar antes de decidir si los quieres.
 - H1: Ebooks de cuchillos y bushcraft
 - Migas: Bushcraft España › Ebooks de cuchillos y bushcraft
-- Contenido: 633 palabras, 9 párrafos (media de 43 palabras, 0 de más de 100), 0 tablas, 3 listas.
-- Recursos: FAQ 3
+- Contenido: 728 palabras, 11 párrafos (media de 42 palabras, 0 de más de 100), 0 tablas, 3 listas.
+- Recursos: FAQ 4
 - Encabezados (palabras bajo cada uno):
   - H2 Qué es un ebook de Bushcraft España (107)
   - H2 Qué ofrecen respecto a leer las guías en la web (37)
   - H2 Qué no son (45)
-  - H2 Cómo funciona la compra (48)
+  - H2 Cómo funciona la compra (73)
   - H2 Cómo elegir entre los dos ebooks (132)
   - H2 Qué no encontrarás (51)
   - H2 Formato y lectura (47)
   - H2 Preguntas frecuentes (0)
     - H3 ¿Los ebooks traen contenido distinto al de la web? (19)
+    - H3 ¿Están en Amazon? (24)
     - H3 ¿Puedo probar antes de comprar? (11)
     - H3 ¿Las guías son gratis en la web? (2)
 - Imágenes (2):
@@ -539,10 +540,11 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 
 - Salen del texto (4 destinos): `/ebooks/manual-de-afilado` («Manual de afilado de cuchillos»); `/ebooks/bushcraft-desde-cero` («Bushcraft desde cero»); `/aviso-legal` («aviso legal»); `/privacidad` («política de privacidad»)
 - Salen de bloques de relacionados (2): `/ebooks/bushcraft-desde-cero`, `/ebooks/manual-de-afilado`
-- Llegan desde el texto de 2 páginas: `/descargas`, `/sobre`
+- Llegan desde el texto de 3 páginas: `/afiliados`, `/descargas`, `/sobre`
 - Llegan desde bloques de 0 páginas
-- Textos de enlace que recibe: «ebooks» ×2
+- Textos de enlace que recibe: «ebooks» ×2; «nuestros libros» ×1
 - Profundidad desde la portada: 1 clics con menú, 2 sin menú ni pie.
+- Enlaces de afiliado: 2 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -550,14 +552,21 @@ Portada de la web. Presenta el proyecto y enlaza los cuatro temas. Compite por l
 - Hreflang: es: https://bushcraftespana.com/ebooks.
 - Schema: BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 20 KB, 180 elementos, 3 scripts.
+- Peso del HTML: 22 KB, 187 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
 - Respuesta inicial (24 palabras): «Manuales en PDF sobre afilado de cuchillos y bushcraft desde cero, con muestra gratuita para descargar y valorar antes de decidir si los quieres.»
-- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 9. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
+- Preguntas con FAQPage: 4. Encabezados en forma de pregunta: 10. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
 - Fuentes externas: 0 dominios.
 - Fecha visible: no. En llms.txt: no. Rastreadores de IA permitidos en robots.txt: 10.
+
+**Historial**
+
+- 2026-12-23 · palabras: «633» → «728»
+- 2026-12-23 · FAQ: «3» → «4»
+- 2026-12-23 · páginas que la enlazan: «2» → «3 · añadidos: /afiliados»
+- 2026-12-23 · enlaces de afiliado: «0» → «2»
 
 ## Herramienta · ES
 
@@ -885,24 +894,23 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| bushcraft desde cero (ebook) | principal | 1 | 0.8 | - | - | - | - | - | - | - | E |
-| orden para aprender | detectada en el texto | 3 | 1.8 | - | - | - | - | - | - | - | - |
-| ebook | detectada en el texto | 6 | 1.2 | - | - | E | - | E | E | - | E |
-| bushcraft para principiantes | detectada en el texto | 3 | 1.8 | - | - | - | - | - | - | - | - |
-| guías | detectada en el texto | 7 | 1.4 | - | - | - | - | - | E | - | - |
-| nudos | detectada en el texto | 5 | 1.0 | - | - | E | - | E | - | - | E |
-| siete | detectada en el texto | 3 | 0.6 | - | - | - | - | - | E | - | - |
-| bushcraft | detectada en el texto | 9 | 1.8 | E | E | E | E | - | - | - | E |
-| gratis | detectada en el texto | 3 | 0.6 | - | - | - | - | - | - | - | - |
-| cero | detectada en el texto | 3 | 0.6 | E | E | - | E | - | - | - | E |
-| fuego | detectada en el texto | 6 | 1.2 | - | - | E | - | E | - | - | E |
-| muestra | detectada en el texto | 3 | 0.6 | - | - | E | - | - | - | - | - |
-| tarp | detectada en el texto | 4 | 0.8 | - | - | - | - | - | - | E | - |
-| leer | detectada en el texto | 3 | 0.6 | - | - | - | - | - | E | - | - |
-| montaña | detectada en el texto | 4 | 0.8 | - | - | - | - | - | - | - | - |
-| cuchillo | detectada en el texto | 5 | 1.0 | - | - | E | - | E | - | - | E |
+| bushcraft desde cero (ebook) | principal | 1 | 0.68 | - | - | - | - | - | - | - | E |
+| orden para aprender | detectada en el texto | 3 | 1.52 | - | - | - | - | - | - | - | - |
+| ebook | detectada en el texto | 7 | 1.18 | - | - | E | - | E | E | - | E |
+| bushcraft para principiantes | detectada en el texto | 3 | 1.52 | - | - | - | - | - | - | - | - |
+| libro | detectada en el texto | 4 | 0.68 | - | - | - | - | - | E | - | - |
+| bushcraft | detectada en el texto | 11 | 1.86 | E | E | E | E | - | - | - | E |
+| guías | detectada en el texto | 7 | 1.18 | - | - | - | - | - | E | - | - |
+| nudos | detectada en el texto | 5 | 0.84 | - | - | E | - | E | - | - | E |
+| siete | detectada en el texto | 3 | 0.51 | - | - | - | - | - | E | - | - |
+| gratis | detectada en el texto | 3 | 0.51 | - | - | - | - | - | - | - | - |
+| fuego | detectada en el texto | 6 | 1.01 | - | - | E | - | E | - | - | E |
+| muestra | detectada en el texto | 3 | 0.51 | - | - | E | - | - | - | - | - |
+| blanda | detectada en el texto | 3 | 0.51 | - | - | - | - | - | - | - | - |
+| tarp | detectada en el texto | 4 | 0.68 | - | - | - | - | - | - | E | - |
+| leer | detectada en el texto | 3 | 0.51 | - | - | - | - | - | E | - | - |
 
-- Preguntas que responde (6): ¿Qué guías incluye? · ¿Sirve si no tengo experiencia? · ¿Puedo leer las guías sin comprarlo? · Qué incluye · Cómo leerlo · Cómo encaja con el resto del sitio
+- Preguntas que responde (7): ¿Qué guías incluye? · ¿Sirve si no tengo experiencia? · ¿Se puede comprar en papel? · ¿Puedo leer las guías sin comprarlo? · Qué incluye · Cómo leerlo · Cómo encaja con el resto del sitio
 
 **Construcción**
 
@@ -910,10 +918,12 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 - Meta (131): Ebook en PDF para empezar en bushcraft: qué es, qué cuchillo llevar, fuego, refugio, nudos, agua y seguridad, con muestra gratuita.
 - H1: Bushcraft desde cero
 - Migas: Bushcraft España › Ebooks › Bushcraft desde cero
-- Contenido: 510 palabras, 11 párrafos (media de 28 palabras, 0 de más de 100), 0 tablas, 2 listas.
-- Recursos: FAQ 3
+- Contenido: 601 palabras, 14 párrafos (media de 27 palabras, 0 de más de 100), 0 tablas, 2 listas.
+- Recursos: FAQ 4
 - Encabezados (palabras bajo cada uno):
-  - H2 Qué incluye (105)
+  - H2 Qué incluye (79)
+  - H2 Libro en papel (58)
+  - H2 Ebook completo en PDF (31)
   - H2 Para quién es este ebook (54)
   - H2 Los siete capítulos (90)
   - H2 Cómo leerlo (54)
@@ -922,6 +932,7 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
   - H2 Preguntas frecuentes (0)
     - H3 ¿Qué guías incluye? (9)
     - H3 ¿Sirve si no tengo experiencia? (11)
+    - H3 ¿Se puede comprar en papel? (16)
     - H3 ¿Puedo leer las guías sin comprarlo? (7)
 - Imágenes (1):
   - `/img/campamento.webp` 1344×756, 238 KB, srcset, lazy. Alt: «Campamento con tarp y una pequeña hoguera en un pinar al amanecer»
@@ -933,6 +944,7 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 - Llegan desde bloques de 1 páginas: `/ebooks`
 - Textos de enlace que recibe: «Bushcraft desde cero» ×4; «Bushcraft desde cero Ebook en PDF para empezar: qué es, qué cuchillo llevar, fuego, refugio, nudos, agua y seguridad.» ×1
 - Profundidad desde la portada: 2 clics con menú, 2 sin menú ni pie.
+- Enlaces de afiliado: 1 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -940,14 +952,21 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 - Hreflang: es: https://bushcraftespana.com/ebooks/bushcraft-desde-cero.
 - Schema: BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 21 KB, 193 elementos, 4 scripts.
+- Peso del HTML: 23 KB, 201 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
 - Respuesta inicial (16 palabras): «Ebook en PDF para empezar: qué es, qué cuchillo llevar, fuego, refugio, nudos, agua y seguridad.»
-- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 6. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
+- Preguntas con FAQPage: 4. Encabezados en forma de pregunta: 7. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
 - Fuentes externas: 0 dominios.
 - Fecha visible: no. En llms.txt: sí. Rastreadores de IA permitidos en robots.txt: 10.
+
+**Historial**
+
+- 2026-12-23 · palabras: «510» → «601»
+- 2026-12-23 · encabezados H2: «7» → «9 · añadidos: Libro en papel, Ebook completo en PDF»
+- 2026-12-23 · FAQ: «3» → «4»
+- 2026-12-23 · enlaces de afiliado: «0» → «1»
 
 <a id="u98"></a>
 
@@ -964,24 +983,24 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| manual de afilado de cuchillos (ebook) | principal | 1 | 1.13 | - | - | - | - | - | - | - | E |
-| cuchillos de monte | detectada en el texto | 3 | 1.69 | - | - | - | - | - | - | - | - |
-| aceros para cuchillos | detectada en el texto | 4 | 2.26 | - | - | - | - | - | - | - | T |
-| muestra gratuita | detectada en el texto | 3 | 1.13 | - | - | E | - | - | - | - | - |
-| piedras de afilar | detectada en el texto | 4 | 2.26 | - | - | E | - | - | - | E | - |
-| manual | detectada en el texto | 7 | 1.32 | E | E | - | E | - | E | - | E |
-| aceros | detectada en el texto | 8 | 1.5 | - | - | E | - | E | - | - | E |
-| afilar | detectada en el texto | 10 | 1.88 | - | - | E | - | - | - | E | - |
-| muestra | detectada en el texto | 5 | 0.94 | - | - | E | - | - | E | - | - |
-| piedras | detectada en el texto | 8 | 1.5 | - | - | E | - | E | - | E | E |
-| ebook | detectada en el texto | 4 | 0.75 | - | - | E | - | E | - | - | E |
-| afilado | detectada en el texto | 7 | 1.32 | E | E | E | E | E | - | - | E |
-| cuchillos | detectada en el texto | 8 | 1.5 | E | E | - | - | - | - | - | E |
-| guías | detectada en el texto | 6 | 1.13 | - | - | E | - | E | - | - | E |
-| granos | detectada en el texto | 3 | 0.56 | - | - | - | - | - | - | - | - |
-| conexión | detectada en el texto | 3 | 0.56 | - | - | E | - | E | - | - | - |
+| manual de afilado de cuchillos (ebook) | principal | 1 | 0.96 | - | - | - | - | - | - | - | E |
+| manual de afilado | detectada en el texto | 3 | 1.44 | E | E | - | E | - | - | - | E |
+| afilado de cuchillos | detectada en el texto | 3 | 1.44 | E | E | - | - | - | - | - | E |
+| cuchillos de monte | detectada en el texto | 3 | 1.44 | - | - | - | - | - | - | - | - |
+| aceros para cuchillos | detectada en el texto | 4 | 1.92 | - | - | - | - | - | - | - | T |
+| muestra gratuita | detectada en el texto | 3 | 0.96 | - | - | E | - | - | - | - | - |
+| manual | detectada en el texto | 8 | 1.28 | E | E | - | E | - | E | - | E |
+| piedras de afilar | detectada en el texto | 4 | 1.92 | - | - | E | - | - | - | E | - |
+| aceros | detectada en el texto | 8 | 1.28 | - | - | E | - | E | - | - | E |
+| afilar | detectada en el texto | 10 | 1.6 | - | - | E | - | - | - | E | - |
+| libro | detectada en el texto | 4 | 0.64 | - | - | - | - | - | E | - | - |
+| ebook | detectada en el texto | 5 | 0.8 | - | - | E | - | E | E | - | E |
+| muestra | detectada en el texto | 5 | 0.8 | - | - | E | - | - | E | - | - |
+| afilado | detectada en el texto | 8 | 1.28 | E | E | E | E | E | - | - | E |
+| piedras | detectada en el texto | 8 | 1.28 | - | - | E | - | E | - | E | E |
+| cuchillos | detectada en el texto | 9 | 1.44 | E | E | - | - | - | - | - | E |
 
-- Preguntas que responde (8): ¿Qué incluye? · ¿Hay muestra? · ¿Necesito material especial? · Qué incluye · Qué aprenderás en cada parte · Cómo completarlo · Qué no es este manual · Cómo usar el manual en la práctica
+- Preguntas que responde (9): ¿Qué incluye? · ¿Hay muestra? · ¿Se puede comprar en papel? · ¿Necesito material especial? · Qué incluye · Qué aprenderás en cada parte · Cómo completarlo · Qué no es este manual · Cómo usar el manual en la práctica
 
 **Construcción**
 
@@ -989,10 +1008,12 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 - Meta (146): Ebook en PDF con las guías de afilado con piedra, piedras de afilar y aceros reunidas y ordenadas para leerlas sin conexión, con muestra gratuita.
 - H1: Manual de afilado de cuchillos
 - Migas: Bushcraft España › Ebooks › Manual de afilado de cuchillos
-- Contenido: 539 palabras, 11 párrafos (media de 29 palabras, 0 de más de 100), 0 tablas, 3 listas.
-- Recursos: FAQ 3
+- Contenido: 632 palabras, 14 párrafos (media de 28 palabras, 0 de más de 100), 0 tablas, 3 listas.
+- Recursos: FAQ 4
 - Encabezados (palabras bajo cada uno):
-  - H2 Qué incluye (76)
+  - H2 Qué incluye (50)
+  - H2 Libro en papel (60)
+  - H2 Ebook completo en PDF (31)
   - H2 Para quién es este manual (55)
   - H2 Qué aprenderás en cada parte (97)
   - H2 Cómo completarlo (39)
@@ -1002,6 +1023,7 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
   - H2 Preguntas frecuentes (0)
     - H3 ¿Qué incluye? (19)
     - H3 ¿Hay muestra? (8)
+    - H3 ¿Se puede comprar en papel? (16)
     - H3 ¿Necesito material especial? (17)
 - Imágenes (1):
   - `/img/piedras.webp` 1344×756, 102 KB, srcset, lazy. Alt: «Tres piedras de afilar y un asentador de cuero sobre una mesa»
@@ -1013,6 +1035,7 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 - Llegan desde bloques de 1 páginas: `/ebooks`
 - Textos de enlace que recibe: «Manual de afilado de cuchillos» ×3; «Manual de afilado de cuchillos Ebook en PDF con las guías de afilado, piedras y aceros reunidas y ordenadas para tenerla» ×1
 - Profundidad desde la portada: 2 clics con menú, 2 sin menú ni pie.
+- Enlaces de afiliado: 1 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -1020,14 +1043,21 @@ Ficha de ebook en PDF con muestra gratuita. Ataca la búsqueda del título y con
 - Hreflang: es: https://bushcraftespana.com/ebooks/manual-de-afilado.
 - Schema: BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `website`, imagen `/img/piedras.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 21 KB, 187 elementos, 4 scripts.
+- Peso del HTML: 22 KB, 195 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
 - Respuesta inicial (20 palabras): «Ebook en PDF con las guías de afilado, piedras y aceros reunidas y ordenadas para tenerlas a mano sin conexión.»
-- Preguntas con FAQPage: 3. Encabezados en forma de pregunta: 8. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
+- Preguntas con FAQPage: 4. Encabezados en forma de pregunta: 9. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
 - Fuentes externas: 0 dominios.
 - Fecha visible: no. En llms.txt: sí. Rastreadores de IA permitidos en robots.txt: 10.
+
+**Historial**
+
+- 2026-12-23 · palabras: «539» → «632»
+- 2026-12-23 · encabezados H2: «8» → «10 · añadidos: Libro en papel, Ebook completo en PDF»
+- 2026-12-23 · FAQ: «3» → «4»
+- 2026-12-23 · enlaces de afiliado: «0» → «1»
 
 ## Informativa · ES
 
@@ -1046,15 +1076,15 @@ Página legal o informativa obligatoria. No compite por tráfico; sirve para con
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| afiliación | principal | 3 | 0.87 | E | E | - | - | - | E | - | E |
-| comisión | detectada en el texto | 6 | 1.75 | - | - | - | - | - | E | - | - |
-| enlaces | detectada en el texto | 6 | 1.75 | - | - | E | - | E | E | - | - |
-| producto | detectada en el texto | 4 | 1.17 | - | - | - | - | - | - | - | - |
-| enlace | detectada en el texto | 3 | 0.87 | - | - | - | - | - | - | - | - |
-| amazon | detectada en el texto | 5 | 1.46 | - | - | E | - | E | - | - | - |
-| compra | detectada en el texto | 3 | 0.87 | - | - | - | - | - | - | - | - |
-| página | detectada en el texto | 3 | 0.87 | - | - | - | - | E | - | - | E |
-| datos | detectada en el texto | 3 | 0.87 | - | - | - | - | - | - | - | - |
+| afiliación | principal | 3 | 0.81 | E | E | - | - | - | E | - | E |
+| comisión | detectada en el texto | 6 | 1.62 | - | - | - | - | - | E | - | - |
+| enlaces | detectada en el texto | 7 | 1.89 | - | - | E | - | E | E | - | - |
+| producto | detectada en el texto | 4 | 1.08 | - | - | - | - | - | - | - | - |
+| enlace | detectada en el texto | 3 | 0.81 | - | - | - | - | - | - | - | - |
+| amazon | detectada en el texto | 5 | 1.35 | - | - | E | - | E | - | - | - |
+| guías | detectada en el texto | 3 | 0.81 | - | - | - | - | - | - | - | - |
+| página | detectada en el texto | 3 | 0.81 | - | - | - | - | E | - | - | E |
+| datos | detectada en el texto | 3 | 0.81 | - | - | - | - | - | - | - | - |
 
 - Preguntas que responde (3): Cómo funciona la afiliación · Qué no cambia la comisión · Dónde verás los enlaces
 
@@ -1064,16 +1094,16 @@ Página legal o informativa obligatoria. No compite por tráfico; sirve para con
 - Meta (160): Como Afiliado de Amazon obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste extra para ti. Los enlaces de afiliado se…
 - H1: Afiliación
 - Migas: Bushcraft España › Afiliación
-- Contenido: 349 palabras, 6 párrafos (media de 38 palabras, 0 de más de 100), 0 tablas, 1 listas.
+- Contenido: 379 palabras, 6 párrafos (media de 43 palabras, 0 de más de 100), 0 tablas, 1 listas.
 - Encabezados (palabras bajo cada uno):
-  - H2 Cómo funciona la afiliación (89)
+  - H2 Cómo funciona la afiliación (101)
   - H2 Qué no cambia la comisión (105)
-  - H2 Dónde verás los enlaces (37)
+  - H2 Dónde verás los enlaces (55)
   - H2 Nuestro compromiso (60)
 
 **Enlazado**
 
-- Salen del texto (3 destinos): `/equipo` («directorios de material»); `/aviso-legal` («aviso legal»); `/sobre` («Sobre la web»)
+- Salen del texto (4 destinos): `/equipo` («directorios de material»); `/ebooks` («nuestros libros»); `/aviso-legal` («aviso legal»); `/sobre` («Sobre la web»)
 - Llegan desde el texto de 18 páginas: `/cuchillos`, `/cuchillos/aceros-y-afilado/directorio`, `/cuchillos/bushcraft-y-monte/directorio`, `/cuchillos/cocina/directorio`, `/cuchillos/navajas/directorio`, `/cuchillos/supervivencia/directorio`, `/equipamiento-acampada`, `/equipamiento-acampada/hamacas-y-vivac/directorio`, `/equipamiento-acampada/hornillos/directorio`, `/equipamiento-acampada/sacos-de-dormir/directorio`, `/equipamiento-acampada/tiendas-de-campana/directorio`, `/equipamiento-bushcraft`, `/equipamiento-bushcraft/agua/directorio`, `/equipamiento-bushcraft/hachas-y-sierras/directorio`, `/equipamiento-bushcraft/material-de-fuego/directorio`, `/equipamiento-bushcraft/mochilas/directorio`, `/equipo`, `/sobre`
 - Llegan desde bloques de 0 páginas
 - Textos de enlace que recibe: «página de afiliación» ×18
@@ -1085,7 +1115,7 @@ Página legal o informativa obligatoria. No compite por tráfico; sirve para con
 - Hreflang: es: https://bushcraftespana.com/afiliados ; en: https://bushcraftespana.com/en/affiliates (recíproco).
 - Schema: BreadcrumbList (itemListElement).
 - Open Graph: tipo `website`, imagen `/img/campamento.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 16 KB, 141 elementos, 3 scripts.
+- Peso del HTML: 16 KB, 142 elementos, 3 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1093,6 +1123,11 @@ Página legal o informativa obligatoria. No compite por tráfico; sirve para con
 - Preguntas con FAQPage: 0. Encabezados en forma de pregunta: 3. Datos con unidad: 0 (0.0 por cada 1.000 palabras).
 - Fuentes externas: 0 dominios.
 - Fecha visible: no. En llms.txt: no. Rastreadores de IA permitidos en robots.txt: 10.
+
+**Historial**
+
+- 2026-12-23 · palabras: «349» → «379»
+- 2026-12-23 · enlaces en el texto: «3» → «4 · añadidos: /ebooks»
 
 <a id="u100"></a>
 

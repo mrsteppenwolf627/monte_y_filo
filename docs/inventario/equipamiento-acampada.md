@@ -537,8 +537,8 @@ Directorio de modelos de hornillos: productos para comparar. Ataca la búsqueda 
 | amazon | detectada en el texto | 5 | 0.81 | - | - | - | - | - | - | - | - |
 | quién | detectada en el texto | 5 | 0.81 | - | - | E | - | - | - | - | - |
 | sistema | detectada en el texto | 4 | 0.65 | - | - | - | - | - | E | - | - |
-| ficha | detectada en el texto | 3 | 0.49 | - | - | - | - | - | - | - | - |
 | lista | detectada en el texto | 4 | 0.65 | - | - | - | - | - | E | - | - |
+| ficha | detectada en el texto | 3 | 0.49 | - | - | - | - | - | - | - | - |
 
 - Preguntas que responde (4): ¿Sirve cualquier cartucho de gas? · ¿Gas o alcohol? · ¿Se puede usar en cualquier sitio? · Cómo trabajamos esta lista
 
@@ -623,9 +623,9 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 | fibra | detectada en el texto | 5 | 0.81 | - | - | - | - | - | E | - | - |
 | mínima | detectada en el texto | 4 | 0.65 | - | - | - | - | - | - | - | - |
 | quién | detectada en el texto | 4 | 0.65 | - | - | E | - | - | - | - | - |
-| amazon | detectada en el texto | 5 | 0.81 | - | - | - | - | E | - | - | - |
 | modelos | detectada en el texto | 5 | 0.81 | E | E | - | - | - | E | - | E |
 | suelo | detectada en el texto | 3 | 0.48 | - | - | - | - | - | - | - | - |
+| amazon | detectada en el texto | 5 | 0.81 | - | - | - | - | E | - | - | - |
 | lista | detectada en el texto | 5 | 0.81 | - | - | - | - | - | E | - | - |
 
 - Preguntas que responde (6): ¿Plumón o fibra? · ¿Qué temperatura miro? · ¿Necesito esterilla? · Qué comparar entre modelos · Cómo trabajamos esta lista · Qué esperar de una lista de modelos
@@ -710,9 +710,9 @@ Directorio de modelos de la categoría: compara modelos concretos (para quién e
 | dentro | detectada en el texto | 4 | 0.63 | - | - | - | - | E | E | - | - |
 | existe | detectada en el texto | 3 | 0.47 | - | - | - | - | - | - | - | - |
 | camping | detectada en el texto | 3 | 0.47 | - | - | - | - | - | E | - | - |
-| amazon | detectada en el texto | 5 | 0.78 | - | - | - | - | - | - | - | - |
 | personas | detectada en el texto | 3 | 0.47 | - | - | - | - | - | - | - | - |
 | suelo | detectada en el texto | 3 | 0.47 | - | - | - | - | - | - | - | - |
+| amazon | detectada en el texto | 5 | 0.78 | - | - | - | - | - | - | - | - |
 | lista | detectada en el texto | 5 | 0.78 | - | - | - | - | - | E | - | - |
 
 - Preguntas que responde (4): ¿Cuánto debe pesar una tienda de mochileo? · ¿Qué columna de agua es suficiente? · ¿Se puede cocinar dentro de la tienda? · Cómo trabajamos esta lista

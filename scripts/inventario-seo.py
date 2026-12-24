@@ -689,6 +689,7 @@ def sheets(rows, history, full):
     out.append(("Schema", ["URL", "Tipo", "Campos"], [[r["URL"], s["tipo"], ", ".join(s["campos"])] for r in rows for s in r["_d"]["schema"]]))
     if full:
         out.append(("GSC páginas", ["Fecha", "Periodo", "URL", "Clics", "Impresiones", "CTR", "Posición"], [[m["fecha"], m["periodo"], r["URL"], m["clics"], m["impresiones"], m["ctr"], m["posicion"]] for r in rows for m in r["_d"]["gsc"]]))
+        out.append(("GSC consultas", ["Fecha", "Periodo", "Consulta", "URL", "Clics", "Impresiones", "CTR", "Posición"], [[m["fecha"], m["periodo"], q["consulta"], q["url"], q["clics"], q["impresiones"], q.get("ctr", ""), q["posicion"]] for m in load_json(PRIV / "gsc.json").get("mediciones", []) for q in m.get("consultas", [])]))
     out.append(("Historial de cambios", ["Fecha", "URL", "Campo", "Antes", "Después"], history))
     out.append(("Commits por guía", ["URL", "Fecha", "Commit", "Asunto"], [[r["URL"], c["fecha"], c["commit"], c["asunto"]] for r in rows for c in r["_d"]["commits"]]))
     out.append(("Cronología del sitio", ["Fecha", "Commit", "Asunto"], timeline()))
@@ -781,6 +782,8 @@ def sheet_md(r, history, full):
         o += ["", "**Search Console**", ""]
         ix = d["gsc_index"]
         o.append(f"- Indexación: {ix.get('estado', 'sin comprobar')}" + (f" (comprobado {ix['fecha']})" if ix.get("fecha") else "") + (f"; solicitada el {ix['solicitada']}" if ix.get("solicitada") else "") + ".")
+        if ix.get("incidencia"):
+            o.append(f"- Incidencia en Search Console: {ix['incidencia']}.")
         if d["gsc"]:
             o += ["", "| Fecha | Periodo | Clics | Impresiones | CTR | Posición |", "|---|---|---|---|---|---|"] + [f"| {m['fecha']} | {m['periodo']} | {m['clics']} | {m['impresiones']} | {m['ctr']} | {m['posicion']} |" for m in d["gsc"]]
         else:
@@ -890,6 +893,11 @@ def markdown(rows, history, full):
             top = sorted(ok, key=lambda r: (-(r["GSC: impresiones"] or 0), r["ID"]))
             out += [f"Periodo: {top[0]['GSC: periodo']}. Total: {sum(r['GSC: clics'] or 0 for r in ok)} clics y {sum(r['GSC: impresiones'] or 0 for r in ok)} impresiones (suma por página).", "", "| URL | Clics | Impresiones | CTR | Posición |", "|---|---|---|---|---|"]
             out += [f"| `{r['URL']}` | {r['GSC: clics']} | {r['GSC: impresiones']} | {r['GSC: CTR']} | {r['GSC: posición']} |" for r in top if r["GSC: impresiones"]] + [""]
+            last = load_json(PRIV / "gsc.json")["mediciones"][-1]
+            if last.get("otras_urls"):
+                out += ["URLs antiguas que Google todavía muestra:", "", "| URL | Redirige a | Clics | Impresiones | Posición |", "|---|---|---|---|---|"] + [f"| `{u}` | `{m['redirige_a']}` | {m['clics']} | {m['impresiones']} | {m['posicion']} |" for u, m in last["otras_urls"].items()] + [""]
+            if last.get("consultas"):
+                out += ["Consultas (una consulta sin URL es un total del sitio, no de una página):", "", "| Consulta | URL | Clics | Impresiones | Posición |", "|---|---|---|---|---|"] + [f"| {esc(q['consulta'])} | {q['url'] or '—'} | {q['clics']} | {q['impresiones']} | {q['posicion']} |" for q in last["consultas"]] + [""]
         else:
             out += ["Rendimiento (clics, impresiones y posición): sin datos exportados todavía.", ""]
     out += ["## Índice de URLs", "", "| ID | URL | Tipo | Keyword principal | " + ("Vol. | KD | Indexación | " if full else "") + "Palabras | Enlazan (texto) | Puntos a mejorar |", "|---|---|---|---|" + ("---|---|---|" if full else "") + "---|---|---|"]

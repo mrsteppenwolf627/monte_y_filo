@@ -709,8 +709,8 @@ Directorio de modelos de mochilas: productos para comparar. Ataca la búsqueda c
 | carga | detectada en el texto | 6 | 0.98 | - | - | - | - | - | E | - | - |
 | cinturón | detectada en el texto | 4 | 0.65 | - | - | - | - | - | - | - | - |
 | senderismo | detectada en el texto | 4 | 0.65 | - | - | - | - | - | - | - | - |
-| amazon | detectada en el texto | 5 | 0.81 | - | - | - | - | - | - | - | - |
 | peso | detectada en el texto | 6 | 0.98 | - | - | - | - | - | - | - | - |
+| amazon | detectada en el texto | 5 | 0.81 | - | - | - | - | - | - | - | - |
 | quién | detectada en el texto | 4 | 0.65 | - | - | - | - | - | - | - | - |
 | puedes | detectada en el texto | 3 | 0.49 | - | - | - | - | E | - | - | E |
 

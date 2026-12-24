@@ -345,7 +345,7 @@
    "meta": "Manuales en PDF sobre afilado de cuchillos y bushcraft desde cero, con muestra gratuita para descargar y valorar antes de decidir si los quieres.",
    "H1": "Ebooks de cuchillos y bushcraft",
    "keyword": "ebooks de cuchillos y bushcraft",
-   "palabras": 633,
+   "palabras": 728,
    "encabezados H2": [
     "Qué es un ebook de Bushcraft España",
     "Qué ofrecen respecto a leer las guías en la web",
@@ -357,7 +357,7 @@
     "Preguntas frecuentes"
    ],
    "schema": "BreadcrumbList, FAQPage",
-   "FAQ": 3,
+   "FAQ": 4,
    "imágenes": [
     "/img/piedras.webp",
     "/img/campamento.webp"
@@ -369,11 +369,12 @@
     "/privacidad"
    ],
    "páginas que la enlazan": [
+    "/afiliados",
     "/descargas",
     "/sobre"
    ],
    "fuentes externas": [],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 2,
    "hreflang": "es: https://bushcraftespana.com/ebooks",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -2103,7 +2104,7 @@
    "meta": "Cómo hacer fuego en el campo paso a paso: triángulo del fuego, yesca, astillas y leña, estructuras, fuego con lluvia, normas en España y cómo apagarlo del todo.",
    "H1": "Cómo hacer fuego en el campo (cuando está permitido)",
    "keyword": "cómo hacer fuego en el campo (cuando está permitido)",
-   "palabras": 5508,
+   "palabras": 5561,
    "encabezados H2": [
     "Lo primero: ¿puedes hacer fuego?",
     "El triángulo del fuego",
@@ -2184,7 +2185,7 @@
     "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21339",
     "https://www.miteco.gob.es/es/biodiversidad/temas/incendios-forestales.html"
    ],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 1,
    "hreflang": "es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -2384,7 +2385,7 @@
    "meta": "Nudos de acampada: as de guía, ballestrinque, nudo tensor y vuelta con dos cotes, paso a paso, usos, errores y tipos de cuerda; no válidos para asegurar…",
    "H1": "Nudos de acampada: los cuatro que resuelven casi todo",
    "keyword": "nudos de acampada",
-   "palabras": 5367,
+   "palabras": 5423,
    "encabezados H2": [
     "Cuerda: qué llevar",
     "1. As de guía",
@@ -2465,7 +2466,7 @@
    "fuentes externas": [
     "https://es.wikipedia.org/wiki/Nudo"
    ],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 1,
    "hreflang": "es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -2570,7 +2571,7 @@
    "meta": "Bushcraft para principiantes: qué es, plan de aprendizaje en 8 pasos, material mínimo, errores típicos, normas en España y cómo practicar con seguridad.",
    "H1": "Bushcraft para principiantes: por dónde empezar",
    "keyword": "bushcraft para principiantes",
-   "palabras": 5400,
+   "palabras": 5471,
    "encabezados H2": [
     "Qué vas a aprender y para qué sirve",
     "Plan de aprendizaje en ocho pasos",
@@ -2660,7 +2661,7 @@
     "https://www.fedme.es/",
     "https://www.miteco.gob.es/es/biodiversidad/temas/incendios-forestales.html"
    ],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 3,
    "hreflang": "es: https://bushcraftespana.com/consejos-bushcraft/iniciacion/bushcraft-para-principiantes ; en: https://bushcraftespana.com/en/bushcraft-tips/getting-started/bushcraft-for-beginners",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -2762,7 +2763,7 @@
    "meta": "Botiquín y seguridad en montaña: qué llevar, cómo actuar ante heridas, esguinces, ampollas, picaduras, hipotermia y golpe de calor, y cuándo llamar al 112.",
    "H1": "Botiquín y seguridad en montaña: lo básico",
    "keyword": "botiquín y seguridad en montaña",
-   "palabras": 5390,
+   "palabras": 5451,
    "encabezados H2": [
     "Qué llevar en el botiquín",
     "Cómo actuar: la secuencia básica",
@@ -2851,7 +2852,7 @@
     "https://www.cruzroja.es/",
     "https://www.fedme.es/"
    ],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 2,
    "hreflang": "es: https://bushcraftespana.com/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -3478,7 +3479,7 @@
    "meta": "Cuchillo de monte o de caza: para qué sirve, forma de hoja, longitud, cuchillo de remate, diferencias con el de bushcraft, fabricantes españoles y normas de…",
    "H1": "Cuchillo de monte: para qué sirve y en qué se diferencia",
    "keyword": "cuchillo de monte",
-   "palabras": 5402,
+   "palabras": 5458,
    "encabezados H2": [
     "Qué se le pide a un cuchillo de monte",
     "Formas de hoja habituales",
@@ -3569,7 +3570,7 @@
    "fuentes externas": [
     "https://www.boe.es/buscar/act.php?id=BOE-A-1993-6202"
    ],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 1,
    "hreflang": "es: https://bushcraftespana.com/cuchillos/bushcraft-y-monte/cuchillo-de-monte",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -6294,9 +6295,11 @@
    "meta": "Ebook en PDF para empezar en bushcraft: qué es, qué cuchillo llevar, fuego, refugio, nudos, agua y seguridad, con muestra gratuita.",
    "H1": "Bushcraft desde cero",
    "keyword": "bushcraft desde cero (ebook)",
-   "palabras": 510,
+   "palabras": 601,
    "encabezados H2": [
     "Qué incluye",
+    "Libro en papel",
+    "Ebook completo en PDF",
     "Para quién es este ebook",
     "Los siete capítulos",
     "Cómo leerlo",
@@ -6305,7 +6308,7 @@
     "Preguntas frecuentes"
    ],
    "schema": "BreadcrumbList, FAQPage",
-   "FAQ": 3,
+   "FAQ": 4,
    "imágenes": [
     "/img/campamento.webp"
    ],
@@ -6326,7 +6329,7 @@
     "/ebooks"
    ],
    "fuentes externas": [],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 1,
    "hreflang": "es: https://bushcraftespana.com/ebooks/bushcraft-desde-cero",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -6336,9 +6339,11 @@
    "meta": "Ebook en PDF con las guías de afilado con piedra, piedras de afilar y aceros reunidas y ordenadas para leerlas sin conexión, con muestra gratuita.",
    "H1": "Manual de afilado de cuchillos",
    "keyword": "manual de afilado de cuchillos (ebook)",
-   "palabras": 539,
+   "palabras": 632,
    "encabezados H2": [
     "Qué incluye",
+    "Libro en papel",
+    "Ebook completo en PDF",
     "Para quién es este manual",
     "Qué aprenderás en cada parte",
     "Cómo completarlo",
@@ -6348,7 +6353,7 @@
     "Preguntas frecuentes"
    ],
    "schema": "BreadcrumbList, FAQPage",
-   "FAQ": 3,
+   "FAQ": 4,
    "imágenes": [
     "/img/piedras.webp"
    ],
@@ -6366,7 +6371,7 @@
     "/ebooks"
    ],
    "fuentes externas": [],
-   "enlaces de afiliado": 0,
+   "enlaces de afiliado": 1,
    "hreflang": "es: https://bushcraftespana.com/ebooks/manual-de-afilado",
    "indexación": "index",
    "actualizada": "2026-12-17"
@@ -6376,7 +6381,7 @@
    "meta": "Como Afiliado de Amazon obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste extra para ti. Los enlaces de afiliado se…",
    "H1": "Afiliación",
    "keyword": "afiliación",
-   "palabras": 349,
+   "palabras": 379,
    "encabezados H2": [
     "Cómo funciona la afiliación",
     "Qué no cambia la comisión",
@@ -6388,6 +6393,7 @@
    "imágenes": [],
    "enlaces en el texto": [
     "/aviso-legal",
+    "/ebooks",
     "/equipo",
     "/sobre"
    ],

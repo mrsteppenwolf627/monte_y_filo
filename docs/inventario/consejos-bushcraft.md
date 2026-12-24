@@ -358,13 +358,13 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | cómo hacer fuego en el campo (cuando está permitido) | principal | 1 | 0.16 | E | E | - | - | - | - | - | E |
-| fuego | detectada en el texto | 110 | 2.01 | E | E | E | E | E | E | E | E |
+| fuego | detectada en el texto | 110 | 1.99 | E | E | E | E | E | E | E | E |
 | brasas | detectada en el texto | 23 | 0.42 | - | - | - | - | - | E | E | - |
-| llama | detectada en el texto | 35 | 0.64 | - | - | - | - | - | E | - | - |
+| llama | detectada en el texto | 35 | 0.63 | - | - | - | - | - | E | - | - |
 | leña | detectada en el texto | 38 | 0.69 | - | - | E | - | E | E | - | - |
 | encender | detectada en el texto | 33 | 0.6 | - | - | - | - | - | E | - | - |
-| madera | detectada en el texto | 40 | 0.73 | - | - | - | - | - | E | - | - |
-| astillas | detectada en el texto | 19 | 0.35 | - | - | E | - | E | E | - | - |
+| madera | detectada en el texto | 40 | 0.72 | - | - | - | - | - | E | - | - |
+| astillas | detectada en el texto | 19 | 0.34 | - | - | E | - | E | E | - | - |
 | madera muerta en pie | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | apaga | detectada en el texto | 17 | 0.31 | - | - | - | - | - | E | - | - |
 | calor | detectada en el texto | 22 | 0.4 | - | - | - | - | - | E | - | - |
@@ -381,8 +381,8 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 - Meta (160): Cómo hacer fuego en el campo paso a paso: triángulo del fuego, yesca, astillas y leña, estructuras, fuego con lluvia, normas en España y cómo apagarlo del todo.
 - H1: Cómo hacer fuego en el campo (cuando está permitido)
 - Migas: Bushcraft España › Consejos › Fuego y refugio › Cómo hacer fuego en el campo (cuando está permitido)
-- Contenido: 5508 palabras, 71 párrafos (media de 35 palabras, 2 de más de 100), 3 tablas, 29 listas.
-- Recursos: FAQ 6; vídeos 4; fuentes 3; productos 0; herramienta: —; descarga: —
+- Contenido: 5561 palabras, 73 párrafos (media de 35 palabras, 2 de más de 100), 3 tablas, 29 listas.
+- Recursos: FAQ 6; vídeos 4; fuentes 3; productos 1; herramienta: —; descarga: —
 - Encabezados (palabras bajo cada uno):
   - H2 Lo primero: ¿puedes hacer fuego? (113)
   - H2 El triángulo del fuego (78)
@@ -451,7 +451,7 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
   - H2 Resumen para llevar (69)
   - H2 Un cierre para quien empieza con el fuego (117)
   - H2 Una rutina de seguridad antes de cada fuego (180)
-  - H2 Cómo seguir (46)
+  - H2 Cómo seguir (76)
   - H2 Vídeos para profundizar (84)
   - H2 Preguntas frecuentes (0)
     - H3 ¿Puedo hacer una hoguera en el monte en España? (31)
@@ -477,6 +477,7 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 - Textos de enlace que recibe: «cómo hacer fuego» ×20; «Consejos Cómo hacer fuego en el campo (cuando está permitido)» ×10; «guía de fuego» ×5; «how to make fire» ×5; «Cómo hacer fuego en el campo (cuando está permitido)» ×2; «Cómo hacer fuego en el campo (cuando está permitido) Cómo hacer fuego en el campo paso a paso: triángulo del fuego, yesc» ×2; «Manos encendiendo yesca con una barra de ferrocerio» ×1; «hacer fuego en el campo» ×1
 - Profundidad desde la portada: 1 clics con menú, 1 sin menú ni pie.
 - Redirecciones 301 que llegan: `/guias/como-hacer-fuego`
+- Enlaces de afiliado: 1 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -484,7 +485,7 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/fuego.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 884 elementos, 4 scripts.
+- Peso del HTML: 70 KB, 889 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -495,6 +496,8 @@ Pilar del subtema «Fuego y refugio» (Consejos). Responde a «cómo hacer fuego
 
 **Historial**
 
+- 2026-12-23 · palabras: «5508» → «5561»
+- 2026-12-23 · enlaces de afiliado: «0» → «1»
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `3531a1b`: contenido(fuego): Ley de Montes art. 48 (riesgo muy alto/extremo) como fuente oficial
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
@@ -835,21 +838,21 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| nudos de acampada | principal | 4 | 0.23 | E | E | E | T | E | - | - | E |
-| nudo | detectada en el texto | 109 | 2.04 | - | - | E | - | E | E | E | E |
-| chicote | detectada en el texto | 28 | 0.53 | - | - | - | - | - | - | - | - |
-| cuerda | detectada en el texto | 88 | 1.65 | - | - | E | - | E | E | E | E |
-| vuelta con dos cotes | detectada en el texto | 12 | 0.9 | - | - | E | - | E | E | - | - |
-| nudos | detectada en el texto | 49 | 0.92 | E | E | E | E | E | E | E | E |
+| nudos de acampada | principal | 4 | 0.22 | E | E | E | T | E | - | - | E |
+| nudo | detectada en el texto | 109 | 2.02 | - | - | E | - | E | E | E | E |
+| chicote | detectada en el texto | 28 | 0.52 | - | - | - | - | - | - | - | - |
+| cuerda | detectada en el texto | 88 | 1.63 | - | - | E | - | E | E | E | E |
+| vuelta con dos cotes | detectada en el texto | 12 | 0.89 | - | - | E | - | E | E | - | - |
+| nudos | detectada en el texto | 49 | 0.91 | E | E | E | E | E | E | E | E |
 | pasa el chicote | detectada en el texto | 7 | 0.39 | - | - | - | - | - | - | - | - |
-| nudo tensor | detectada en el texto | 17 | 0.64 | - | - | E | - | E | E | - | E |
+| nudo tensor | detectada en el texto | 17 | 0.63 | - | - | E | - | E | E | - | E |
 | cotes | detectada en el texto | 22 | 0.41 | - | - | E | - | E | E | - | - |
 | gaza | detectada en el texto | 13 | 0.24 | - | - | - | - | - | - | - | - |
 | lazo | detectada en el texto | 13 | 0.24 | - | - | - | - | - | - | - | - |
 | poste | detectada en el texto | 15 | 0.28 | - | - | - | - | - | - | E | - |
-| nudo en ocho | detectada en el texto | 6 | 0.34 | - | - | - | - | - | E | - | - |
-| nudo de arriero | detectada en el texto | 6 | 0.34 | - | - | - | - | - | E | - | - |
-| vuelta | detectada en el texto | 27 | 0.51 | - | - | E | - | E | E | - | E |
+| nudo en ocho | detectada en el texto | 6 | 0.33 | - | - | - | - | - | E | - | - |
+| nudo de arriero | detectada en el texto | 6 | 0.33 | - | - | - | - | - | E | - | - |
+| vuelta | detectada en el texto | 27 | 0.5 | - | - | E | - | E | E | - | E |
 
 - Preguntas que responde (13): ¿Cuántos nudos necesito saber para acampar? · ¿Sirven estos nudos para asegurar a una persona? · ¿Qué cuerda llevar para acampar? · ¿Por qué se me deshacen los nudos? · Cuándo usar cada uno · Cómo practicar · Cómo elegir la cuerda según el trabajo · Cuándo usarlo · Cómo se hace · Cómo se usa · Qué ventaja ofrece · Cuándo usar cada nudo: tabla rápida · Cómo seguir
 
@@ -859,8 +862,8 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 - Meta (153): Nudos de acampada: as de guía, ballestrinque, nudo tensor y vuelta con dos cotes, paso a paso, usos, errores y tipos de cuerda; no válidos para asegurar…
 - H1: Nudos de acampada: los cuatro que resuelven casi todo
 - Migas: Bushcraft España › Consejos › Fuego y refugio › Nudos de acampada: los cuatro que resuelven casi todo
-- Contenido: 5367 palabras, 73 párrafos (media de 33 palabras, 0 de más de 100), 3 tablas, 33 listas.
-- Recursos: FAQ 4; vídeos 5; fuentes 1; productos 0; herramienta: —; descarga: ficha-de-nudos
+- Contenido: 5423 palabras, 75 párrafos (media de 33 palabras, 0 de más de 100), 3 tablas, 33 listas.
+- Recursos: FAQ 4; vídeos 5; fuentes 1; productos 1; herramienta: —; descarga: ficha-de-nudos
 - Encabezados (palabras bajo cada uno):
   - H2 Cuerda: qué llevar (69)
   - H2 1. As de guía (136)
@@ -920,7 +923,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
   - H2 Lista de comprobación de un montaje (111)
   - H2 Hacia dónde seguir (117)
   - H2 Una última recomendación: enseña lo que sabes (86)
-  - H2 Cómo seguir (38)
+  - H2 Cómo seguir (71)
   - H2 Vídeos para profundizar (83)
   - H2 Preguntas frecuentes (0)
     - H3 ¿Cuántos nudos necesito saber para acampar? (43)
@@ -944,6 +947,7 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 - Textos de enlace que recibe: «nudos de acampada» ×9; «Consejos Nudos de acampada: los cuatro que resuelven casi todo» ×9; «nudos básicos» ×6; «nudos básicos de acampada» ×3; «Nudos de acampada: los cuatro que resuelven casi todo» ×2; «Nudos de acampada: los cuatro que resuelven casi todo Nudos de acampada: as de guía, ballestrinque, nudo tensor y vuelta» ×2; «camping knots» ×2; «Nudo de cuerda atado alrededor de una tabla al aire libre» ×1
 - Profundidad desde la portada: 2 clics con menú, 2 sin menú ni pie.
 - Redirecciones 301 que llegan: `/guias/nudos-basicos-de-acampada`
+- Enlaces de afiliado: 1 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -951,17 +955,19 @@ Satélite del subtema «Fuego y refugio» (Consejos). Responde a «nudos de acam
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/nudos.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 66 KB, 877 elementos, 4 scripts.
+- Peso del HTML: 67 KB, 882 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
 - Respuesta inicial (37 palabras): «Cuatro nudos resuelven casi todo en acampada: el as de guía (lazo fijo), el ballestrinque (fijar rápido a un poste), el nudo tensor (tensar vientos y cumbreras) y la vuelta con dos cotes (anclar a un soporte).»
-- Preguntas con FAQPage: 4. Encabezados en forma de pregunta: 19. Datos con unidad: 14 (2.6 por cada 1.000 palabras).
+- Preguntas con FAQPage: 4. Encabezados en forma de pregunta: 19. Datos con unidad: 15 (2.8 por cada 1.000 palabras).
 - Fuentes externas: 1 dominios (es.wikipedia.org); institucionales o de referencia: es.wikipedia.org.
 - Fecha visible: 2026-12-17. En llms.txt: sí. Rastreadores de IA permitidos en robots.txt: 10.
 
 **Historial**
 
+- 2026-12-23 · palabras: «5367» → «5423»
+- 2026-12-23 · enlaces de afiliado: «0» → «1»
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `8593aca`: guías: 3 imágenes por guía (87 en total) generadas con Gemini, con marcas reales donde se tratan
 - 2026-12-18 · commit `5174439`: contenido: nudos, botiquin y jamonero ampliados a mas de 5.000 palabras
@@ -1135,8 +1141,8 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | bushcraft para principiantes | principal | 3 | 0.17 | E | E | E | E | E | - | - | E |
-| cerca de casa | detectada en el texto | 9 | 0.51 | - | - | - | - | - | - | - | - |
-| fuego | detectada en el texto | 45 | 0.84 | - | - | - | - | - | E | E | - |
+| cerca de casa | detectada en el texto | 9 | 0.5 | - | - | - | - | - | - | - | - |
+| fuego | detectada en el texto | 45 | 0.83 | - | - | - | - | - | E | E | - |
 | calcetines de repuesto | detectada en el texto | 5 | 0.28 | - | - | - | - | - | - | - | - |
 | mapa | detectada en el texto | 13 | 0.24 | - | - | - | - | - | E | - | - |
 | ropa | detectada en el texto | 23 | 0.43 | - | - | - | - | - | E | - | - |
@@ -1146,7 +1152,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 | refugio | detectada en el texto | 22 | 0.41 | - | - | - | - | - | E | - | - |
 | cuchillo | detectada en el texto | 29 | 0.54 | - | - | - | - | - | E | E | E |
 | aprender | detectada en el texto | 23 | 0.43 | - | - | - | - | - | E | - | - |
-| lista para la mochila | detectada en el texto | 5 | 0.38 | - | - | - | - | - | - | - | - |
+| lista para la mochila | detectada en el texto | 5 | 0.37 | - | - | - | - | - | - | - | - |
 | agua | detectada en el texto | 23 | 0.43 | - | - | - | - | - | E | - | - |
 | botiquín | detectada en el texto | 16 | 0.3 | - | - | - | - | - | - | - | - |
 
@@ -1158,8 +1164,8 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 - Meta (152): Bushcraft para principiantes: qué es, plan de aprendizaje en 8 pasos, material mínimo, errores típicos, normas en España y cómo practicar con seguridad.
 - H1: Bushcraft para principiantes: por dónde empezar
 - Migas: Bushcraft España › Consejos › Iniciación › Bushcraft para principiantes: por dónde empezar
-- Contenido: 5400 palabras, 83 párrafos (media de 30 palabras, 0 de más de 100), 4 tablas, 32 listas.
-- Recursos: FAQ 5; vídeos 4; fuentes 3; productos 0; herramienta: —; descarga: lista-vivac
+- Contenido: 5471 palabras, 85 párrafos (media de 30 palabras, 0 de más de 100), 4 tablas, 32 listas.
+- Recursos: FAQ 5; vídeos 4; fuentes 3; productos 3; herramienta: —; descarga: lista-vivac
 - Encabezados (palabras bajo cada uno):
   - H2 Qué vas a aprender y para qué sirve (134)
   - H2 Plan de aprendizaje en ocho pasos (10)
@@ -1245,7 +1251,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
   - H2 Una lista básica de equipo para una noche (90)
   - H2 Mitos sobre el bushcraft (126)
   - H2 Resumen para llevar (58)
-  - H2 Cierre (85)
+  - H2 Cierre (133)
   - H2 Vídeos para profundizar (76)
   - H2 Preguntas frecuentes (0)
     - H3 ¿Cuánto cuesta empezar con el bushcraft? (44)
@@ -1270,6 +1276,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 - Textos de enlace que recibe: «bushcraft para principiantes» ×11; «Consejos Bushcraft para principiantes: por dónde empezar» ×8; «guía para principiantes» ×4; «Bushcraft para principiantes» ×3; «Bushcraft para principiantes: por dónde empezar» ×2; «Bushcraft para principiantes: por dónde empezar Bushcraft para principiantes: qué es, plan de aprendizaje en 8 pasos, ma» ×2; «Consejos · Revisado 2026-12-17 Bushcraft para principiantes: por dónde empezar Bushcraft para principiantes: qué es, pla» ×1; «Manos tallando una vara de madera con un cuchillo de hoja fija» ×1
 - Profundidad desde la portada: 1 clics con menú, 1 sin menú ni pie.
 - Redirecciones 301 que llegan: `/guias/bushcraft-para-principiantes`
+- Enlaces de afiliado: 3 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -1277,7 +1284,7 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/iniciacion/bushcraft-para-principiantes ; en: https://bushcraftespana.com/en/bushcraft-tips/getting-started/bushcraft-for-beginners (recíproco).
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/talla.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 72 KB, 991 elementos, 4 scripts.
+- Peso del HTML: 74 KB, 998 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1288,6 +1295,8 @@ Pilar del subtema «Iniciación» (Consejos). Responde a «bushcraft para princi
 
 **Historial**
 
+- 2026-12-23 · palabras: «5400» → «5471»
+- 2026-12-23 · enlaces de afiliado: «0» → «3»
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
 - 2026-12-18 · commit `7bac06e`: contenido: agua, cuchillo bushcraft, aceros y bushcraft para principiantes superan las 5.000 palabras
@@ -1442,22 +1451,22 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 
 | Keyword | Origen | Veces | Dens. % | Tít. | H1 | Meta | URL | Inicio | H2-H4 | Alt | Anclas |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| botiquín y seguridad en montaña | principal | 2 | 0.19 | E | E | E | E | E | - | - | E |
-| llama al 112 | detectada en el texto | 21 | 1.18 | - | - | - | - | - | - | - | - |
-| señales por minuto | detectada en el texto | 6 | 0.34 | - | - | - | - | - | - | - | - |
-| mantén la calma | detectada en el texto | 6 | 0.34 | - | - | - | - | - | - | - | - |
+| botiquín y seguridad en montaña | principal | 2 | 0.18 | E | E | E | E | E | - | - | E |
+| llama al 112 | detectada en el texto | 21 | 1.16 | - | - | - | - | - | - | - | - |
+| señales por minuto | detectada en el texto | 6 | 0.33 | - | - | - | - | - | - | - | - |
+| mantén la calma | detectada en el texto | 6 | 0.33 | - | - | - | - | - | - | - | - |
 | cruz roja | detectada en el texto | 6 | 0.22 | - | - | - | - | - | - | - | - |
 | manta térmica | detectada en el texto | 10 | 0.37 | - | - | - | - | - | - | E | - |
 | 112 si hay confusión | detectada en el texto | 3 | 0.22 | - | - | - | - | - | - | - | - |
 | botiquín | detectada en el texto | 35 | 0.65 | E | E | E | E | E | E | E | E |
 | ampollas | detectada en el texto | 14 | 0.26 | - | - | E | - | E | E | - | - |
-| persona | detectada en el texto | 24 | 0.45 | - | - | - | - | - | E | - | - |
+| persona | detectada en el texto | 24 | 0.44 | - | - | - | - | - | E | - | - |
 | heridas | detectada en el texto | 12 | 0.22 | - | - | E | - | E | E | - | E |
 | golpe de calor | detectada en el texto | 5 | 0.28 | - | - | E | - | E | E | - | - |
 | medicamentos | detectada en el texto | 9 | 0.17 | - | - | - | - | - | E | - | - |
 | apósitos | detectada en el texto | 9 | 0.17 | - | - | - | - | - | - | - | - |
 | cubre con un apósito | detectada en el texto | 4 | 0.3 | - | - | - | - | - | - | - | - |
-| montaña | detectada en el texto | 29 | 0.54 | E | E | E | E | E | E | E | E |
+| montaña | detectada en el texto | 30 | 0.55 | E | E | E | E | E | E | E | E |
 
 - Preguntas que responde (11): ¿A qué número llamo en una emergencia en montaña en España? · ¿Qué debe llevar un botiquín de montaña? · ¿Cómo se pide ayuda en montaña sin cobertura? · ¿Hay que aplicar torniquete en una mordedura de víbora? · Qué llevar en el botiquín · Cómo actuar: la secuencia básica · Cómo pedir ayuda · Cómo armar tu botiquín según la salida · Cuándo hay que llamar al 112 · Qué hacer mientras llega la ayuda · Cómo seguir
 
@@ -1467,8 +1476,8 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 - Meta (155): Botiquín y seguridad en montaña: qué llevar, cómo actuar ante heridas, esguinces, ampollas, picaduras, hipotermia y golpe de calor, y cuándo llamar al 112.
 - H1: Botiquín y seguridad en montaña: lo básico
 - Migas: Bushcraft España › Consejos › Seguridad › Botiquín y seguridad en montaña: lo básico
-- Contenido: 5390 palabras, 66 párrafos (media de 37 palabras, 1 de más de 100), 2 tablas, 35 listas.
-- Recursos: FAQ 4; vídeos 3; fuentes 5; productos 0; herramienta: —; descarga: ficha-de-emergencia
+- Contenido: 5451 palabras, 68 párrafos (media de 37 palabras, 1 de más de 100), 2 tablas, 35 listas.
+- Recursos: FAQ 4; vídeos 3; fuentes 5; productos 2; herramienta: —; descarga: ficha-de-emergencia
 - Encabezados (palabras bajo cada uno):
   - H2 Qué llevar en el botiquín (104)
   - H2 Cómo actuar: la secuencia básica (71)
@@ -1531,7 +1540,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
   - H2 Mal de altura y frío en altitud (85)
   - H2 Salud mental y toma de decisiones en el monte (108)
   - H2 Un ejercicio para practicar en casa (131)
-  - H2 Cómo seguir (25)
+  - H2 Cómo seguir (63)
   - H2 Vídeos para profundizar (67)
   - H2 Preguntas frecuentes (0)
     - H3 ¿A qué número llamo en una emergencia en montaña en España? (27)
@@ -1555,6 +1564,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 - Textos de enlace que recibe: «botiquín y seguridad en montaña» ×16; «botiquín» ×10; «Consejos Botiquín y seguridad en montaña: lo básico» ×9; «botiquín y seguridad» ×4; «Botiquín y seguridad en montaña: lo básico» ×2; «guía de botiquín y seguridad» ×2; «Botiquín y seguridad en montaña: lo básico Botiquín y seguridad en montaña: qué llevar, cómo actuar ante heridas, esguin» ×2; «first-aid kit» ×2
 - Profundidad desde la portada: 2 clics con menú, 2 sin menú ni pie.
 - Redirecciones 301 que llegan: `/guias/botiquin-y-seguridad-en-montana`
+- Enlaces de afiliado: 2 con `metodokakebo-21`
 
 **SEO técnico**
 
@@ -1562,7 +1572,7 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 - Hreflang: es: https://bushcraftespana.com/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana.
 - Schema: Article (headline, description, dateModified, image, inLanguage, mainEntityOfPage, author, publisher); BreadcrumbList (itemListElement); FAQPage (mainEntity).
 - Open Graph: tipo `article`, imagen `/img/seguridad.webp`, tarjeta `summary_large_image`.
-- Peso del HTML: 69 KB, 846 elementos, 4 scripts.
+- Peso del HTML: 70 KB, 852 elementos, 4 scripts.
 
 **GEO (motores de respuesta)**
 
@@ -1573,6 +1583,8 @@ Satélite del subtema «Seguridad» (Consejos). Responde a «botiquín y segurid
 
 **Historial**
 
+- 2026-12-23 · palabras: «5390» → «5451»
+- 2026-12-23 · enlaces de afiliado: «0» → «2»
 - 2026-12-20 · commit `87a7efc`: arquitectura: URLs jerárquicas (/tema/subtema/guía) con 301 desde /guias y /equipo
 - 2026-12-19 · commit `f4bff19`: guías: imágenes dentro del texto (tanda 1, generadas con Gemini)
 - 2026-12-18 · commit `5120b89`: ebooks: maquetación editorial con HTML y Chrome (Source Serif 4 + Inter), portada, índice, tablas y fuentes; fuentes oficiales de RCP en botiquín

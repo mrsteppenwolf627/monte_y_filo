@@ -20,15 +20,15 @@ Registro de todas las URLs públicas con su análisis individual: keywords, cons
 | Índice de herramientas | 2 | 628 | 2.5 |
 | Índice de descargas | 2 | 637 | 12.0 |
 | Índice de directorios | 1 | 665 | 4.0 |
-| Índice de ebooks | 1 | 633 | 2.0 |
+| Índice de ebooks | 1 | 728 | 3.0 |
 | Hub de tema | 6 | 978 | 15.0 |
 | Subhub | 20 | 656 | 8.0 |
 | Directorio de modelos | 13 | 667 | 7.8 |
-| Guía | 32 | 5481 | 19.9 |
+| Guía | 32 | 5490 | 19.9 |
 | Ficha de modelo | 23 | 1008 | 6.7 |
 | Herramienta | 8 | 580 | 9.1 |
-| Ebook | 2 | 524 | 2.5 |
-| Informativa | 10 | 215 | 3.1 |
+| Ebook | 2 | 616 | 2.5 |
+| Informativa | 10 | 218 | 3.1 |
 | Utilidad (noindex) | 2 | 17 | 0.0 |
 
 ## Estado de calidad
@@ -49,7 +49,7 @@ Registro de todas las URLs públicas con su análisis individual: keywords, cons
 | [3](inventario/general.md#u3) | `/herramientas` | Índice de herramientas | herramientas bushcraft | 639 | 2 | — |
 | [4](inventario/general.md#u4) | `/descargas` | Índice de descargas | descargas gratis bushcraft | 621 | 18 | — |
 | [5](inventario/general.md#u5) | `/equipo` | Índice de directorios | directorios de material bushcraft | 665 | 4 | — |
-| [6](inventario/general.md#u6) | `/ebooks` | Índice de ebooks | ebooks de cuchillos y bushcraft | 633 | 2 | — |
+| [6](inventario/general.md#u6) | `/ebooks` | Índice de ebooks | ebooks de cuchillos y bushcraft | 728 | 3 | — |
 | [7](inventario/consejos-bushcraft.md#u7) | `/consejos-bushcraft` | Hub de tema | consejos de bushcraft | 972 | 4 | — |
 | [8](inventario/cuchillos.md#u8) | `/cuchillos` | Hub de tema | cuchillos y navajas | 1627 | 7 | — |
 | [9](inventario/equipamiento-acampada.md#u9) | `/equipamiento-acampada` | Hub de tema | equipo de acampada | 997 | 5 | — |
@@ -84,21 +84,21 @@ Registro de todas las URLs públicas con su análisis individual: keywords, cons
 | [38](inventario/equipamiento-bushcraft.md#u38) | `/equipamiento-bushcraft/hachas-y-sierras/directorio` | Directorio de modelos | hachas y sierras plegables | 606 | 6 | — |
 | [39](inventario/equipamiento-bushcraft.md#u39) | `/equipamiento-bushcraft/material-de-fuego/directorio` | Directorio de modelos | comprar ferrocerio y cerillas de tormenta | 627 | 7 | — |
 | [40](inventario/equipamiento-bushcraft.md#u40) | `/equipamiento-bushcraft/mochilas/directorio` | Directorio de modelos | mochilas de montaña | 620 | 5 | — |
-| [41](inventario/consejos-bushcraft.md#u41) | `/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego` | Guía | cómo hacer fuego en el campo (cuando está permitido) | 5508 | 18 | — |
+| [41](inventario/consejos-bushcraft.md#u41) | `/consejos-bushcraft/fuego-y-refugio/como-hacer-fuego` | Guía | cómo hacer fuego en el campo (cuando está permitido) | 5561 | 18 | — |
 | [42](inventario/consejos-bushcraft.md#u42) | `/consejos-bushcraft/fuego-y-refugio/como-montar-un-tarp` | Guía | cómo montar un tarp | 5444 | 18 | — |
 | [43](inventario/consejos-bushcraft.md#u43) | `/consejos-bushcraft/fuego-y-refugio/hacer-fuego-sin-mechero` | Guía | cómo hacer fuego sin mechero | 5473 | 9 | — |
-| [44](inventario/consejos-bushcraft.md#u44) | `/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada` | Guía | nudos de acampada | 5367 | 13 | — |
+| [44](inventario/consejos-bushcraft.md#u44) | `/consejos-bushcraft/fuego-y-refugio/nudos-basicos-de-acampada` | Guía | nudos de acampada | 5423 | 13 | — |
 | [45](inventario/consejos-bushcraft.md#u45) | `/consejos-bushcraft/fuego-y-refugio/pedernal-ferrocerio` | Guía | pedernal (ferrocerio) | 5421 | 14 | — |
-| [46](inventario/consejos-bushcraft.md#u46) | `/consejos-bushcraft/iniciacion/bushcraft-para-principiantes` | Guía | bushcraft para principiantes | 5400 | 14 | — |
+| [46](inventario/consejos-bushcraft.md#u46) | `/consejos-bushcraft/iniciacion/bushcraft-para-principiantes` | Guía | bushcraft para principiantes | 5471 | 14 | — |
 | [47](inventario/consejos-bushcraft.md#u47) | `/consejos-bushcraft/iniciacion/que-es-el-bushcraft` | Guía | qué es el bushcraft y en qué se diferencia | 5540 | 6 | — |
-| [48](inventario/consejos-bushcraft.md#u48) | `/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana` | Guía | botiquín y seguridad en montaña | 5390 | 21 | — |
+| [48](inventario/consejos-bushcraft.md#u48) | `/consejos-bushcraft/seguridad/botiquin-y-seguridad-en-montana` | Guía | botiquín y seguridad en montaña | 5451 | 21 | — |
 | [49](inventario/consejos-bushcraft.md#u49) | `/consejos-bushcraft/seguridad/kit-de-supervivencia` | Guía | kit de supervivencia para el monte | 5406 | 15 | — |
 | [50](inventario/cuchillos.md#u50) | `/cuchillos/aceros-y-afilado/acero-damasco` | Guía | cuchillos de acero damasco | 5582 | 4 | — |
 | [51](inventario/cuchillos.md#u51) | `/cuchillos/aceros-y-afilado/como-afilar-un-cuchillo` | Guía | cómo afilar un cuchillo con piedra | 5693 | 26 | — |
 | [52](inventario/cuchillos.md#u52) | `/cuchillos/aceros-y-afilado/piedras-de-afilar` | Guía | piedras de afilar | 5421 | 19 | — |
 | [53](inventario/cuchillos.md#u53) | `/cuchillos/bushcraft-y-monte/aceros-para-cuchillos` | Guía | aceros para cuchillos de monte | 5402 | 17 | — |
 | [54](inventario/cuchillos.md#u54) | `/cuchillos/bushcraft-y-monte/cuchillo-bushcraft-como-elegirlo` | Guía | cuchillo bushcraft | 5602 | 21 | — |
-| [55](inventario/cuchillos.md#u55) | `/cuchillos/bushcraft-y-monte/cuchillo-de-monte` | Guía | cuchillo de monte | 5402 | 6 | — |
+| [55](inventario/cuchillos.md#u55) | `/cuchillos/bushcraft-y-monte/cuchillo-de-monte` | Guía | cuchillo de monte | 5458 | 6 | — |
 | [56](inventario/cuchillos.md#u56) | `/cuchillos/cocina/cuchillo-jamonero` | Guía | cuchillo jamonero | 5560 | 6 | — |
 | [57](inventario/cuchillos.md#u57) | `/cuchillos/cocina/cuchillo-japones` | Guía | cuchillo japonés | 5396 | 10 | — |
 | [58](inventario/cuchillos.md#u58) | `/cuchillos/cocina/cuchillos-de-cocina` | Guía | qué cuchillos de cocina necesito | 5462 | 8 | — |
@@ -140,9 +140,9 @@ Registro de todas las URLs públicas con su análisis individual: keywords, cons
 | [94](inventario/general.md#u94) | `/herramientas/comprobador-de-navaja` | Herramienta | comprobador de navajas | 717 | 20 | — |
 | [95](inventario/general.md#u95) | `/herramientas/peso-de-mochila` | Herramienta | peso de mochila | 601 | 14 | — |
 | [96](inventario/general.md#u96) | `/herramientas/selector-de-cuchillo` | Herramienta | selector de cuchillo | 584 | 3 | — |
-| [97](inventario/general.md#u97) | `/ebooks/bushcraft-desde-cero` | Ebook | bushcraft desde cero (ebook) | 510 | 3 | — |
-| [98](inventario/general.md#u98) | `/ebooks/manual-de-afilado` | Ebook | manual de afilado de cuchillos (ebook) | 539 | 2 | — |
-| [99](inventario/general.md#u99) | `/afiliados` | Informativa | afiliación | 349 | 18 | — |
+| [97](inventario/general.md#u97) | `/ebooks/bushcraft-desde-cero` | Ebook | bushcraft desde cero (ebook) | 601 | 3 | — |
+| [98](inventario/general.md#u98) | `/ebooks/manual-de-afilado` | Ebook | manual de afilado de cuchillos (ebook) | 632 | 2 | — |
+| [99](inventario/general.md#u99) | `/afiliados` | Informativa | afiliación | 379 | 18 | — |
 | [100](inventario/general.md#u100) | `/aviso-legal` | Informativa | aviso legal | 200 | 3 | — |
 | [101](inventario/general.md#u101) | `/cookies` | Informativa | política de cookies | 53 | 2 | — |
 | [102](inventario/general.md#u102) | `/privacidad` | Informativa | privacidad | 198 | 1 | — |
@@ -177,6 +177,7 @@ Cambios publicados en el repositorio, para cruzarlos con subidas y bajadas.
 
 | Fecha | Commit | Cambio |
 |---|---|---|
+| 2026-12-23 | `9f66af5` | Inventario SEO y GEO completo por URL, con historial de cambios |
 | 2026-12-21 | `7585990` | Documentación: Lighthouse medido tras el PR #8 (#9) |
 | 2026-12-21 | `ea5f4c3` | Imágenes de las 23 fichas y documentación de verificación (#8) |
 | 2026-12-21 | `0a053ed` | Corregir CLS de guías, redirecciones 301 e imágenes de ficha (#7) |

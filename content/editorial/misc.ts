@@ -153,12 +153,13 @@ export const MISC: EditorialMap = {
       {
         h: "Cómo funciona la compra",
         p: [
-          "La disponibilidad de compra se indica en la página de cada ebook. Mientras no esté activa, puedes descargar la muestra gratuita y leer las guías completas en la web. Los términos y el tratamiento de datos están en el [aviso legal](/aviso-legal) y en la [política de privacidad](/privacidad).",
+          "Los dos títulos están publicados en Amazon como libro de tapa blanda, y el enlace está en esta página y en la de cada uno. La disponibilidad del PDF se indica en la página de cada ebook. Mientras no esté activa, puedes descargar la muestra gratuita y leer las guías completas en la web. Los términos y el tratamiento de datos están en el [aviso legal](/aviso-legal) y en la [política de privacidad](/privacidad).",
         ],
       },
     ],
     faq: [
       { q: "¿Los ebooks traen contenido distinto al de la web?", a: "No: reúnen y ordenan las guías en un PDF. La diferencia es el formato y la lectura sin conexión." },
+      { q: "¿Están en Amazon?", a: "Sí. Manual de afilado de cuchillos y Bushcraft desde cero están publicados en Amazon como libro de tapa blanda, con Bushcraft España como autor." },
       { q: "¿Puedo probar antes de comprar?", a: "Sí, hay una muestra gratuita en la página de cada ebook." },
       { q: "¿Las guías son gratis en la web?", a: "Sí, todas." },
     ],
@@ -196,6 +197,7 @@ export const MISC: EditorialMap = {
     faq: [
       { q: "¿Qué incluye?", a: "Las guías de afilado con piedra, piedras de afilar y aceros para cuchillos de monte, ordenadas en un PDF." },
       { q: "¿Hay muestra?", a: "Sí, una muestra gratuita con el primer capítulo." },
+      { q: "¿Se puede comprar en papel?", a: "Sí, está publicado en Amazon como libro de tapa blanda. El enlace está en esta página." },
       { q: "¿Necesito material especial?", a: "No para empezar: el manual recomienda una piedra media y una fina y aprender con cuchillos baratos." },
     ],
   },
@@ -236,6 +238,7 @@ export const MISC: EditorialMap = {
     faq: [
       { q: "¿Qué guías incluye?", a: "Siete: principiantes, cuchillo, fuego, tarp, nudos, agua y botiquín." },
       { q: "¿Sirve si no tengo experiencia?", a: "Está pensado precisamente para eso: un orden para aprender desde cero." },
+      { q: "¿Se puede comprar en papel?", a: "Sí, está publicado en Amazon como libro de tapa blanda. El enlace está en esta página." },
       { q: "¿Puedo leer las guías sin comprarlo?", a: "Sí, todas están gratis en la web." },
     ],
   },
@@ -288,7 +291,7 @@ export const MISC: EditorialMap = {
         h: "Cómo funciona la afiliación",
         p: [
           "Algunos enlaces de este sitio llevan a Amazon y son de afiliación. Si compras después de pulsarlos, Amazon puede pagarnos una comisión por la compra que cumpla los requisitos aplicables, y tú no pagas nada más. Esos enlaces se indican en la propia página, normalmente con el botón «Ver en Amazon» de los directorios, y llevan el atributo que señala a los buscadores que son publicidad.",
-          "El enlace abre la búsqueda del modelo en Amazon España, no un anuncio concreto. Qué producto y qué vendedor eliges es decisión tuya.",
+          "El enlace abre la búsqueda del modelo en Amazon España, no un anuncio concreto. Qué producto y qué vendedor eliges es decisión tuya. Los enlaces a nuestros propios libros sí pueden abrir directamente su ficha.",
         ],
       },
       {
@@ -303,7 +306,7 @@ export const MISC: EditorialMap = {
       {
         h: "Dónde verás los enlaces",
         p: [
-          "Principalmente en los [directorios de material](/equipo) y en las fichas de modelos. Las guías y las herramientas no dependen de enlaces de compra. Si un directorio no tiene enlaces activos en algún momento, la página lo indica.",
+          "En los [directorios de material](/equipo), en las fichas de modelos, al final de las guías que hablan de material y en las páginas de [nuestros libros](/ebooks). El contenido de las guías y las herramientas no depende de esos enlaces. Si un directorio no tiene enlaces activos en algún momento, la página lo indica.",
         ],
       },
       {

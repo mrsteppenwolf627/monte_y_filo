@@ -96,7 +96,7 @@ Tablas `daily_metrics` (contadores por día, métrica, grupo y página) y `leads
 
 ## Afiliación (`src/lib/affiliate.ts`, `src/config/monetization.ts`)
 
-`amazonUrl(query, grupo, asin?)` construye el enlace: con ASIN va a la ficha, sin él a la búsqueda del modelo. Añade la etiqueta de afiliado (global o por grupo `guias`/`equipo`/`herramientas`). No muestra precios. Un test comprueba que todo enlace lleva la etiqueta y que los ids de producto no se repiten.
+`amazonUrl(query, grupo, asin?)` construye el enlace: con ASIN va a la ficha, sin él a la búsqueda del modelo. Añade la etiqueta de afiliado (global o por grupo `guias`/`equipo`/`herramientas`/`libros`). No muestra precios. Un test comprueba que todo enlace lleva la etiqueta y que los ids de producto no se repiten.
 
 ## Imágenes
 
