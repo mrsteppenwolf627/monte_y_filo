@@ -6,6 +6,7 @@ import { path } from "../src/i18n/routes";
 import { eventSchema, leadSchema } from "../src/lib/validation";
 import { amazonUrl } from "../src/lib/affiliate";
 import { ALL_PRODUCTS } from "../content/products";
+import { EBOOKS } from "../content/ebooks";
 
 describe("normativa de cuchillos", () => {
   const k = (kind: "fixed" | "folding" | "automatic", bladeCm: number, doubleEdgedPointed = false) => classifyKnife({ kind, bladeCm, doubleEdgedPointed });
@@ -52,6 +53,8 @@ describe("entradas de la API", () => {
 describe("afiliación", () => {
   it("todo enlace lleva la etiqueta y los ids de producto no se repiten", () => {
     for (const p of ALL_PRODUCTS) expect(amazonUrl(p.query, "equipo", p.asin)).toContain("tag=");
+    for (const b of EBOOKS) expect(amazonUrl(b.amazon.query, "libros", b.amazon.asin)).toContain("tag=");
+    for (const b of EBOOKS) if (b.amazon.asin) expect(b.amazon.asin).toMatch(/^(B[0-9A-Z]{9}|\d{9}[\dX])$/);
     expect(new Set(ALL_PRODUCTS.map((p) => p.id)).size).toBe(ALL_PRODUCTS.length);
   });
 });

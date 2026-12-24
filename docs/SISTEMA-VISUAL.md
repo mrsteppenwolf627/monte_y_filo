@@ -48,3 +48,14 @@ Las 4 tarjetas de Herramientas (`/herramientas`, `/en/tools`) llevan ya foto gen
 ## Imágenes de las fichas de modelo
 
 Las fichas (`/cuchillos/.../<modelo>`) muestran una imagen de cabecera si `content/images.ts` tiene la clave `ficha:<slug>` (con su archivo `public/img/ficha-<slug>.webp` y la variante `-640`). Son ilustraciones generadas con Gemini a partir de la descripción del modelo y llevan el aviso «no es una fotografía del fabricante». A 2026-12-21 tienen imagen las 23 fichas. Cómo se generaron: Gemini (cuenta Pro del proyecto, modelo «Neon»), una conversación nueva por imagen, con una descripción textual del modelo real (no se pudo adjuntar foto de referencia); cada imagen se revisó a mano contra el producto. Lecciones: el modelo se reinicia a «Helio» en algunas cargas y entonces rechaza; los prompts con «cartucho de gas», «combustible» o «arma» se rechazan más, y funciona mejor «Crea una fotografía de producto realista…» con cuchillo/hacha descritos como herramienta; Chrome solo permite una descarga automática por pestaña, así que se descarga una imagen por pestaña nueva. Para añadir una ficha nueva: generar la imagen, convertir a WebP 1344 px (calidad 78) y 640 px (74), y añadir la entrada en `IMG` y la clave `ficha:<slug>` en `MAP`.
+
+## Imágenes de producto creadas con IA
+
+Las listas de material muestran la imagen de `content/product-images-ia.json` (archivo en `public/img/productos-ia/<id>.webp`, 4:3, máx. 1200 px) con el aviso «imagen creada con IA». Se añaden con `node scripts/ingest-product.mjs <id-producto>`, en los 5 minutos siguientes a la descarga.
+
+El 2026-12-23 se añadieron `fiskars-x5` y `coleman-coastline-3`, generadas con Gemini en un único chat y con la foto del producto real como referencia adjunta (una captura de la ficha de una tienda). Comprobación de fidelidad:
+
+- **Fiskars X5**: hicieron falta tres intentos; los dos primeros ponían una pieza negra en la parte trasera de la cabeza. La versión válida tiene el mango naranja envolviendo la cabeza, la hoja negra con filo gris y el orificio al final del mango. No lleva el rótulo de la marca.
+- **Coleman Coastline 3**: versión europea verde (Coastline 3 Plus), válida al primer intento: tres arcos negros, puerta lateral con ribete gris y porche delantero con ventanas transparentes. Se borró con `sharp` el rótulo pequeño bajo el logotipo, que salió ilegible.
+
+Las tres guías en inglés (`content/guides/en/`) tienen portada y tres figuras cada una: no falta ninguna.

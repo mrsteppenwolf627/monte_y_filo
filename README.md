@@ -13,7 +13,7 @@ Este README resume **cómo está hecha** la web. No describe su contenido editor
 | [docs/SCRIPTS-Y-CALIDAD.md](docs/SCRIPTS-Y-CALIDAD.md) | Scripts de `/scripts`, tests, puerta de calidad `check:site`, build |
 | [docs/FLUJO-DE-TRABAJO.md](docs/FLUJO-DE-TRABAJO.md) | Cómo se despliega y cómo se trabaja, incluidas las trampas de entorno |
 | [docs/GUIA-NUEVA-WEB.md](docs/GUIA-NUEVA-WEB.md) | Guía genérica y reutilizable para construir una web nueva con este flujo y sus correcciones |
-| [docs/INVENTARIO-SEO.md](docs/INVENTARIO-SEO.md) | Inventario SEO de todas las URLs (keyword, intención, puntos a mejorar); versión filtrable en `docs/inventario-seo.xlsx` y `.csv`. Se regenera con `npm run inventario` (script `scripts/inventario-seo.py`) en el mismo commit al crear guías, fichas o subtemas, o al cambiar títulos y metas |
+| [docs/INVENTARIO-SEO.md](docs/INVENTARIO-SEO.md) | Inventario SEO y GEO de todas las URLs: índice general, análisis completo de cada página en `docs/inventario/` (keywords, construcción, enlazado, SEO técnico, GEO e historial), versión filtrable en `docs/inventario-seo.xlsx` y `.csv`, y registro de cambios en `docs/inventario-seo.historial.csv`. Se regenera con `npm run inventario` (script `scripts/inventario-seo.py`) en el mismo commit al crear guías, fichas o subtemas, o al cambiar títulos y metas |
 | [docs/VERIFICACION-PRODUCCION.md](docs/VERIFICACION-PRODUCCION.md) | Resultados de Lighthouse y de las 45 redirecciones medidos en producción, y los fallos corregidos |
 | [docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md](docs/MANTENIMIENTO-DE-LA-DOCUMENTACION.md) | Regla de actualización y lista de comprobación |
 
