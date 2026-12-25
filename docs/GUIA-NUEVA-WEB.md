@@ -83,7 +83,7 @@ Regla: **la URL replica las migas de pan.**
 4. **GA4** con consentimiento; ID de medición en configuración.
 5. **IndexNow**: archivo `public/<clave>.txt` + script que envía el sitemap.
 6. **Supabase** (proyecto nuevo y propio): bucket privado para PDF; tablas solo si se necesitan.
-7. **Stripe** (cuenta propia de la web): productos y precios, webhook, claves en Vercel. Mantener la compra **desactivada** con `PURCHASES_ENABLED=false` hasta que el propietario lo apruebe.
+7. **Stripe** (cuenta propia de la web): productos y precios, webhook, claves en Vercel. Mantener la compra **desactivada** con `PURCHASES_ENABLED=false` hasta que el propietario lo apruebe. En esta web la venta está activa en producción desde 2026-12-23 (clave restringida `rk_`; prueba de pago real verificada el 2026-12-24).
 8. **Afiliados**: dar de alta el dominio nuevo antes de publicar enlaces; etiqueta en configuración.
 
 ## 9. Imágenes con IA
